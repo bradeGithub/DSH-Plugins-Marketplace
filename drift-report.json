@@ -1,27 +1,62 @@
 {
-  "generated_at": "2026-11-28T07:22:32.513Z",
-  "count": 3,
+  "generated_at": "2026-11-28T15:05:37.599Z",
+  "count": 8,
   "items": [
     {
       "full_name": "linhuanwen/dsh-plugin-agent-browser",
-      "previous": "vision",
+      "previous": "document",
+      "current": "web-ui",
+      "desc_now": "在 DeepSeek Harness 桌面端右侧栏里开一个 Agent 能操作、你能随时接管的真浏览器：20 个 browser_* 工具（预算感知快照 / 点选与框选 / 页面阅读 / 表单批量填写 / 批量上传下载 / 标签页 / 拖拽 / 落点痕迹 / 动作时间线 / 网络与 console 尾巴）+ 人机验证交接",
+      "desc_prev": "在 DeepSeek Harness 桌面端右侧栏里开一个 Agent 能操作、你能随时接管的真浏览器：20 个 browser_* 工具（快照 / 点选与框选 / 页面文字与表格阅读 / 表单批量填写 / 标签页 / 拖拽 / 页面内落点痕迹 / 动作时间线 / 文件索引 / 网络与 console 尾巴）+ 人机验证交接"
+    },
+    {
+      "full_name": "Ryuu-64/dsh-find-all",
+      "previous": "tool",
+      "current": "web-ui",
+      "desc_now": "Full-text conversation search for DeepSeek Harness. Search across workspaces, keep results in the right sidebar, and jump to the original message.",
+      "desc_prev": "Search saved conversation titles and messages across DeepSeek Harness (DSH) workspaces, with Ctrl+F / Cmd+F inside the current chat."
+    },
+    {
+      "full_name": "54dsb1/dsh-stream-agent",
+      "previous": "model",
+      "current": "tool",
+      "desc_now": "DeepSeek Harness single-stream agent plugin: streaming tool calls, context compaction, token budgets, prefix-cache-aware requests, and PTC-compatible code execution.",
+      "desc_prev": "[Based on github program xuxiang-thinkflow]针对deepseekharness推理优化插件，大幅60%以上节省token消耗。"
+    },
+    {
+      "full_name": "hccccc01333/dsh-analytics",
+      "previous": "other",
+      "current": "model",
+      "desc_now": "DeepSeek Harness 的 Agent FinOps / token 用量分析插件：本地 SQLite 账本、按时间定价与成本查询",
+      "desc_prev": null
+    },
+    {
+      "full_name": "feely0208/dsh-doc-batch",
+      "previous": "resource",
       "current": "document",
-      "desc_now": "在 DeepSeek Harness 桌面端右侧栏里开一个 Agent 能操作、你能随时接管的真浏览器：20 个 browser_* 工具（快照 / 点选与框选 / 页面文字与表格阅读 / 表单批量填写 / 标签页 / 拖拽 / 页面内落点痕迹 / 动作时间线 / 文件索引 / 网络与 console 尾巴）+ 人机验证交接",
-      "desc_prev": "在 DeepSeek Harness 桌面端右侧栏里开一个 Agent 能操作、你能随时接管的真浏览器：17 个 browser_* 工具（快照 / 点选与框选指路 / 标签页 / 拖拽 / 页面内动作落点痕迹 / 动作时间线与截图证据 / 网络与 console 尾巴）+ 人机验证交接"
+      "desc_now": "深鲸文书批量（DSH 插件）：上百份 Word/Excel/PDF 批量处理——替换、提取、合并、拆分、导出，带面板，DeepSeek Harness 离线可用",
+      "desc_prev": "深鲸文档批量处理：Word / Excel / PDF 一次处理整目录（替换、提取、合并、拆分、导出），带面板"
+    },
+    {
+      "full_name": "feely0208/dsh-legal-viz",
+      "previous": "tool",
+      "current": "document",
+      "desc_now": "深鲸诉讼可视化（DSH 插件 v0.5.5）：时间轴、法律关系图、证据矩阵、争点对照（含法院审查）、记载不一并列、算术核对，导出 PNG/PDF/drawio，离线单文件 HTML",
+      "desc_prev": "深鲸viz：深鲸诉讼可视化：把案情与证据 JSON 画成时间轴、法律关系图、证据矩阵、争点对照，输出可打印的单文件 HTML。"
+    },
+    {
+      "full_name": "feely0208/dsh-legal-deadline",
+      "previous": "other",
+      "current": "notify",
+      "desc_now": "深鲸期限监控（DSH 插件）：上诉期、举证期限、审限、保全续封、诉讼时效台账式登记与到期日计算，催办分档提醒，DeepSeek Harness 可用",
+      "desc_prev": null
     },
     {
       "full_name": "egg2023001-cmd/dsh-fish-pay-counter",
-      "previous": "other",
-      "current": "web-ui",
-      "desc_now": "摸鱼发薪局 · DSH 摸鱼桌宠。等 AI 干活时，点一下金鱼放烟花，右键喂宠物、戳泡泡。想看钱涨？填班表就能估算今天的工资。",
-      "desc_prev": "摸鱼发薪局：左键点鱼放烟花，右键喂鱼或在 DSH 工作台上戳泡泡。"
-    },
-    {
-      "full_name": "WantToSnuggle/dsh-cocos-workbench",
-      "previous": "other",
-      "current": "tool",
-      "desc_now": "DSH 插件：在 DSH 里驱动 Cocos Creator 4 项目——建项目、异步构建、本地预览、场景 MCP 工具与右侧栏工作台。",
-      "desc_prev": null
+      "previous": "web-ui",
+      "current": "other",
+      "desc_now": "摸鱼发薪局 · DSH 工作台桌宠。摸摸鱼背放烟花，甩竿捞班味，金漂一钩捞两件。另有戳泡泡、换装和每日新梗。",
+      "desc_prev": "摸鱼发薪局 · DSH 摸鱼桌宠。等 AI 干活时，点一下金鱼放烟花，右键喂宠物、戳泡泡。想看钱涨？填班表就能估算今天的工资。"
     }
   ]
 }
