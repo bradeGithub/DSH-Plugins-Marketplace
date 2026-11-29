@@ -1,41 +1,55 @@
 {
-  "generated_at": "2026-11-29T07:03:47.798Z",
-  "count": 5,
+  "generated_at": "2026-11-29T15:41:26.670Z",
+  "count": 7,
   "items": [
     {
-      "full_name": "CalmSun/dsh-aupdate",
+      "full_name": "fyjgtddco/DSH-SW-and-CAD",
+      "previous": "memory",
+      "current": "web-ui",
+      "desc_now": "将你的DeepSeek Harenss变成一个专业级的覆盖设计方案到建模到仿真的工程Agent，并且完全免费。Turn your DeepSeek Harness into a professional-grade engineering agent for coverage design, modeling, and simulation, completely free of charge.",
+      "desc_prev": "（不是不更新了，只是目前在看论文和学习相关知识，所以会极慢更的）担心AI在SW上面画的好看，实际组装又是另外一个事故？有这个项目在！材料、力学、规范三重校核，凭可追溯证据交付工图。让AI画的图真正能进入工程世界，而不是只是一个漂亮的玩具"
+    },
+    {
+      "full_name": "GongYuanCaiJi/dsh-understand-anything",
+      "previous": "notify",
+      "current": "other",
+      "desc_now": "理解任何东西技能包（移植自 Understand-Anything）",
+      "desc_prev": "理解任何东西技能包（移植自 Understand-Anything）"
+    },
+    {
+      "full_name": "scifmat/dsh-bidgenie",
+      "previous": "web-ui",
+      "current": "document",
+      "desc_now": "BidGenie 是 DSH（DeepSeek Harness） 的投标技术方案插件：读取招标文件，提取关键信息，生成大纲与正文，完成审查与优化，最后导出可直接交付的 Word。",
+      "desc_prev": "BidGenie 是专为 DSH（DeepSeek Harness）打造的投标技术方案撰写插件。作为投标专员，我们深知写标书的痛苦，因此它被设计成一个具备高智能、工程化、防漏项、可随时中断并恢复的技术标撰写智能体"
+    },
+    {
+      "full_name": "aiml-kiki/dsh-disk-ops",
       "previous": "other",
-      "current": "resource",
-      "desc_now": "DSH 插件定时更新器：只读 dist-tags、串行安装、就地生效不重启，可看全部版本并回滚。Scheduled updater for installed DSH plugins — dist-tags only, one install at a time, applied in place without a restart, with a version list and rollback.",
-      "desc_prev": "Scheduled updater for installed DSH plugins: reads dist-tags only, installs one package at a time, applies changes without a restart, and keeps an update history you can roll back."
+      "current": "conversation",
+      "desc_now": "DSH Desktop 的磁盘空间与历史资产插件：treemap 清理计划 + 工作区健康 / 会话归档 / 只读产物库。",
+      "desc_prev": "DSH Desktop plugin: treemap disk inspection with linked cleanup suggestions and a reviewed trash plan (macOS)."
     },
     {
-      "full_name": "lilinshuei/codeforge-team",
-      "previous": "tool",
-      "current": "coding",
-      "desc_now": "CodeForge Team 3.0: a 40-agent delivery protocol for DeepSeek Harness, Qoder, WorkBuddy, Claude Code, Codex CLI and AGENTS.md hosts — M0–M4 specs, context engine and local runtime tools. | 代码工坊专家团 3.0：支持 DeepSeek Harness、Qoder、WorkBuddy、Claude Code、Codex CLI 与 AGENTS.md 宿主的 40 人交付协议，含 M0–M4 规格、上下文引擎与本地运行时。",
-      "desc_prev": "40 人 Agent 软件交付团队 · 你觉得自己玩 Agent 就可以不要考虑 PC 性能消耗的话，就来试试这个 Agent 团吧！记得叫他们火力全开！ | A 40-agent software delivery team for DeepSeek Harness — tell them to go full throttle."
+      "full_name": "zztdandan/dsh-opencode-go-quota-settings",
+      "previous": "web-ui",
+      "current": "tool",
+      "desc_now": "DSH plugin: OpenCode GO quota, model manager and connection settings in one settings page — validated multi-key manager with manual switching and optional aliases, the selected key drives both the opencode-go model route and the quota, same-origin proxies and a /opencode-go-quota command",
+      "desc_prev": "DSH plugin: OpenCode GO plan quota in Settings (no sidebar widget), same-origin usage proxy, /opencode-go-quota command"
     },
     {
-      "full_name": "lilinshuei/novel-atlas",
+      "full_name": "bit0620/dsh-regress",
       "previous": "other",
       "current": "tool",
-      "desc_now": "Turn a novel into an offline world you can explore — reader, world map, character network and growth curves from one command. | 把一本小说变成能读、能点、能探索的离线世界｜阅读器、世界地图、人物关系、成长曲线，一条命令出成品。",
-      "desc_prev": "把一本小说变成能读、能点、能探索的离线世界｜阅读器、世界地图、人物关系、成长曲线，一条命令出成品。"
+      "desc_now": "Regression testing for DeepSeek Harness agents: YAML eval suites, headless runs, deterministic checks, baseline gates, HTML and JUnit reports.",
+      "desc_prev": "pytest for DeepSeek Harness agents: YAML eval suites, headless regression runs, baseline gates, and HTML reports."
     },
     {
-      "full_name": "AeolusJack/d01-suite",
-      "previous": "conversation",
-      "current": "other",
-      "desc_now": "D-01 suite: market board + quant machine as DeepSeek Harness plugins",
-      "desc_prev": "D-01 suite: market board + quant machine as DeepSeek Harness plugins"
-    },
-    {
-      "full_name": "bytedd/dsh-plugin-feishu-prompt-library",
-      "previous": "document",
-      "current": "memory",
-      "desc_now": "DeepSeek Harness（DSH）提示词知识库：从网页、视频和图片链接提取提示词，本地优先管理，自动同步飞书/Lark Base。",
-      "desc_prev": "我的词库：DSH 飞书提示词库插件，本地优先、跨平台，并自动同步到飞书多维表格。"
+      "full_name": "16bh/dsh-hhc",
+      "previous": "coding",
+      "current": "conversation",
+      "desc_now": "DeepSeek Harness 程序员日历：会话标题栏显示今天日期、星期和农历，点开是自己的日历页",
+      "desc_prev": "Programming calendar for DeepSeek Harness: a conversation-header icon showing today's date, weekday, lunar date and your own calendar page."
     }
   ]
 }
