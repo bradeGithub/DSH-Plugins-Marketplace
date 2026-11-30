@@ -1,13 +1,34 @@
 {
-  "generated_at": "2026-11-30T00:11:45.401Z",
-  "count": 1,
+  "generated_at": "2026-11-30T07:34:47.517Z",
+  "count": 4,
   "items": [
     {
-      "full_name": "DrizzleGig/dsh-novel-punctuation",
+      "full_name": "ChenYichener/dsh-nce",
+      "previous": "web-ui",
+      "current": "memory",
+      "desc_now": "Learn New Concept English Book 1 inside DeepSeek Harness: a daily study loop (listen → dictation → intensive reading → shadowing → back-translation → exercises), 144 lessons, human audio, Anki-style SRS flashcards, a mistake notebook, and fillable exercise papers graded by your own model.",
+      "desc_prev": "144 New Concept English Book 1 lessons in one DSH panel — one page per lesson, SRS flashcards, and exercise papers graded by your own model."
+    },
+    {
+      "full_name": "fabulousnm/HiFairy",
       "previous": "other",
-      "current": "tool",
-      "desc_now": "从你喜欢的小说和你的作品中，学习独特的标点习惯。写前生成标点简报，写后检查全文，支持按章批量体检、指纹对比和规则调整。无论是分号、破折号、对话提示语，还是省略号、引号和括号，都可以按照你的标点指纹进行调整。只改标点，不改字词，每条修改都能单独撤销。全程本地运行，不联网、不调用模型，语料不保存整本原文。规范硬错误始终保留，不会因为个人偏好而被忽略。",
-      "desc_prev": "DSH 小说插件·标点（0.0.0 占位）"
+      "current": "agent",
+      "desc_now": "模仿绝区零智能体Fairy,面向 Android 环境的agent助手",
+      "desc_prev": null
+    },
+    {
+      "full_name": "qinghong-hash/dsh-cabin-chat",
+      "previous": "conversation",
+      "current": "web-ui",
+      "desc_now": "把小屋世界（Cabin World）的游戏内聊天接到 DSH 伙伴身上：游戏里的消息她会接话、发表情、收送礼，头顶显示心情与情绪值；游戏更新后自动把改动补回。",
+      "desc_prev": "????(Cabin World)? DSH ???????:???????????????,?????????"
+    },
+    {
+      "full_name": "project-felys/dsh-background-image",
+      "previous": "other",
+      "current": "web-ui",
+      "desc_now": "Wallpaper for DeepSeek Harness",
+      "desc_prev": "Background Image for DeepSeek Harness"
     }
   ]
 }
