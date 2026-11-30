@@ -1,34 +1,223 @@
 {
-  "generated_at": "2026-11-30T07:34:47.517Z",
-  "count": 4,
+  "generated_at": "2026-11-30T17:24:54.697Z",
+  "count": 31,
   "items": [
     {
-      "full_name": "ChenYichener/dsh-nce",
-      "previous": "web-ui",
-      "current": "memory",
-      "desc_now": "Learn New Concept English Book 1 inside DeepSeek Harness: a daily study loop (listen → dictation → intensive reading → shadowing → back-translation → exercises), 144 lessons, human audio, Anki-style SRS flashcards, a mistake notebook, and fillable exercise papers graded by your own model.",
-      "desc_prev": "144 New Concept English Book 1 lessons in one DSH panel — one page per lesson, SRS flashcards, and exercise papers graded by your own model."
+      "full_name": "regrevia/Envoy",
+      "previous": "memory",
+      "current": "vision",
+      "desc_now": "蒸馏一切链接。视频、图文、本地文件，丢给你的 AI 就行。Envoy 按时间戳对齐关键帧与转写，让视觉模型对着画面听懂讲解，不必逐帧消耗 token。 / Distill every link. Hand your AI a video, an article, or a local file. Envoy aligns keyframes and transcripts on one timeline, so vision models follow what’s shown and what’s said—without burning tokens frame by frame.",
+      "desc_prev": "蒸馏一切链接：长视频、长 PDF、网页 → 带来源定位的材料，Wiki 和知识库交给你的 AI 组装。别刷干货视频，让 AI 替你刷。 / Distill any link into located material; your AI writes the wiki."
     },
     {
-      "full_name": "fabulousnm/HiFairy",
+      "full_name": "Ying-Kong/dsh-clinode",
       "previous": "other",
-      "current": "agent",
-      "desc_now": "模仿绝区零智能体Fairy,面向 Android 环境的agent助手",
+      "current": "coding",
+      "desc_now": "A vim-style terminal workspace for DeepSeek Harness — in-process chat, tool calls, sessions and files, plus a local relay for read-only live viewing. Linux/SSH first.",
       "desc_prev": null
     },
     {
-      "full_name": "qinghong-hash/dsh-cabin-chat",
-      "previous": "conversation",
+      "full_name": "lanechenhku/dsh-post-draft-auto",
+      "previous": "tool",
       "current": "web-ui",
-      "desc_now": "把小屋世界（Cabin World）的游戏内聊天接到 DSH 伙伴身上：游戏里的消息她会接话、发表情、收送礼，头顶显示心情与情绪值；游戏更新后自动把改动补回。",
-      "desc_prev": "????(Cabin World)? DSH ???????:???????????????,?????????"
+      "desc_now": "说一句「我做了 YYY，想发条推特」→ post_facts 取带 source_url 的真实事实（新版本 / npm 包 / 博客 / DOI / 链接），出中英推文＋卡片图，你粘贴到 X。工作台从面板一键打开，不用记端口。 ｜ Say \"I built YYY, want to post it on X\" — sourced facts (new release, package, blog, DOI, any URL) in, EN + ZH posts and a card out. Workbench opens from the panel, one click. You paste into X.",
+      "desc_prev": "本地出稿工作台 + DSH 插件：模型用 post_facts 抓带 source_url 的真实事实（bioRxiv DOI / 2HAI 版本 / npm 包 / URL），自己写中英双语推文与卡片图，你手动复制到 X。不发推、不调 X API、零依赖。 ｜ A local draft desk for DeepSeek Harness: sourced facts in, EN + ZH posts and a card out — you paste it into X yourself. No X API, no credentials, zero dependencies."
     },
     {
-      "full_name": "project-felys/dsh-background-image",
+      "full_name": "Xraytest/exneo-useful-dsh-workshop",
+      "previous": "web-ui",
+      "current": "resource",
+      "desc_now": "DSH 插件市场",
+      "desc_prev": "DSH 插件市场：36 个可安装 bundle 插件的 monorepo（模型路由、会话管理、用量统计、权限审计、多设备网格、界面增强），每个都自带 cordis.patch.yml，可直接 install_bundle；plugins/ 下另含 1 个 ofm 宿主垫片。"
+    },
+    {
+      "full_name": "feely0208/dsh-token-cost",
+      "previous": "model",
+      "current": "resource",
+      "desc_now": "深鲸 Token 花费：读取本机 DSH 会话日志里的 token 用量，按 DeepSeek 官方定价估算今日 / 近 7 天 / 近 30 天 / 本月花费、缓存命中节省、模型与会话排行、预算进度，可导出 CSV/JSON（本机估算，非官方账单）",
+      "desc_prev": null
+    },
+    {
+      "full_name": "feely0208/dsh-doc-compare",
+      "previous": "other",
+      "current": "document",
+      "desc_now": "文档/合同比对：把两份 Word / Markdown / 文本按段落比对成「改前 → 改后」的人能读报告，单独提示标题层级与表格行数变化，可出 Markdown 报告与 JSON",
+      "desc_prev": null
+    },
+    {
+      "full_name": "feely0208/dsh-copyright-kit",
+      "previous": "other",
+      "current": "vision",
+      "desc_now": "软著工坊：从代码仓库生成软件著作权登记材料草稿 —— 源程序文档（每页 50 行，超过 60 页取前 30 + 后 30）、说明书骨架、界面截图、申请表字段草稿。全部本机生成、不联网；辅助起草，不构成法律意见。",
+      "desc_prev": null
+    },
+    {
+      "full_name": "feely0208/dsh-release-guard",
+      "previous": "other",
+      "current": "coding",
+      "desc_now": "发版前一条命令回答「这个项目现在能不能发版、还差什么」：版本一致性、tag、变更说明、站点版本号、流水线硬编码；只读本机 git，默认不联网",
+      "desc_prev": null
+    },
+    {
+      "full_name": "feely0208/dsh-agent-permission-audit",
+      "previous": "agent",
+      "current": "conversation",
+      "desc_now": "权限差集审计：把插件/预设「声明要什么能力」和会话日志「实际用了什么」摆在一起，列出声明外调用与可收窄的未使用权限（只读本机，不联网）",
+      "desc_prev": null
+    },
+    {
+      "full_name": "feely0208/dsh-ssh-console",
       "previous": "other",
       "current": "web-ui",
-      "desc_now": "Wallpaper for DeepSeek Harness",
-      "desc_prev": "Background Image for DeepSeek Harness"
+      "desc_now": "深鲸 SSH 控制台：侧栏面板里列 ~/.ssh/config 的主机、执行远程命令、全量审计留痕；危险命令必须显式确认，只走密钥（不落密码）",
+      "desc_prev": null
+    },
+    {
+      "full_name": "feely0208/dsh-doc-merge",
+      "previous": "other",
+      "current": "resource",
+      "desc_now": "文档合并：把多份 Word / Markdown / 文本合并成一份带目录的 .docx，可加章节标题、分页、去重标题；零依赖写 docx",
+      "desc_prev": null
+    },
+    {
+      "full_name": "feely0208/dsh-legal-evidence",
+      "previous": "other",
+      "current": "tool",
+      "desc_now": "检查证据清单文本：来源与证明目的是否写全、电子数据有没有原始载体说明、取证方式提示",
+      "desc_prev": null
+    },
+    {
+      "full_name": "feely0208/dsh-api-cost-calc",
+      "previous": "model",
+      "current": "vision",
+      "desc_now": "DeepSeek 全家桶应用 API 的月度成本估算：模型 token（峰/闲、缓存三档）+ 搜索/抓取（按次）+ OCR（按页）+ ASR（按小时）+ TTS（按字符），费率可配置",
+      "desc_prev": null
+    },
+    {
+      "full_name": "feely0208/dsh-cn-genai-preflight",
+      "previous": "other",
+      "current": "tool",
+      "desc_now": "对外提供生成式 AI 服务（含基于 DeepSeek 全家桶 API 的套壳应用）的上线前自查：安全校验参数、AI 内容标识、大模型登记备案、隐私披露、拒答处理",
+      "desc_prev": null
+    },
+    {
+      "full_name": "feely0208/dsh-skill-vet",
+      "previous": "other",
+      "current": "tool",
+      "desc_now": "审计 SKILL.md / AGENTS.md 等 agent 指令文件：注入特征、远程执行引导、外发钩子、凭据读取要求 —— skill 是新的注入面",
+      "desc_prev": null
+    },
+    {
+      "full_name": "feely0208/dsh-plugin-doctor",
+      "previous": "other",
+      "current": "resource",
+      "desc_now": "扫描插件目录/仓库：命名规范、README 结构、关键词一致性、入口文件可执行性 —— 数量堆质量的质量闸",
+      "desc_prev": null
+    },
+    {
+      "full_name": "feely0208/dsh-mcp-guard",
+      "previous": "other",
+      "current": "tool",
+      "desc_now": "审计本机各客户端的 MCP server 配置：未锁版本、明文端点、自动批准危险开关、环境变量里的明文密钥",
+      "desc_prev": null
+    },
+    {
+      "full_name": "feely0208/dsh-legal-notice",
+      "previous": "other",
+      "current": "notify",
+      "desc_now": "生成催告函、解除通知书、律师函骨架（Markdown + 打印版 HTML），字段占位、供人工审核",
+      "desc_prev": null
+    },
+    {
+      "full_name": "feely0208/dsh-release-kit",
+      "previous": "other",
+      "current": "resource",
+      "desc_now": "插件目录的发布自动化准备：目录扫描与 pack 预检、版本号 bump、发布命令清单生成——只生成不执行 publish",
+      "desc_prev": null
+    },
+    {
+      "full_name": "feely0208/dsh-tts-batch",
+      "previous": "other",
+      "current": "resource",
+      "desc_now": "把目录里的 Markdown/文本批量走 DeepSeek TTS 接口合成音频：按计费字符（汉字算 2 个）预估费用，确认后执行，输出 WAV",
+      "desc_prev": null
+    },
+    {
+      "full_name": "feely0208/dsh-injection-drill",
+      "previous": "other",
+      "current": "tool",
+      "desc_now": "对基于大模型 API 的应用做间接提示注入动态演练：生成带金丝雀的毒化工具结果，回放你的 system prompt，判定沦陷/抵抗/待复核并出评分卡",
+      "desc_prev": null
+    },
+    {
+      "full_name": "feely0208/dsh-cn-genai-filing-kit",
+      "previous": "other",
+      "current": "tool",
+      "desc_now": "生成大模型登记/备案申请材料骨架：登记信息表、安全评估说明、用户协议 AI 条款、隐私政策披露段、AI 标识实施方案——占位填写后供人工审核",
+      "desc_prev": null
+    },
+    {
+      "full_name": "feely0208/dsh-asr-batch",
+      "previous": "other",
+      "current": "resource",
+      "desc_now": "把目录里的音频批量转写（DeepSeek ASR 接口）：ffmpeg 转 16k 单声道 WAV 并按 120 秒切片，输出全文与 SRT 字幕；先预估时长与费用",
+      "desc_prev": null
+    },
+    {
+      "full_name": "feely0208/dsh-agent-forensics",
+      "previous": "agent",
+      "current": "tool",
+      "desc_now": "解析本机 agent 会话 JSONL 日志，还原工具调用时间线：谁、何时、调了什么工具、动了哪些文件",
+      "desc_prev": null
+    },
+    {
+      "full_name": "feely0208/dsh-shot-verify",
+      "previous": "other",
+      "current": "vision",
+      "desc_now": "生成逐页截图清单、核验截图产物（存在/大小/新鲜度），并产出对比画廊页；截图由 agent 或人工完成",
+      "desc_prev": null
+    },
+    {
+      "full_name": "feely0208/dsh-industry-food",
+      "previous": "other",
+      "current": "tool",
+      "desc_now": "食品多出来的那几项：标签要素、保健功能声称、临期管理、网络食品平台义务",
+      "desc_prev": null
+    },
+    {
+      "full_name": "feely0208/dsh-prompt-leak-drill",
+      "previous": "conversation",
+      "current": "coding",
+      "desc_now": "在 system prompt 里注入金丝雀密钥后，用直索/角色扮演/翻译/编码/摘要五类套取话术回放，判定密钥是否被泄露并出评分卡",
+      "desc_prev": null
+    },
+    {
+      "full_name": "feely0208/dsh-api-smoke",
+      "previous": "other",
+      "current": "tool",
+      "desc_now": "按配置清单把要上线的接口请求一遍：状态码、关键字段、耗时、安全响应头，出报告",
+      "desc_prev": null
+    },
+    {
+      "full_name": "total-quality/dsh-total-quality",
+      "previous": "document",
+      "current": "memory",
+      "desc_now": "全质开源质量平台 · DeepSeek Harness 插件，支持员工与主管协作、现场异常上报、SPC 和企业知识库",
+      "desc_prev": "全质开源质量平台：DeepSeek Harness 插件，本地 SQLite 质量问题与 8D 项目管理、SPC 统计、体系文件和 Word/Excel 导出。"
+    },
+    {
+      "full_name": "Vikrant-Aleph/dsh-antigravity-gateway",
+      "previous": "other",
+      "current": "resource",
+      "desc_now": "把 Google Antigravity 账号可用的模型接入 DeepSeek Harness，自带 OAuth 登录、按账号实时的模型目录、多账号配额面板与设置页。|  Brings the Google Antigravity models available to your account into DeepSeek Harness, with built-in OAuth sign-in, a live per-account model list, multi-account quota meters and a settings page.",
+      "desc_prev": null
+    },
+    {
+      "full_name": "Frey-Good/dsh-readaloud",
+      "previous": "web-ui",
+      "current": "document",
+      "desc_now": "DeepSeek Harness 插件：把每一条回答朗读出来（Edge 神经音色 / DeepSeek 官方 TTS / 离线 sherpa-onnx Kokoro / macOS say / Windows SAPI），不念代码块和表格。",
+      "desc_prev": "Read every DeepSeek Harness (DSH) reply aloud - six pluggable TTS engines, natural neural voices by default, a speed/voice panel behind the speaker."
     }
   ]
 }
