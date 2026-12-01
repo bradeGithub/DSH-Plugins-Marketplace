@@ -1,13 +1,83 @@
 {
-  "generated_at": "2026-11-30T21:39:27.800Z",
-  "count": 1,
+  "generated_at": "2026-12-01T11:01:23.472Z",
+  "count": 11,
   "items": [
     {
+      "full_name": "AIpRoBuilder/FlowX",
+      "previous": "coding",
+      "current": "conversation",
+      "desc_now": "A workflow compiler for AI agents. Turn natural-language intent into executable workflows that can be built, tested, run, and evolved through feedback.",
+      "desc_prev": "MCP server and Python SDK that generates, runs and refines AI agent workflows from natural language (Generative Workflow, A2A, FastAPI)."
+    },
+    {
+      "full_name": "TryToFindHeart/dsh-feishu-mcp",
+      "previous": "notify",
+      "current": "tool",
+      "desc_now": "在飞书里用一个机器人指挥 DeepSeek Harness 干活：私聊发文本、图片、文件或文件夹，机器人每轮用卡片回报结果。应用机器人长连接，扫码建应用即可用，无需公网回调。支持点卡片审批/回答问题、四档权限按对话隔离、会话绑定与静默跟随；/model 切换模型、/id 查看状态、/last 随时找回上一条回复（过滤思考过程、保留格式、超长自动分页）。",
+      "desc_prev": "DeepSeek Harness 飞书插件：私聊指挥 DSH（文本/图片/文件/文件夹），每轮结果卡片强提醒；扫码建应用、长连接无需公网回调。模型小字与 /model 切换、/id 会话状态、/current 找回上一条 DSH 回复（过滤思考过程、保留格式、支持冷启动）、审批/提问卡、Typing、会话按钮切换，群 Webhook 与应用机器人双通道。"
+    },
+    {
+      "full_name": "yangdw2024/gaussian-dsh-plugin",
+      "previous": "other",
+      "current": "tool",
+      "desc_now": "DeepSeek Harness (DSH) plugin for Gaussian 16: SMILES-to-3D, input generation, serial job management, output parsing, and Multiwfn/VMD post-processing.",
+      "desc_prev": "DeepSeek Harness (DSH) plugin for Gaussian 16: SMILES-to-3D, input generation, serial job management, output parsing, and Multiwfn/VMD post-processing."
+    },
+    {
+      "full_name": "matrix1001/dsh-application-harness",
+      "previous": "other",
+      "current": "tool",
+      "desc_now": "DeepSeek Harness 的应用运行与互联层：应用自带数据、页面、权限与调用历史，人和 AI 走同一套操作 ｜ Unofficial app runtime & interconnect layer for DeepSeek Harness.",
+      "desc_prev": "NEXT GEN application platform based on Deepseek Harness"
+    },
+    {
       "full_name": "lanechenhku/dsh-claude-project-ui",
-      "previous": "web-ui",
+      "previous": "memory",
+      "current": "web-ui",
+      "desc_now": "Claude Projects 式的项目界面，一个包搞定。而且比A社的更好。DSH 侧栏「项目看板」把项目、讨论串与任务铺在一屏，回报自动变任务，项目可挂多个辅助文件夹（系统原生选择器），中英双语。已内置 @kyf-eng/dsh-threads（MIT），不用另装；装了上游会提示并一键停用。 Claude-Projects-style project UI for DSH: projects, threads and tasks on one board, extra folders, reports become tasks. Better than the one from A. Built-in dsh-threads (MIT) — no second install.",
+      "desc_prev": "想要 Claude Projects 的项目界面，就用它：DeepSeek Harness 侧栏「项目看板」页签把项目、讨论串与任务铺在一屏，每个项目可挂多个辅助文件夹（系统原生选择器），讨论串回报自动变任务，中英双语、设置面板直改。@kyf-eng/dsh-threads 可选，装了共存不冲突，没装也能用知识库、简报与文件夹。 Claude-Projects-style project UI for DSH: one page for projects, threads and tasks; extra folders per project; reports become tasks. dsh-threads optional, no conflict."
+    },
+    {
+      "full_name": "Faustinchain/dsh-jarvis-boot",
+      "previous": "other",
+      "current": "web-ui",
+      "desc_now": "J.A.R.V.I.S.-style arc-reactor boot animation for the DeepSeek Harness web GUI: HUD rings, boot log, progress gate, a shutter-split reveal, and an optional red/gold inner skin.",
+      "desc_prev": "J.A.R.V.I.S.-style arc-reactor boot animation for the DeepSeek Harness web GUI"
+    },
+    {
+      "full_name": "LXMH1982/dsh-windows-agents",
+      "previous": "conversation",
+      "current": "coding",
+      "desc_now": "DeepSeek Harness 子代理角色组：六个具名子代理（代码审查者、调试工程师、前端工程师、LLM 架构师、研究分析师、安全审计员）+ 白名单委派工具 agent 与结构化委派工具 agent_json。",
+      "desc_prev": "DeepSeek Harness 插件：在设置里编辑每个会话都会加载的用户全局 AGENTS.md。"
+    },
+    {
+      "full_name": "MistRipple/dsh-powertools",
+      "previous": "other",
+      "current": "tool",
+      "desc_now": "DeepSeek Harness toolbox for session usage and recovery, MCP diagnostics, skills, schedules, and conversation-aware prompt rewriting.",
+      "desc_prev": null
+    },
+    {
+      "full_name": "16bh/dsh-session-workspaces",
+      "previous": "conversation",
+      "current": "web-ui",
+      "desc_now": "把会话里碰过的每个工作区、它的当前分支和 MR 链接收进会话头部与右侧栏面板的 DeepSeek Harness 插件",
+      "desc_prev": "DeepSeek Harness 会话工作区管理插件：按工作区归档、切换和查找会话"
+    },
+    {
+      "full_name": "Violet-Amethyst/meeting-crew",
+      "previous": "tool",
       "current": "memory",
-      "desc_now": "想要 Claude Projects 的项目界面，就用它：DeepSeek Harness 侧栏「项目看板」页签把项目、讨论串与任务铺在一屏，每个项目可挂多个辅助文件夹（系统原生选择器），讨论串回报自动变任务，中英双语、设置面板直改。@kyf-eng/dsh-threads 可选，装了共存不冲突，没装也能用知识库、简报与文件夹。 Claude-Projects-style project UI for DSH: one page for projects, threads and tasks; extra folders per project; reports become tasks. dsh-threads optional, no conflict.",
-      "desc_prev": "把 Claude Code 的项目 + 讨论串体验搬进 DSH：主对话当 lead 派活、回报自动汇总成看板与任务，最多 6 个讨论串并发、上下文自动接续，按项目挂多个文件夹、面板中英双语——接近 Claude（Opus 5.5 一代）的项目功能，基于 @kyf-eng/dsh-threads。 ｜ Claude-style Projects + Threads for DSH: lead/thread split, auto-delegate, report roll-up into tasks, 6 threads, carried context, extra folders, bilingual — close to Claude (Opus 5.5 era)."
+      "desc_now": "Meeting Crew is an AI meeting assistant for DeepSeek Harness with live transcription, reply suggestions, and summaries.",
+      "desc_prev": "Meeting Crew is an AI meeting assistant for DeepSeek Harness with live transcription, reply suggestions, and summaries."
+    },
+    {
+      "full_name": "U-first/dsh-magpie-tunnel",
+      "previous": "web-ui",
+      "current": "tool",
+      "desc_now": "零二进制双引擎 DeepSeek Harness Cloudflare Tunnel 插件（内置 14.7KB Worker WS 免费部署 + cloudflared），将本地 Magpie / OpenAI 网关安全转发至任意设备与客户端 | Zero-binary dual-engine DSH Cloudflare Tunnel plugin for local Magpie / OpenAI gateways.",
+      "desc_prev": "DSH 插件：通过 Cloudflare Tunnel 将本地 Magpie / OpenAI 兼容模型接口安全转发至跨网任意设备（支持 Cherry Studio、ChatBox、Cursor、LobeChat、Open WebUI、移动端 dsh-go 等） | Expose local Magpie / OpenAI-compatible gateways over HTTPS via Cloudflare Tunnel to any device across networks."
     }
   ]
 }
