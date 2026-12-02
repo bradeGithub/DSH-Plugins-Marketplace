@@ -1,55 +1,62 @@
 {
-  "generated_at": "2026-12-02T00:32:53.462Z",
-  "count": 7,
+  "generated_at": "2026-12-02T11:05:32.028Z",
+  "count": 8,
   "items": [
     {
-      "full_name": "qikairo7/dsh-web-search",
-      "previous": "resource",
-      "current": "tool",
-      "desc_now": "DeepSeek Harness 的搜索抓取，不走官方付费接口：十二家后端的免费额度接在一处，装上就能用",
-      "desc_prev": "DeepSeek Harness 的免费联网插件：免 Key 即用的网络搜索与网页抓取，多后端聚合、失败自动回退"
-    },
-    {
-      "full_name": "veritaswiki/dsh-caffeinate",
-      "previous": "other",
-      "current": "conversation",
-      "desc_now": "macOS-only sleep guard for DeepSeek Harness: /usr/bin/caffeinate holds a power assertion only while an agent turn runs (running-only by default, up to 15s start/stop delay), opt-in always mode for the whole session, and /keepawake reports or switches at runtime.",
-      "desc_prev": "Runs macOS caffeinate bound to the DSH host process with -w and exposes /keepawake to report and switch sleep-prevention modes."
-    },
-    {
-      "full_name": "veritaswiki/dsh-macos-notifier",
-      "previous": "conversation",
-      "current": "notify",
-      "desc_now": "Posts a macOS notification titled with the session name when a session finishes a turn, plus a card that always appears in the app (9s focused / 60s unfocused); clicking either returns to the session. No osascript, no child process.",
-      "desc_prev": "Posts a macOS notification titled with the session name when a session finishes a turn; clicking it returns to that session."
-    },
-    {
-      "full_name": "ppmchen/dsh-timeback",
-      "previous": "other",
-      "current": "memory",
-      "desc_now": "ababTimeback: conversation map with workspace snapshots, Markdown notes board and rewind for DeepSeek Harness",
-      "desc_prev": "abab"
-    },
-    {
-      "full_name": "REDSTONE440/dsh-exp-report-prompt",
-      "previous": "conversation",
-      "current": "tool",
-      "desc_now": "为 DeepSeek Harness（DSH）写的一个会生成\"实验报告提示词\"的小插件：把文件夹、科目、参考资料、过程记录及数据、模板和备注拼成一段完整提示词，你确认后再交给模型。 \"老实写实验报告，很无趣吧。\"",
-      "desc_prev": null
-    },
-    {
-      "full_name": "sainandan2005/dsh-chat-delete",
+      "full_name": "LarryE135/dsh-flash-presets",
       "previous": "tool",
-      "current": "conversation",
-      "desc_now": "Permanent chat deletion for DeepSeek Harness",
-      "desc_prev": "Permanent chat deletion for DeepSeek Harness — a profile bundle that removes a session's log, projection checkpoint and workspace bookkeeping, documented as a case study."
+      "current": "coding",
+      "desc_now": "降低 DeepSeek V4.1 Flash 的 Token 消耗（精简预设 + 计划模式 + 内置 Windows fl-bash）/ Raising token efficiency for DeepSeek V4.1 Flash without losing performance",
+      "desc_prev": "降低Deepseek v4.1flash的Token消耗/Raising Token efficiency without lossing performance(Works for v4.1flash)"
     },
     {
-      "full_name": "OmegaLab2026/dsh-superagent",
+      "full_name": "Fish-under-sea/dsh-our-free-model-fish",
+      "previous": "model",
+      "current": "other",
+      "desc_now": "[已归档] DSH 插件（dsh-our-free-model Fork）：汇聚免费渠道模型与本地网关，新增隐藏分组开关与按面积计价",
+      "desc_prev": "DSH 插件（上游 Ebony-Vinyl/dsh-our-free-model 的 Fork）：把 13 个免费渠道与免费模型并入官方模型选择器，自带渠道网关供其它本地 harness 反代；本 Fork 新增「隐藏渠道模型分组」总开关与按面积计价。"
+    },
+    {
+      "full_name": "240xu/dsh-websearch",
+      "previous": "tool",
+      "current": "resource",
+      "desc_now": "Unified web search provider for DeepSeek Harness (ctx.web): one provider id `unified` fans out to 15 backends concurrently, merges and URL-dedups results — Exa / Parallel / DDG / SearXNG keyless, Firecrawl / TinyFish opt-in, 9 key-gated via Settings credentials. 统一网页搜索聚合：15 后端并发扇出、去重合并，单后端失败不影响整体。",
+      "desc_prev": "Unified web search provider for DSH"
+    },
+    {
+      "full_name": "Fish-under-sea/dsh-agent-teams-fish",
+      "previous": "resource",
+      "current": "web-ui",
+      "desc_now": "DSH 插件（上游 NanmiCoder/dsh-agent-teams 的补充版）：AgentTeams 多智能体团队协作，内置 17 厂商 × 10 岗位头像与徽标｜常规维护",
+      "desc_prev": "DSH 插件（上游 NanmiCoder/dsh-agent-teams 的补充版）：AgentTeams 多智能体团队协作 —— 自然语言组队、任务依赖 DAG、信箱通信、右侧栏树状监测；随包自带 17 厂商 × 10 岗位头像与 17 个厂商徽标（286 个文件），支持自定义美术目录与中文岗位名。"
+    },
+    {
+      "full_name": "abbaababa/dsh-workplan",
+      "previous": "tool",
+      "current": "web-ui",
+      "desc_now": "一句话拆解任务、派各部门AI执行并硬核验收；三阶自适应规划（超难自动开Max）、Causal-Order/MACoT与90%+缓存极省Token；内置弱模型测试时增智（打回才升档/Best-of-2/RAT读验/原地纠偏/实时自适配）、防跑偏与成果打捞；面板适配手机与Mac。",
+      "desc_prev": "给 AI 助手装上「先出计划、再派活、随时看进度」的能力（新增 90%+ 缓存复用极省 Token、防跑偏失忆、99% 完工自动打捞与主动唤醒不傻等），安全证据对齐 ISO/IEC 15408:2026 结构，一条命令安装 / Plan-first multi-agent orchestration for AI assistants (90%+ KV-cache token savings, anti-drift anchor, auto-salvage & instant wake-up), ISO/IEC 15408:2026 evidence, one-command install"
+    },
+    {
+      "full_name": "Fish-under-sea/dsh-better-reasoning-effort-fish",
       "previous": "web-ui",
-      "current": "agent",
-      "desc_now": "DSH 侧栏里的多智能体工作台：需求变工单、Router 决策、Worker 执行、人工审批 | Multi-agent workbench for DeepSeek Harness (DSH)",
-      "desc_prev": "把 superagent 放进 DSH 侧栏：侧栏 UI + 内嵌 M1 内核与 M3 面板，装完即用"
+      "current": "other",
+      "desc_now": "[已归档] DSH 插件（dsh-better-reasoning-effort Fork）：模型页思考强度与输入模态编辑（后续版本将从 dsh-fish 与 npm 归档移除）",
+      "desc_prev": "DSH 插件（上游 HaoyueQin/dsh-better-reasoning-effort 0.5.2 的 Fork）：在官方「模型」页编辑卡里直接编辑每模型的思考强度（reasoningEfforts）与输入模态（input）声明，并支持一键适配；本 Fork 让出模型能力面板的席位。"
+    },
+    {
+      "full_name": "595708049/dsh-warm-charcoal-theme",
+      "previous": "web-ui",
+      "current": "coding",
+      "desc_now": "Comfort Light low-saturation light palette and Deep Forest dark palette for DeepSeek Harness, including code syntax colours.",
+      "desc_prev": "Warm Beige light palette and Dark Charcoal dark palette for DeepSeek Harness."
+    },
+    {
+      "full_name": "YSJ-Q/dsh-skill-menu-studio",
+      "previous": "web-ui",
+      "current": "other",
+      "desc_now": "DeepSeek Harness plugin: group skills by origin, manage slash-menu display, and change the invocation policy of user/project skills.",
+      "desc_prev": "DeepSeek Harness plugin: a left-sidebar panel that manages how skills appear in the / slash menu (name, description, visibility, order) without changing the skills themselves."
     }
   ]
 }
