@@ -1,62 +1,69 @@
 {
-  "generated_at": "2026-12-02T11:05:32.028Z",
-  "count": 8,
+  "generated_at": "2026-12-03T05:51:18.726Z",
+  "count": 9,
   "items": [
     {
-      "full_name": "LarryE135/dsh-flash-presets",
-      "previous": "tool",
-      "current": "coding",
-      "desc_now": "降低 DeepSeek V4.1 Flash 的 Token 消耗（精简预设 + 计划模式 + 内置 Windows fl-bash）/ Raising token efficiency for DeepSeek V4.1 Flash without losing performance",
-      "desc_prev": "降低Deepseek v4.1flash的Token消耗/Raising Token efficiency without lossing performance(Works for v4.1flash)"
+      "full_name": "elaina-agi/dsh-plugin-update-doctor",
+      "previous": "web-ui",
+      "current": "tool",
+      "desc_now": "Unofficial DSH plugin: update plugins the official marketplace cannot update (WSL environment, isolated dependencies) from inside DSH; plus central checks and batch updates. Windows x64.",
+      "desc_prev": "Independent DSH plugin for guarded batch online updates and diagnostics. v0.6.15 public testing; Windows x64."
     },
     {
-      "full_name": "Fish-under-sea/dsh-our-free-model-fish",
-      "previous": "model",
-      "current": "other",
-      "desc_now": "[已归档] DSH 插件（dsh-our-free-model Fork）：汇聚免费渠道模型与本地网关，新增隐藏分组开关与按面积计价",
-      "desc_prev": "DSH 插件（上游 Ebony-Vinyl/dsh-our-free-model 的 Fork）：把 13 个免费渠道与免费模型并入官方模型选择器，自带渠道网关供其它本地 harness 反代；本 Fork 新增「隐藏渠道模型分组」总开关与按面积计价。"
-    },
-    {
-      "full_name": "240xu/dsh-websearch",
-      "previous": "tool",
+      "full_name": "OrderG-X/dsh-chrome-bridge",
+      "previous": "coding",
       "current": "resource",
-      "desc_now": "Unified web search provider for DeepSeek Harness (ctx.web): one provider id `unified` fans out to 15 backends concurrently, merges and URL-dedups results — Exa / Parallel / DDG / SearXNG keyless, Firecrawl / TinyFish opt-in, 9 key-gated via Settings credentials. 统一网页搜索聚合：15 后端并发扇出、去重合并，单后端失败不影响整体。",
-      "desc_prev": "Unified web search provider for DSH"
+      "desc_now": "让 DeepSeek Harness (DSH) 直接操控你正在用的 Chrome（Native Messaging + CDP，免端口，已上架 Chrome 商店）· Drive your real Chrome browser from DSH via native CDP with 12 browser_* tools.",
+      "desc_prev": "DSH (DeepSeek Harness) browser plugin: your agent drives the Chrome you already use. Native messaging + real CDP, no port, no Connect button, 12 browser_* tools, on the Chrome Web Store. · 让 DSH 在你正在用的 Chrome 里动手。"
     },
     {
-      "full_name": "Fish-under-sea/dsh-agent-teams-fish",
-      "previous": "resource",
-      "current": "web-ui",
-      "desc_now": "DSH 插件（上游 NanmiCoder/dsh-agent-teams 的补充版）：AgentTeams 多智能体团队协作，内置 17 厂商 × 10 岗位头像与徽标｜常规维护",
-      "desc_prev": "DSH 插件（上游 NanmiCoder/dsh-agent-teams 的补充版）：AgentTeams 多智能体团队协作 —— 自然语言组队、任务依赖 DAG、信箱通信、右侧栏树状监测；随包自带 17 厂商 × 10 岗位头像与 17 个厂商徽标（286 个文件），支持自定义美术目录与中文岗位名。"
-    },
-    {
-      "full_name": "abbaababa/dsh-workplan",
+      "full_name": "OrderG-X/dsh-mobile",
       "previous": "tool",
       "current": "web-ui",
-      "desc_now": "一句话拆解任务、派各部门AI执行并硬核验收；三阶自适应规划（超难自动开Max）、Causal-Order/MACoT与90%+缓存极省Token；内置弱模型测试时增智（打回才升档/Best-of-2/RAT读验/原地纠偏/实时自适配）、防跑偏与成果打捞；面板适配手机与Mac。",
-      "desc_prev": "给 AI 助手装上「先出计划、再派活、随时看进度」的能力（新增 90%+ 缓存复用极省 Token、防跑偏失忆、99% 完工自动打捞与主动唤醒不傻等），安全证据对齐 ISO/IEC 15408:2026 结构，一条命令安装 / Plan-first multi-agent orchestration for AI assistants (90%+ KV-cache token savings, anti-drift anchor, auto-salvage & instant wake-up), ISO/IEC 15408:2026 evidence, one-command install"
+      "desc_now": "扫二维码在手机浏览器远程操控电脑上的 DSH 任务（内置 Cloudflare 隧道，随时审批和追问）· Use DeepSeek Harness from your phone: scan a QR code to watch, reply and approve tasks anywhere.",
+      "desc_prev": "Use DeepSeek Harness (DSH) from your phone: scan a QR code, watch and steer the tasks on your computer from anywhere via a free Cloudflare tunnel. · DSH 手机端：扫码在手机浏览器里看电脑上的任务。"
     },
     {
-      "full_name": "Fish-under-sea/dsh-better-reasoning-effort-fish",
-      "previous": "web-ui",
-      "current": "other",
-      "desc_now": "[已归档] DSH 插件（dsh-better-reasoning-effort Fork）：模型页思考强度与输入模态编辑（后续版本将从 dsh-fish 与 npm 归档移除）",
-      "desc_prev": "DSH 插件（上游 HaoyueQin/dsh-better-reasoning-effort 0.5.2 的 Fork）：在官方「模型」页编辑卡里直接编辑每模型的思考强度（reasoningEfforts）与输入模态（input）声明，并支持一键适配；本 Fork 让出模型能力面板的席位。"
+      "full_name": "CalmSun/dsh-aupdate",
+      "previous": "resource",
+      "current": "memory",
+      "desc_now": "DSH 插件定时更新器：串行安装、就地生效不重启；逐版更新说明、按包备份恢复、冲突体检、一键卸载、安全回滚。Scheduled updater for DSH plugins — applied in place without a restart, with per-version notes, package backups, conflict checks, uninstall and safe rollback.",
+      "desc_prev": "DSH 插件定时更新器：只读 dist-tags、串行安装、就地生效不重启，可看全部版本并回滚。Scheduled updater for installed DSH plugins — dist-tags only, one install at a time, applied in place without a restart, with a version list and rollback."
     },
     {
-      "full_name": "595708049/dsh-warm-charcoal-theme",
-      "previous": "web-ui",
+      "full_name": "Snail-Turbo/dsh-android-sandbox",
+      "previous": "tool",
       "current": "coding",
-      "desc_now": "Comfort Light low-saturation light palette and Deep Forest dark palette for DeepSeek Harness, including code syntax colours.",
-      "desc_prev": "Warm Beige light palette and Dark Charcoal dark palette for DeepSeek Harness."
+      "desc_now": "User-space fallback sandbox (write-gate & bash executor) for DeepSeek Harness on kernel-less Android hosts (locked GKI / no Landlock).",
+      "desc_prev": null
     },
     {
-      "full_name": "YSJ-Q/dsh-skill-menu-studio",
+      "full_name": "CarryChang/dsh-iot-studio",
+      "previous": "tool",
+      "current": "agent",
+      "desc_now": "品牌无关的 IoT 接入层：通过 provider 扩展设备品牌，内置小米/米家支持。",
+      "desc_prev": "通用 IoT 工作室插件 · 品牌无关的工具层：新设备配网即用，新品牌注册一个 provider 即接入，内置小米/米家 · Generic brand-neutral IoT layer plugin for DeepSeek Harness: pair a device and it just works, add a brand with one IotBrandProvider; xiaomi/mijia built-in (protocol adapted from al-one/hass-xiaomi-miot, Apache-2.0)"
+    },
+    {
+      "full_name": "lizhijie429/dsh-task-notifier",
       "previous": "web-ui",
-      "current": "other",
-      "desc_now": "DeepSeek Harness plugin: group skills by origin, manage slash-menu display, and change the invocation policy of user/project skills.",
-      "desc_prev": "DeepSeek Harness plugin: a left-sidebar panel that manages how skills appear in the / slash menu (name, description, visibility, order) without changing the skills themselves."
+      "current": "notify",
+      "desc_now": "DSH Host plugin: desktop notifications for task done/failed/blocked, pending approvals and questions (repeating reminders with sound), plus auto-continue after failed model requests. Branded Windows toasts, privacy mode, zero dependencies, Windows/macOS/Linux.",
+      "desc_prev": "DSH plugin: turn status notifications (Windows toasts branded with the DSH icon) + auto-continue after exhausted model-request retries"
+    },
+    {
+      "full_name": "veritaswiki/dsh-expert-panel",
+      "previous": "web-ui",
+      "current": "resource",
+      "desc_now": "DSH 专家团 (DSH Expert Panel) · DeepSeek Harness 插件：三阶段对抗式评审，硬性收口，所有模型只从 DSH 模型选择目录中选。",
+      "desc_prev": "多轮评审专家团 · DeepSeek Harness 插件：主力模型卡住时，用一次带硬性收口契约的跨模型对抗式评审，产出可直接执行的指派单"
+    },
+    {
+      "full_name": "gzxcaofei/Transformer-in-Transformer",
+      "previous": "other",
+      "current": "memory",
+      "desc_now": "这是将辩证法原则形式化的一个尝试和成果。一个 DSH（DeepSeek Harness）记忆插件：记的不是说过的话，而是论证的结构。  意识的发展不过是精神的活动和对自己的回忆。 —— 黑格尔《精神现象学》",
+      "desc_prev": "Dialectic Audit for DSH — 27-cell Q/M/P structure, inversion detection, nested attention. 辩证法检验：Transformer in Transformer."
     }
   ]
 }
