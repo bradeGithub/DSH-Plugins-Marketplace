@@ -1,69 +1,41 @@
 {
-  "generated_at": "2026-12-04T07:28:39.164Z",
-  "count": 9,
+  "generated_at": "2026-12-04T19:20:54.254Z",
+  "count": 5,
   "items": [
     {
-      "full_name": "upstash/skills",
+      "full_name": "MaxBill/dsh-file-explorer",
       "previous": "tool",
       "current": "coding",
-      "desc_now": "Upstash Redis, QStash & Vector skills for AI coding agents",
-      "desc_prev": "Collection of skills for Upstash"
+      "desc_now": "文件管理器：DSH里的文件工作台——文件浏览、预览、编辑、操作、开终端、把文件交给Agent（AI 助手），一个面板全部搞定。",
+      "desc_prev": "DeepSeek Harness中的文件管理插件，可以管理本地文件，并快捷的和会话等联动操作"
     },
     {
-      "full_name": "oxmumu3/ai-twin-starter",
+      "full_name": "ITC-cloud-soft/biz-ai",
       "previous": "conversation",
-      "current": "memory",
-      "desc_now": "Turn your existing work agent into an online twin: portable setup templates and a DeepSeek Harness initializer.",
-      "desc_prev": "Turn your existing work agent into an online twin: portable setup templates and a DeepSeek Harness initializer."
+      "current": "agent",
+      "desc_now": "Biz AI — DeepSeek Harness (DSH) plugins that make your business system speak first: it tells only the right person in Slack, LINE, Feishu, Teams…, answers with each employee's own permissions, and people approve. Works on a plain SQLite/PostgreSQL table too.",
+      "desc_prev": "Biz AI — DeepSeek Harness (DSH) plugins that make your business system speak first: it tells only the right person in Slack, LINE, Feishu, Teams…, answers with each employee's own permissions, and people approve. Works on a plain SQLite/PostgreSQL table too."
     },
     {
-      "full_name": "oxmumu3/dot-dsh-connector",
-      "previous": "other",
-      "current": "tool",
-      "desc_now": "Dot → DeepSeek Harness 原生插件：读取项目、派发任务、跟进结果。牛村木木山。",
-      "desc_prev": "Dot → DeepSeek Harness 原生插件：读取项目、派发任务、跟进结果。牛村木木山。"
+      "full_name": "EoLW/dsh-selection-explainer",
+      "previous": "conversation",
+      "current": "web-ui",
+      "desc_now": "轻便、小巧：选中文本即在卡片里解释，结合上下文读懂术语、命令、参数与报错码。不发消息、不写会话，不污染上下文。 Small and light: select any text and a card explains it in place — terms, commands, arguments and error codes, read in context. No message is sent, nothing is written to the session. ",
+      "desc_prev": "Explain a selected term in a small card, without writing to the conversation"
     },
     {
-      "full_name": "tianyingAquila/minecraft-native-mcp",
+      "full_name": "coldrainthreeautumnleaves/dsh-concierge",
       "previous": "web-ui",
-      "current": "tool",
-      "desc_now": "Let an LLM play real Minecraft Java survival through MCP. DeepSeek played a random seed to the Ender Dragon. DSH plugin with dashboard, optional commander model, action log and stream overlay.",
-      "desc_prev": "Native Minecraft MCP with a DSH launcher, spatial perception, bounded actions and optional livestream widgets."
+      "current": "memory",
+      "desc_now": "DeepSeek Harness 维护中心：应用与插件更新回退、插件管理、提示词与记忆及知识库、聊天性能与打字机，以及玻璃皮肤与动态壁纸（Wallpaper Engine 场景 WebGL 实时渲染）。",
+      "desc_prev": "DeepSeek Harness 维护中心：应用与插件更新、回退启停、聊天性能面板、打字机，以及玻璃皮肤与动态壁纸（Wallpaper Engine 场景由 WebGL 实时渲染，跑不动自动退回静态图）。"
     },
     {
-      "full_name": "zy12342/dsh-approval-toast",
-      "previous": "conversation",
-      "current": "notify",
-      "desc_now": "Windows desktop notifications for DeepSeek Harness: approve / deny tool calls from a toast, question alerts, completion and error notices.",
-      "desc_prev": "Windows toast notifications for DeepSeek Harness approvals: approve or reject a pending approval from the notification while DSH is in the background, with an in-app fallback; also reports turn completion and errors."
-    },
-    {
-      "full_name": "oxmumu3/dsh-plugin-lessons",
-      "previous": "resource",
-      "current": "coding",
-      "desc_now": "做 DeepSeek Harness（DSH）插件的经验：踩过的坑和好做法，每条带版本和证据。社区项目，非官方。",
-      "desc_prev": "做 DeepSeek Harness（DSH）插件的经验：踩过的坑和好做法，每条带版本和证据。社区项目，非官方。"
-    },
-    {
-      "full_name": "calisweetleaf/dsh-siwc-native",
-      "previous": "conversation",
-      "current": "resource",
-      "desc_now": "Sign in with ChatGPT provider for DeepSeek Harness: use your own ChatGPT plan through OpenAI's documented SIWC flow and the public Responses API. Not a Codex wrapper. Live model catalog, prompt-cache affinity, encrypted reasoning replay, per-model image input. English / 简体中文.",
-      "desc_prev": "Native Sign in with ChatGPT provider for DeepSeek Harness (Cordis). OAuth, live model discovery, Responses streaming, reasoning replay and cache affinity. English / 简体中文."
-    },
-    {
-      "full_name": "LiuShi611/dsh-project-flow",
-      "previous": "tool",
-      "current": "model",
-      "desc_now": "Four-stage gated workflow for DeepSeek Harness: requirement, plan, build, QA — each stage in its own subagent session, with intent gate, watchdog, snapshot rollback and per-model cost accounting.",
-      "desc_prev": "Five-stage project workflow for DeepSeek Harness: intent, plan, build, self-check, acceptance"
-    },
-    {
-      "full_name": "JiaL12/dsh-mcp-events",
+      "full_name": "comoror/dsh-lights",
       "previous": "other",
-      "current": "tool",
-      "desc_now": "Event-driven automation for DeepSeek Harness. Subscribe to MCP Events and automatically wake Agents with natural-language configuration.",
-      "desc_prev": "Opt-in MCP Events polling and durable delivery for DeepSeek Harness Sessions."
+      "current": "web-ui",
+      "desc_now": "Always-on-top status strip for DeepSeek Harness: one light per Session — running, waiting, done, error.",
+      "desc_prev": null
     }
   ]
 }
