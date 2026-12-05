@@ -1,55 +1,27 @@
 {
-  "generated_at": "2026-12-05T15:24:36.343Z",
-  "count": 7,
+  "generated_at": "2026-12-05T22:22:21.817Z",
+  "count": 3,
   "items": [
     {
-      "full_name": "Bytedesk/bytedesk",
-      "previous": "notify",
-      "current": "web-ui",
-      "desc_now": "Open Souce customer service Agent，alternative to sierra",
-      "desc_prev": "Open Souce IM with AI powered live-chat, email, ticket support, omni-channel customer service，alternative to slack + zendesk"
+      "full_name": "TwinJades/dsh-ustc-campus",
+      "previous": "vision",
+      "current": "other",
+      "desc_now": "不用再在学校各个页面东翻西找了，有了这个插件，对 AI 说句话就行。DSH/词元工坊插件给你自动记录的时间表帮你做报名二课、交作业、预约图书馆、查往期资料等各种事情",
+      "desc_prev": "不用再在学校各个页面东翻西找了，有了这个插件，对 AI 说句话就行。DSH/词元工坊插件给你自动记录的时间表帮你做报名二课、交作业、预约图书馆、查往期资料等各种事情"
     },
     {
-      "full_name": "cogito0823/dsh-motion",
+      "full_name": "jclikegoodtea/dsh-agent-preset-codex",
       "previous": "agent",
-      "current": "tool",
-      "desc_now": "DeepSeek Harness plugin for making animated short videos. Describe the video you want; the agent writes the animation as code; dsh-motion shows preview frames, turns the code into an MP4, adds optional narration and music, and checks the final video.",
-      "desc_prev": "任意动画生成插件：Agent 为 brief 写 HTML/Canvas scene，Chrome JPEG→ffmpeg 直出，probe/review。"
-    },
-    {
-      "full_name": "abcdefg592/dsh-reconcile",
-      "previous": "other",
-      "current": "tool",
-      "desc_now": "给 AI 的任务收尾装一份能被复查的账 · An auditable closing ledger for DeepSeek Harness tasks: the plugin runs the acceptance checks itself.",
-      "desc_prev": "交账 — DSH 插件：先核事实、含糊度打分、收工对账（evidence-backed reconciliation）"
-    },
-    {
-      "full_name": "BioAIEvolu/dsh-pane-find",
-      "previous": "tool",
-      "current": "memory",
-      "desc_now": "Find-in-page search for DeepSeek Harness: Ctrl+F across conversation, sidebar and right panel, with highlight navigation, draggable memory panel, composer history recall and message tools.",
+      "current": "conversation",
+      "desc_now": "给 DeepSeek Harness 增加一个 「Codex 行为版」Agent 预设，选择它以使用codex中的模式进行工作，提示词使用了精简描述，去除了部分codex的专属段落，并非完全相同。Added a \"Codex Behavior Edition\" Agent preset to DeepSeek Harness, selecting it to work with patterns within codex. The prompts use streamlined descriptions, removing some codex-specific paragraphs.",
       "desc_prev": null
     },
     {
-      "full_name": "Aj-LLY/dsh-relocate",
-      "previous": "other",
+      "full_name": "aiml-kiki/dsh-disk-ops",
+      "previous": "conversation",
       "current": "tool",
-      "desc_now": "DSH migration workbench: relocate workspaces/sessions locally, export & import projects across machines, and sync devices through your own private Git repository. 44 HTTP routes, 9 agent tools.",
-      "desc_prev": "Move DSH workspaces and sessions to a new path in another DSH home: copy, verify, rollback."
-    },
-    {
-      "full_name": "lmx494/dsh-ai-review",
-      "previous": "other",
-      "current": "tool",
-      "desc_now": "DSH plugin · independent code review by a different model family — the ai_review tool hands your code, docs or plan to a judge model from another family, with a rubric, line-numbered evidence, deterministic quote verification and a structured verdict.",
-      "desc_prev": null
-    },
-    {
-      "full_name": "mjyoke1111/dsh-workbuddy-pro",
-      "previous": "web-ui",
-      "current": "tool",
-      "desc_now": "Smart multi-account WorkBuddy and CodeBuddy provider for DeepSeek Harness (Desktop, Web, CLI, DSH-Go): credit-expiry routing, scoped cooldowns, telemetry, and mobile console.",
-      "desc_prev": "Smart multi-account WorkBuddy / CodeBuddy provider for DeepSeek Harness (Desktop, Web, CLI) & DSH-Go — credit/expiry routing, scoped cooldowns, EN/ZH UI & native mobile console"
+      "desc_now": "Reviewed macOS disk cleanup with undoable trash, DSH workspace/session health, archive/pin, and a read-only artifact library.",
+      "desc_prev": "DSH Desktop 的磁盘空间与历史资产插件：treemap 清理计划 + 工作区健康 / 会话归档 / 只读产物库。"
     }
   ]
 }
