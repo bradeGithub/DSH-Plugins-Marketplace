@@ -117,7 +117,7 @@
       "stargazers_count": 103485,
       "updated_at": "2026-12-05T12:52:07Z",
       "created_at": "2026-04-15T05:27:37Z",
-      "open_issues_count": 382,
+      "open_issues_count": 383,
       "default_branch": "main",
       "topics": [
         "agent-skills",
@@ -265,7 +265,7 @@
       "stargazers_count": 46386,
       "updated_at": "2026-12-05T11:03:19Z",
       "created_at": "2020-03-25T14:08:22Z",
-      "open_issues_count": 22,
+      "open_issues_count": 23,
       "default_branch": "main",
       "topics": [
         "agent-skills",
@@ -336,7 +336,7 @@
       "stargazers_count": 39795,
       "updated_at": "2026-12-05T12:52:40Z",
       "created_at": "2026-04-05T04:33:04Z",
-      "open_issues_count": 2,
+      "open_issues_count": 3,
       "default_branch": "main",
       "topics": [
         "agent-skills",
@@ -1060,7 +1060,7 @@
       "stargazers_count": 14199,
       "updated_at": "2026-12-05T12:49:26Z",
       "created_at": "2026-08-14T04:58:15Z",
-      "open_issues_count": 21,
+      "open_issues_count": 20,
       "default_branch": "main",
       "topics": [
         "deepseek-harness",
@@ -1206,7 +1206,7 @@
       "risk_at": "2026-12-05T12:39:21Z",
       "category": "vision",
       "installable": "manual",
-      "stars_delta_7d": 89,
+      "stars_delta_7d": 87,
       "stars_delta_30d": null
     },
     {
@@ -1535,7 +1535,7 @@
       "stargazers_count": 8394,
       "updated_at": "2026-12-05T12:28:56Z",
       "created_at": "2023-09-10T21:29:54Z",
-      "open_issues_count": 210,
+      "open_issues_count": 211,
       "default_branch": "main",
       "topics": [
         "agent-memory",
@@ -2422,7 +2422,7 @@
       "stargazers_count": 3875,
       "updated_at": "2026-12-05T06:53:26Z",
       "created_at": "2026-03-07T13:46:10Z",
-      "open_issues_count": 24,
+      "open_issues_count": 25,
       "default_branch": "main",
       "topics": [
         "ai-agent",
@@ -2523,7 +2523,7 @@
       "archived": false,
       "registry_seen_at": "2026-12-05T14:47:36.438Z",
       "pkg_name": "monorepo",
-      "version": "0.34.2",
+      "version": "0.35.0-beta.1",
       "npm_version": "1.2.2",
       "npm_pkg_name": "monorepo",
       "risk_tier": "safe",
@@ -2887,7 +2887,7 @@
       "stargazers_count": 3002,
       "updated_at": "2026-12-05T06:44:33Z",
       "created_at": "2026-02-09T02:29:16Z",
-      "open_issues_count": 268,
+      "open_issues_count": 270,
       "default_branch": "main",
       "topics": [
         "agent",
@@ -3915,10 +3915,10 @@
       "name": "openpets",
       "description": "Local first, desktop companion platform with animated pets, plugin SDK and coding-agent integrations.",
       "html_url": "https://github.com/OpenPetsHQ/openpets",
-      "stargazers_count": 1429,
-      "updated_at": "2026-12-05T01:03:29Z",
+      "stargazers_count": 1430,
+      "updated_at": "2026-12-05T16:41:00Z",
       "created_at": "2026-05-04T19:14:46Z",
-      "open_issues_count": 34,
+      "open_issues_count": 29,
       "default_branch": "main",
       "topics": [
         "ai-agents",
@@ -3942,7 +3942,7 @@
       "pkg_name": "openpets-v2-workspace",
       "version": "5.0.0",
       "risk_tier": "safe",
-      "risk_at": "2026-12-05T01:03:29Z",
+      "risk_at": "2026-12-05T16:41:00Z",
       "category": "coding",
       "installable": "non-plugin",
       "stars_delta_7d": 12,
@@ -4386,8 +4386,8 @@
       "name": "Browser4",
       "description": "Browser4 — an AI agent to drive all browsers, intelligent extraction, and large-scale web automation.",
       "html_url": "https://github.com/platonai/Browser4",
-      "stargazers_count": 1196,
-      "updated_at": "2026-12-04T03:43:02Z",
+      "stargazers_count": 1197,
+      "updated_at": "2026-12-05T15:18:30Z",
       "created_at": "2018-03-12T12:00:26Z",
       "open_issues_count": 75,
       "default_branch": "main",
@@ -4412,11 +4412,11 @@
       "archived": false,
       "registry_seen_at": "2026-12-05T14:47:36.438Z",
       "risk_tier": "safe",
-      "risk_at": "2026-12-04T03:43:02Z",
+      "risk_at": "2026-12-05T15:18:30Z",
       "category": "coding",
       "installable": "manual",
       "stars_delta_7d": 6,
-      "stars_delta_30d": 19
+      "stars_delta_30d": 20
     },
     {
       "full_name": "omdsh-dev/dsh-browser",
@@ -4490,7 +4490,7 @@
       "risk_at": "2026-12-04T23:15:02Z",
       "category": "tool",
       "installable": "non-plugin",
-      "stars_delta_7d": 7,
+      "stars_delta_7d": 8,
       "stars_delta_30d": 18
     },
     {
@@ -5067,6 +5067,46 @@
       "stars_delta_30d": 0
     },
     {
+      "full_name": "openartifactsai/open-artifacts",
+      "name": "open-artifacts",
+      "description": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.",
+      "html_url": "https://github.com/openartifactsai/open-artifacts",
+      "stargazers_count": 1016,
+      "updated_at": "2026-12-05T16:05:40Z",
+      "created_at": "2026-11-17T02:25:25Z",
+      "open_issues_count": 8,
+      "default_branch": "main",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "artifacts",
+        "claude-artifacts",
+        "claude-code",
+        "claude-design",
+        "codex",
+        "coding-agent",
+        "cursor",
+        "design-tools",
+        "dsh-plugin",
+        "dsh-plugins",
+        "github-copilot",
+        "local-first",
+        "mcp",
+        "mcp-apps"
+      ],
+      "license": "Apache-2.0",
+      "fork": false,
+      "archived": false,
+      "registry_seen_at": "2026-12-05T17:06:26.152Z",
+      "pkg_name": "open-artifacts-workspace",
+      "risk_tier": "safe",
+      "risk_at": "2026-12-05T16:05:40Z",
+      "category": "web-ui",
+      "installable": "non-plugin",
+      "stars_delta_7d": null,
+      "stars_delta_30d": null
+    },
+    {
       "full_name": "pulseaiclub/phi",
       "name": "phi",
       "description": "A fast coding agent, rpc plugin, sub-agents, sloppy edits, and mcp",
@@ -5111,24 +5151,11 @@
       "open_issues_count": 3,
       "default_branch": "main",
       "topics": [
-        "agent-skills",
-        "ai-agents",
-        "artifacts",
-        "claude-artifacts",
-        "claude-code",
-        "claude-design",
-        "codex",
-        "coding-agent",
-        "cursor",
-        "design-tools",
-        "dsh-plugin",
-        "dsh-plugins",
-        "github-copilot",
-        "local-first",
-        "mcp",
-        "mcp-apps"
+        "drawio",
+        "dsh",
+        "dsh-plugin"
       ],
-      "license": "Apache-2.0",
+      "license": "NOASSERTION",
       "fork": false,
       "archived": false,
       "registry_seen_at": "2026-12-05T14:47:36.438Z",
@@ -5596,7 +5623,7 @@
       "stargazers_count": 901,
       "updated_at": "2026-12-05T09:46:12Z",
       "created_at": "2026-11-06T17:30:24Z",
-      "open_issues_count": 106,
+      "open_issues_count": 110,
       "default_branch": "main",
       "topics": [
         "ai-agents",
@@ -5823,8 +5850,8 @@
       "name": "agent-qa",
       "description": "Open-source self-improving QA agent for software teams. A test harness with memory. Write tests in natural language for web and mobile. agent-qa learns from every run, adapts to UI changes, and catches regressions before you ship.",
       "html_url": "https://github.com/vostride/agent-qa",
-      "stargazers_count": 834,
-      "updated_at": "2026-12-04T11:30:42Z",
+      "stargazers_count": 833,
+      "updated_at": "2026-12-05T16:26:35Z",
       "created_at": "2026-05-07T20:17:57Z",
       "open_issues_count": 6,
       "default_branch": "main",
@@ -5856,7 +5883,7 @@
       "registry_seen_at": "2026-12-05T14:47:36.438Z",
       "pkg_name": "agent-qa-monorepo",
       "risk_tier": "safe",
-      "risk_at": "2026-12-04T11:30:42Z",
+      "risk_at": "2026-12-05T16:26:35Z",
       "category": "memory",
       "installable": "non-plugin",
       "stars_delta_7d": 8,
@@ -6096,6 +6123,40 @@
       "installable": "non-plugin",
       "stars_delta_7d": 6,
       "stars_delta_30d": 29
+    },
+    {
+      "full_name": "yyh-001/DSH-X",
+      "name": "DSH-X",
+      "description": "DeepSeek Harness 启动器：启动项与多实例，版本、插件、整合包、MCP 和技能管理。A DeepSeek Harness launcher: launch entries, multiple instances, versions, plugins, modpacks, MCP and skills.",
+      "html_url": "https://github.com/yyh-001/DSH-X",
+      "stargazers_count": 797,
+      "updated_at": "2026-12-05T14:58:30Z",
+      "created_at": "2026-09-03T06:07:15Z",
+      "open_issues_count": 2,
+      "default_branch": "Staging",
+      "topics": [
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "electron",
+        "launcher",
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "license": "MIT",
+      "fork": false,
+      "archived": false,
+      "registry_seen_at": "2026-12-05T17:06:26.152Z",
+      "pkg_name": "dsh-x",
+      "version": "0.2.1-rc.7",
+      "risk_tier": "safe",
+      "risk_at": "2026-12-05T14:58:30Z",
+      "category": "other",
+      "installable": "non-plugin",
+      "stars_delta_7d": 7,
+      "stars_delta_30d": 30
     },
     {
       "full_name": "Awesome-AI-Pedia/Awesome-AI-Pedia",
@@ -6532,7 +6593,7 @@
       "risk_at": "2026-12-02T02:28:45Z",
       "category": "other",
       "installable": "non-plugin",
-      "stars_delta_7d": 3,
+      "stars_delta_7d": 2,
       "stars_delta_30d": 7
     },
     {
@@ -6750,7 +6811,7 @@
       "risk_at": "2026-12-02T11:08:49Z",
       "category": "coding",
       "installable": "non-plugin",
-      "stars_delta_7d": 2,
+      "stars_delta_7d": 1,
       "stars_delta_30d": 5
     },
     {
@@ -8226,7 +8287,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-12-05T08:51:41Z",
       "category": "document",
-      "stars_delta_7d": 3,
+      "stars_delta_7d": 2,
       "stars_delta_30d": 31
     },
     {
@@ -8544,7 +8605,7 @@
       ],
       "risk_at": "2026-12-02T11:10:51Z",
       "category": "coding",
-      "stars_delta_7d": 1,
+      "stars_delta_7d": 2,
       "stars_delta_30d": 8
     },
     {
@@ -8766,7 +8827,7 @@
       "stargazers_count": 416,
       "updated_at": "2026-12-03T15:08:54Z",
       "created_at": "2026-08-13T12:16:50Z",
-      "open_issues_count": 65,
+      "open_issues_count": 66,
       "default_branch": "main",
       "topics": [
         "deepseek-harness",
@@ -8794,7 +8855,7 @@
       "stargazers_count": 416,
       "updated_at": "2026-12-05T10:07:02Z",
       "created_at": "2026-08-04T01:11:26Z",
-      "open_issues_count": 8,
+      "open_issues_count": 9,
       "default_branch": "main",
       "topics": [
         "dsh",
@@ -8818,6 +8879,42 @@
       "installable": "non-plugin",
       "stars_delta_7d": 11,
       "stars_delta_30d": null
+    },
+    {
+      "full_name": "Windsander/Mebular",
+      "name": "Mebular",
+      "description": "🌌 Mebular 忆云 · 智能体共享记忆与任务协作 | One shared memory and task graph for all your AI agents and devices: automatic or on-demand, secure, controllable, and decentralized!",
+      "html_url": "https://github.com/Windsander/Mebular",
+      "stargazers_count": 414,
+      "updated_at": "2026-12-05T16:38:47Z",
+      "created_at": "2026-08-19T14:54:43Z",
+      "open_issues_count": 13,
+      "default_branch": "main",
+      "topics": [
+        "agent-context",
+        "agent-memory",
+        "ai-memory",
+        "deepseek-harness",
+        "dsh-plugin",
+        "knowledge-graph",
+        "mcp",
+        "multi-agents",
+        "task-graph"
+      ],
+      "license": "MIT",
+      "fork": false,
+      "archived": false,
+      "registry_seen_at": "2026-12-05T17:06:26.152Z",
+      "pkg_name": "@mebular/core",
+      "version": "0.3.8",
+      "npm_version": "0.3.8",
+      "npm_pkg_name": "@mebular/core",
+      "risk_tier": "safe",
+      "risk_at": "2026-12-05T16:38:47Z",
+      "category": "memory",
+      "installable": "non-plugin",
+      "stars_delta_7d": 58,
+      "stars_delta_30d": 300
     },
     {
       "full_name": "FishBottle7/opencode2dsh",
@@ -9210,9 +9307,9 @@
       "description": "Android companion for DeepSeek Harness | chat, goals, approvals & notifications from your phone, over your LAN. Kotlin + Jetpack Compose.",
       "html_url": "https://github.com/sorsama/deepseek-harness-mobile",
       "stargazers_count": 389,
-      "updated_at": "2026-12-04T16:29:46Z",
+      "updated_at": "2026-12-05T14:44:57Z",
       "created_at": "2026-08-14T05:51:29Z",
-      "open_issues_count": 9,
+      "open_issues_count": 8,
       "default_branch": "main",
       "topics": [
         "ai-agents",
@@ -9227,7 +9324,7 @@
       "archived": false,
       "registry_seen_at": "2026-12-05T14:47:36.438Z",
       "risk_tier": "safe",
-      "risk_at": "2026-12-04T16:29:46Z",
+      "risk_at": "2026-12-05T14:44:57Z",
       "category": "conversation",
       "installable": "non-plugin",
       "stars_delta_7d": 14,
@@ -9316,8 +9413,8 @@
       "name": "tingly-box",
       "description": "Your Intelligence, Orchestrated. Any Model, Any Agent, Any One.",
       "html_url": "https://github.com/tingly-dev/tingly-box",
-      "stargazers_count": 384,
-      "updated_at": "2026-12-03T06:21:00Z",
+      "stargazers_count": 385,
+      "updated_at": "2026-12-05T16:29:16Z",
       "created_at": "2025-11-21T02:32:46Z",
       "open_issues_count": 208,
       "default_branch": "main",
@@ -9338,7 +9435,7 @@
       "archived": false,
       "registry_seen_at": "2026-12-05T14:47:36.438Z",
       "risk_tier": "safe",
-      "risk_at": "2026-12-03T06:21:00Z",
+      "risk_at": "2026-12-05T16:29:16Z",
       "category": "tool",
       "installable": "non-plugin",
       "stars_delta_7d": 1,
@@ -9413,8 +9510,8 @@
       "risk_tier": "safe",
       "risk_at": "2026-12-03T10:14:18Z",
       "category": "other",
-      "stars_delta_7d": 6,
-      "stars_delta_30d": 59
+      "stars_delta_7d": 5,
+      "stars_delta_30d": 58
     },
     {
       "full_name": "linhay/harmony-next.skills",
@@ -9673,8 +9770,8 @@
       "name": "dsh-skin-market",
       "description": "浏览、搜索、安装并管理 DSH 皮肤",
       "html_url": "https://github.com/kingOfSoySauce/dsh-skin-market",
-      "stargazers_count": 353,
-      "updated_at": "2026-12-04T06:45:41Z",
+      "stargazers_count": 354,
+      "updated_at": "2026-12-05T16:10:08Z",
       "created_at": "2026-08-16T12:31:32Z",
       "open_issues_count": 0,
       "default_branch": "main",
@@ -9698,7 +9795,7 @@
       "npm_version": "0.1.85",
       "npm_pkg_name": "dsh-skin-market",
       "risk_tier": "safe",
-      "risk_at": "2026-12-04T06:45:41Z",
+      "risk_at": "2026-12-05T16:10:08Z",
       "category": "web-ui",
       "stars_delta_7d": 9,
       "stars_delta_30d": 50
@@ -9789,8 +9886,8 @@
       "name": "BloomTutor",
       "description": "Open-source AI tutor for personalized learning: Socratic, adaptive lessons to learn anything. Claude Code skill + self-hosted web app. Bloom 2 Sigma · 开源 AI 家教",
       "html_url": "https://github.com/Li-Evan/BloomTutor",
-      "stargazers_count": 348,
-      "updated_at": "2026-12-04T10:23:15Z",
+      "stargazers_count": 349,
+      "updated_at": "2026-12-05T13:53:10Z",
       "created_at": "2026-03-10T14:59:27Z",
       "open_issues_count": 2,
       "default_branch": "main",
@@ -9825,9 +9922,9 @@
       "npm_version": "0.1.0",
       "npm_pkg_name": "bloomtutor-dsh",
       "risk_tier": "safe",
-      "risk_at": "2026-12-04T10:23:15Z",
+      "risk_at": "2026-12-05T13:53:10Z",
       "category": "vision",
-      "stars_delta_7d": 12,
+      "stars_delta_7d": 11,
       "stars_delta_30d": null
     },
     {
@@ -9868,7 +9965,7 @@
       "stargazers_count": 344,
       "updated_at": "2026-12-04T06:54:43Z",
       "created_at": "2026-08-18T05:25:21Z",
-      "open_issues_count": 10,
+      "open_issues_count": 6,
       "default_branch": "main",
       "topics": [
         "accessibility",
@@ -9926,7 +10023,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-12-02T11:12:31Z",
       "category": "other",
-      "stars_delta_7d": 5,
+      "stars_delta_7d": 2,
       "stars_delta_30d": null
     },
     {
@@ -10172,7 +10269,7 @@
       ],
       "risk_at": "2026-12-03T06:16:06Z",
       "category": "coding",
-      "stars_delta_7d": 3,
+      "stars_delta_7d": 2,
       "stars_delta_30d": 3
     },
     {
@@ -10428,7 +10525,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-12-03T06:11:02Z",
       "category": "coding",
-      "stars_delta_7d": 9,
+      "stars_delta_7d": 8,
       "stars_delta_30d": 293
     },
     {
@@ -10525,7 +10622,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-12-02T11:13:18Z",
       "category": "tool",
-      "stars_delta_7d": 27,
+      "stars_delta_7d": 18,
       "stars_delta_30d": null
     },
     {
@@ -10561,8 +10658,8 @@
       "name": "dsh-agency-agents",
       "description": "DSH Agency Agents — 为 DeepSeek Harness 提供 321 名可召唤的专业智能体 · 321 summonable domain experts for DeepSeek Harness",
       "html_url": "https://github.com/MichengAI/dsh-agency-agents",
-      "stargazers_count": 303,
-      "updated_at": "2026-12-04T22:58:13Z",
+      "stargazers_count": 304,
+      "updated_at": "2026-12-05T15:27:13Z",
       "created_at": "2026-08-15T08:59:02Z",
       "open_issues_count": 0,
       "default_branch": "main",
@@ -10582,7 +10679,7 @@
       "npm_version": "1.4.3",
       "npm_pkg_name": "@michengai/dsh-agency-agents",
       "risk_tier": "safe",
-      "risk_at": "2026-12-04T22:58:13Z",
+      "risk_at": "2026-12-05T15:27:13Z",
       "category": "agent",
       "stars_delta_7d": 14,
       "stars_delta_30d": 87
@@ -11063,6 +11160,36 @@
       "installable": "manual",
       "stars_delta_7d": 0,
       "stars_delta_30d": 11
+    },
+    {
+      "full_name": "amlyczz/dsh-agy-link",
+      "name": "dsh-agy-link",
+      "description": "Google Antigravity (agy CLI) models for DeepSeek Harness — streaming chat, thinking, tool activity, usage, in-GUI Google OAuth login",
+      "html_url": "https://github.com/amlyczz/dsh-agy-link",
+      "stargazers_count": 283,
+      "updated_at": "2026-12-05T14:48:13Z",
+      "created_at": "2026-08-19T04:47:42Z",
+      "open_issues_count": 0,
+      "default_branch": "main",
+      "topics": [
+        "antigravity",
+        "dsh",
+        "dsh-plugin",
+        "gemini"
+      ],
+      "license": "MIT",
+      "fork": false,
+      "archived": false,
+      "registry_seen_at": "2026-12-05T17:06:26.152Z",
+      "pkg_name": "dsh-agy-link",
+      "version": "0.6.138",
+      "npm_version": "0.6.138",
+      "npm_pkg_name": "dsh-agy-link",
+      "risk_tier": "safe",
+      "risk_at": "2026-12-05T14:48:13Z",
+      "category": "tool",
+      "stars_delta_7d": 25,
+      "stars_delta_30d": 134
     },
     {
       "full_name": "JialaoLiu/dsh-baton",
@@ -11587,7 +11714,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-12-02T11:15:04Z",
       "category": "document",
-      "stars_delta_7d": 2,
+      "stars_delta_7d": 1,
       "stars_delta_30d": 2
     },
     {
@@ -11963,8 +12090,50 @@
       "risk_at": "2026-12-02T09:27:27Z",
       "category": "tool",
       "installable": "non-plugin",
-      "stars_delta_7d": 5,
+      "stars_delta_7d": 4,
       "stars_delta_30d": 17
+    },
+    {
+      "full_name": "meka-im/google-trends-for-agent",
+      "name": "google-trends-for-agent",
+      "description": "Open-source (MIT) pytrends alternative for AI agents, CLI & MCP — calibrated daily search volume via 59 Google Ads anchors",
+      "html_url": "https://github.com/meka-im/google-trends-for-agent",
+      "stargazers_count": 250,
+      "updated_at": "2026-12-05T16:25:37Z",
+      "created_at": "2026-11-25T12:20:21Z",
+      "open_issues_count": 4,
+      "default_branch": "main",
+      "topics": [
+        "ai-agents",
+        "apify",
+        "cli",
+        "deepseek-harness",
+        "deepseek-harness-plugin",
+        "dsh-plugin",
+        "google-trends",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "npm",
+        "pytrends",
+        "pytrends-alternative",
+        "search-volume",
+        "seo",
+        "typescript"
+      ],
+      "license": "MIT",
+      "fork": false,
+      "archived": false,
+      "registry_seen_at": "2026-12-05T17:06:26.152Z",
+      "pkg_name": "google-trends-for-agent",
+      "version": "0.2.63",
+      "npm_version": "0.2.63",
+      "npm_pkg_name": "google-trends-for-agent",
+      "risk_tier": "safe",
+      "risk_at": "2026-12-05T16:25:37Z",
+      "category": "tool",
+      "stars_delta_7d": 233,
+      "stars_delta_30d": null
     },
     {
       "full_name": "zuorn/Tydora",
@@ -12338,6 +12507,52 @@
       "category": "web-ui",
       "stars_delta_7d": 7,
       "stars_delta_30d": 31
+    },
+    {
+      "full_name": "OrderG-X/dsh-design-studio",
+      "name": "dsh-design-studio",
+      "description": "DSH 右侧栏 AI 设计工作台：106 套模板、50 套风格墙、132 个真组件与 1,506 个单色图标库（含嵌入式 HMI），点选即改、一键转代码 · AI design workbench for DSH: 106 templates, 50 styles, 132 components, 1,506 icons & embedded HMI, pixel-checked code handoff.",
+      "html_url": "https://github.com/OrderG-X/dsh-design-studio",
+      "stargazers_count": 232,
+      "updated_at": "2026-12-05T16:07:10Z",
+      "created_at": "2026-10-19T06:38:57Z",
+      "open_issues_count": 0,
+      "default_branch": "main",
+      "topics": [
+        "ai-agent",
+        "ai-design",
+        "canvas",
+        "code-generation",
+        "dashboard",
+        "deepseek",
+        "deepseek-harness",
+        "design-canvas",
+        "design-system",
+        "design-tools",
+        "dsh",
+        "dsh-plugin",
+        "html-preview",
+        "live-preview",
+        "lvgl",
+        "mockup",
+        "prototyping",
+        "resume",
+        "ui-design",
+        "wechat-miniprogram"
+      ],
+      "license": "MIT",
+      "fork": false,
+      "archived": false,
+      "registry_seen_at": "2026-12-05T17:06:26.152Z",
+      "pkg_name": "dsh-design-studio",
+      "version": "2.5.0",
+      "npm_version": "2.5.0",
+      "npm_pkg_name": "dsh-design-studio",
+      "risk_tier": "safe",
+      "risk_at": "2026-12-05T16:07:10Z",
+      "category": "notify",
+      "stars_delta_7d": 60,
+      "stars_delta_30d": 206
     },
     {
       "full_name": "momasiku/dsh-pilot",
@@ -12828,7 +13043,7 @@
       "risk_at": "2026-12-04T07:36:14Z",
       "category": "tool",
       "installable": "non-plugin",
-      "stars_delta_7d": 8,
+      "stars_delta_7d": 6,
       "stars_delta_30d": 45
     },
     {
@@ -13331,7 +13546,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-12-03T18:47:42Z",
       "category": "tool",
-      "stars_delta_7d": 1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": 6
     },
     {
@@ -13628,7 +13843,7 @@
       "risk_at": "2026-12-04T08:38:41Z",
       "category": "memory",
       "installable": "manual",
-      "stars_delta_7d": -18,
+      "stars_delta_7d": 2,
       "stars_delta_30d": null
     },
     {
@@ -13995,6 +14210,50 @@
       "stars_delta_30d": null
     },
     {
+      "full_name": "keli-wen/cospan",
+      "name": "cospan",
+      "description": "Unified coding agent orchestration — CLI, plugin & MCP for async delegation and programmable workflows across Antigravity, Codex, Claude Code, DeepSeek Harness, and Grok.",
+      "html_url": "https://github.com/keli-wen/cospan",
+      "stargazers_count": 190,
+      "updated_at": "2026-12-05T13:23:43Z",
+      "created_at": "2026-11-15T18:09:13Z",
+      "open_issues_count": 8,
+      "default_branch": "master",
+      "topics": [
+        "agent-orchestration",
+        "agent-skills",
+        "agentic-workflow",
+        "ai-agents",
+        "antigravity",
+        "antigravity-plugin",
+        "claude-code",
+        "claude-code-plugin",
+        "code-review",
+        "codex",
+        "codex-plugin",
+        "coding-agent",
+        "deepseek-harness",
+        "dsh-plugin",
+        "grok",
+        "mcp",
+        "mcp-server",
+        "multi-agent",
+        "subagents",
+        "workflow-orchestration"
+      ],
+      "license": "MIT",
+      "fork": false,
+      "archived": false,
+      "registry_seen_at": "2026-12-05T17:06:26.152Z",
+      "pkg_name": "cospan",
+      "version": "0.2.0",
+      "risk_tier": "safe",
+      "risk_at": "2026-12-05T13:23:43Z",
+      "category": "coding",
+      "stars_delta_7d": 110,
+      "stars_delta_30d": null
+    },
+    {
       "full_name": "shanliuling/skills-link",
       "name": "skills-link",
       "description": "Sync your local skills across 41+ AI coding agents with a single command.",
@@ -14259,7 +14518,7 @@
       "stargazers_count": 182,
       "updated_at": "2026-12-04T07:06:33Z",
       "created_at": "2026-07-09T08:59:06Z",
-      "open_issues_count": 1,
+      "open_issues_count": 2,
       "default_branch": "main",
       "topics": [
         "agent-skills",
@@ -14484,7 +14743,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-12-03T21:10:34Z",
       "category": "tool",
-      "stars_delta_7d": -2,
+      "stars_delta_7d": 1,
       "stars_delta_30d": 3
     },
     {
@@ -14542,7 +14801,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-12-02T08:35:33Z",
       "category": "tool",
-      "stars_delta_7d": 1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": 5
     },
     {
@@ -14857,6 +15116,38 @@
       "category": "resource",
       "stars_delta_7d": 8,
       "stars_delta_30d": null
+    },
+    {
+      "full_name": "dphmoblie/deepseek-harness-android",
+      "name": "deepseek-harness-android",
+      "description": "dsh安卓版：集成 DeepSeek Harness、Ubuntu 运行环境、插件与文件管理，以及用户授权的 Shizuku 和无障碍自动化。",
+      "html_url": "https://github.com/dphmoblie/deepseek-harness-android",
+      "stargazers_count": 166,
+      "updated_at": "2026-12-05T14:28:38Z",
+      "created_at": "2026-08-15T15:25:03Z",
+      "open_issues_count": 0,
+      "default_branch": "main",
+      "topics": [
+        "andorid",
+        "andorid-app",
+        "deepseek-harness",
+        "deeseek",
+        "dsh",
+        "dsh-plugin",
+        "shizuku"
+      ],
+      "license": "MIT",
+      "fork": false,
+      "archived": false,
+      "registry_seen_at": "2026-12-05T17:06:26.152Z",
+      "pkg_name": "deepseek-harness-mobile",
+      "version": "0.4.7",
+      "risk_tier": "safe",
+      "risk_at": "2026-12-05T14:28:38Z",
+      "category": "tool",
+      "installable": "non-plugin",
+      "stars_delta_7d": 12,
+      "stars_delta_30d": 60
     },
     {
       "full_name": "T-Auto/dsh-std",
@@ -16052,7 +16343,7 @@
       "risk_at": "2026-12-02T12:04:53Z",
       "category": "notify",
       "installable": "non-plugin",
-      "stars_delta_7d": 4,
+      "stars_delta_7d": 3,
       "stars_delta_30d": null
     },
     {
@@ -17435,7 +17726,7 @@
         "figma",
         "mcp"
       ],
-      "license": "MIT",
+      "license": "AGPL-3.0",
       "fork": false,
       "archived": false,
       "registry_seen_at": "2026-12-05T14:47:36.439Z",
@@ -17604,10 +17895,10 @@
       "name": "StrataGate-AgentMemory",
       "description": "Recent memories stay detailed. Older ones grow concise. Important ones live on.近期记忆保持详细，旧记忆逐渐精简，重要记忆长期存在。",
       "html_url": "https://github.com/diqierjia/StrataGate-AgentMemory",
-      "stargazers_count": 121,
-      "updated_at": "2026-12-03T18:13:39Z",
+      "stargazers_count": 122,
+      "updated_at": "2026-12-05T13:16:30Z",
       "created_at": "2026-08-10T15:29:27Z",
-      "open_issues_count": 1,
+      "open_issues_count": 2,
       "default_branch": "main",
       "topics": [
         "agent-memory",
@@ -17638,7 +17929,7 @@
       "npm_version": "0.3.89",
       "npm_pkg_name": "stratagate-dsh",
       "risk_tier": "safe",
-      "risk_at": "2026-12-03T18:13:39Z",
+      "risk_at": "2026-12-05T13:16:30Z",
       "category": "memory",
       "stars_delta_7d": -3,
       "stars_delta_30d": 6
@@ -17687,7 +17978,7 @@
       "stargazers_count": 120,
       "updated_at": "2026-12-04T02:14:51Z",
       "created_at": "2026-05-25T09:40:02Z",
-      "open_issues_count": 8,
+      "open_issues_count": 7,
       "default_branch": "main",
       "topics": [
         "agent",
@@ -17754,7 +18045,7 @@
       ],
       "risk_at": "2026-11-29T06:12:15Z",
       "category": "tool",
-      "stars_delta_7d": -2,
+      "stars_delta_7d": 1,
       "stars_delta_30d": -1
     },
     {
@@ -18761,7 +19052,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-12-03T15:56:25Z",
       "category": "tool",
-      "stars_delta_7d": null,
+      "stars_delta_7d": 1,
       "stars_delta_30d": null
     },
     {
@@ -18796,7 +19087,7 @@
       "risk_at": "2026-12-04T19:09:33Z",
       "category": "tool",
       "installable": "non-plugin",
-      "stars_delta_7d": 8,
+      "stars_delta_7d": 7,
       "stars_delta_30d": null
     },
     {
@@ -18859,7 +19150,7 @@
       "risk_at": "2026-11-28T09:57:37Z",
       "category": "agent",
       "installable": "non-plugin",
-      "stars_delta_7d": 1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": null
     },
     {
@@ -19060,7 +19351,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-29T04:53:46Z",
       "category": "memory",
-      "stars_delta_7d": 19,
+      "stars_delta_7d": 11,
       "stars_delta_30d": null
     },
     {
@@ -19160,7 +19451,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-12-03T10:07:23Z",
       "category": "coding",
-      "stars_delta_7d": 7,
+      "stars_delta_7d": 6,
       "stars_delta_30d": 16
     },
     {
@@ -20053,7 +20344,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-12-03T16:32:15Z",
       "category": "tool",
-      "stars_delta_7d": 28,
+      "stars_delta_7d": 16,
       "stars_delta_30d": null
     },
     {
@@ -21260,7 +21551,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-28T04:36:50Z",
       "category": "web-ui",
-      "stars_delta_7d": 1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": 17
     },
     {
@@ -21322,6 +21613,37 @@
       "category": "web-ui",
       "stars_delta_7d": 1,
       "stars_delta_30d": 8
+    },
+    {
+      "full_name": "jingyi0605/Codingns4DSH",
+      "name": "Codingns4DSH",
+      "description": "把外部 Agent CLI、持久终端、工作区调试和远程访问，装进 DSH 原生界面。",
+      "html_url": "https://github.com/jingyi0605/Codingns4DSH",
+      "stargazers_count": 89,
+      "updated_at": "2026-12-05T16:38:19Z",
+      "created_at": "2026-09-25T00:53:17Z",
+      "open_issues_count": 0,
+      "default_branch": "main",
+      "topics": [
+        "coding-agent",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "terminal"
+      ],
+      "license": "GPL-3.0",
+      "fork": false,
+      "archived": false,
+      "registry_seen_at": "2026-12-05T17:06:26.152Z",
+      "pkg_name": "@jingyi0605/codingns4dsh",
+      "version": "0.2.3-beta.7",
+      "npm_version": "0.2.3-beta.7",
+      "npm_pkg_name": "@jingyi0605/codingns4dsh",
+      "risk_tier": "safe",
+      "risk_at": "2026-12-05T16:38:19Z",
+      "category": "coding",
+      "stars_delta_7d": 5,
+      "stars_delta_30d": 19
     },
     {
       "full_name": "Awu12277/dsh-stock-watch",
@@ -21944,17 +22266,24 @@
       "stars_delta_30d": 20
     },
     {
-      "full_name": "yb-zhai/agent-memory",
-      "name": "agent-memory",
-      "description": "Zero-dependency, local-first Agent memory system: 4-arm recall + nebula visualization panel + MCP",
-      "html_url": "https://github.com/yb-zhai/agent-memory",
+      "full_name": "cloudoyx/any-audio",
+      "name": "any-audio",
+      "description": "Agent-led audio production toolkit: sampled instruments, timeline-based arranging, sound effects, TTS, multitrack mixing, and video muxing.",
+      "html_url": "https://github.com/cloudoyx/any-audio",
       "stargazers_count": 84,
-      "updated_at": "2026-12-04T13:24:05Z",
-      "created_at": "2026-11-21T15:25:51Z",
-      "open_issues_count": 1,
+      "updated_at": "2026-12-05T11:56:00Z",
+      "created_at": "2026-10-28T02:33:43Z",
+      "open_issues_count": 2,
       "default_branch": "main",
       "topics": [
-        "dsh-plugin"
+        "ai-audio",
+        "animation-audio",
+        "deepseek-harness",
+        "dsh-plugin",
+        "music-generation",
+        "sound-effects",
+        "soundfont",
+        "text-to-speech"
       ],
       "license": "MIT",
       "fork": false,
@@ -22438,7 +22767,7 @@
       "stargazers_count": 81,
       "updated_at": "2026-12-04T12:28:44Z",
       "created_at": "2026-08-22T15:17:41Z",
-      "open_issues_count": 0,
+      "open_issues_count": 1,
       "default_branch": "main",
       "topics": [
         "browser-automation",
@@ -22575,7 +22904,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-12-03T16:09:00Z",
       "category": "memory",
-      "stars_delta_7d": 2,
+      "stars_delta_7d": 1,
       "stars_delta_30d": 32
     },
     {
@@ -22630,8 +22959,8 @@
       "name": "dockyard-dsh",
       "description": "A native account-pool and provider plugin for DeepSeek Harness — Codex, Antigravity, Grok, Claude, Cursor, WorkBuddy, Command Code, Hermes and OpenRouter Free, on macOS and Windows.dsh-plugin",
       "html_url": "https://github.com/AITabby/dockyard-dsh",
-      "stargazers_count": 79,
-      "updated_at": "2026-11-26T04:05:52Z",
+      "stargazers_count": 80,
+      "updated_at": "2026-12-05T13:21:37Z",
       "created_at": "2026-08-15T23:16:02Z",
       "open_issues_count": 8,
       "default_branch": "main",
@@ -22653,10 +22982,56 @@
       "pkg_name": "@dockyard-dsh/plugin",
       "version": "0.1.44",
       "risk_tier": "safe",
-      "risk_at": "2026-11-26T04:05:52Z",
+      "risk_at": "2026-12-05T13:21:37Z",
       "category": "web-ui",
-      "stars_delta_7d": 0,
-      "stars_delta_30d": 2
+      "stars_delta_7d": 1,
+      "stars_delta_30d": 3
+    },
+    {
+      "full_name": "STARDUSTLC666/dsh-ppt",
+      "name": "dsh-ppt",
+      "description": "DeepSeek Harness 大师级演示文稿引擎与 16:9 胶片灯箱工作台：支持 1:1 套用公司固定模板（直出 PowerPoint 母版视图可编辑原生 slideMaster + 自动安全区与深浅对比度适配）、41 种原生可编辑图谱、三模权威深研与 SLOP-01..15 自修、企业品牌宪章锁、24 主题 / 20 范本与六端逆向 Office 导出，一键交付 HTML + PPTX。",
+      "html_url": "https://github.com/STARDUSTLC666/dsh-ppt",
+      "stargazers_count": 80,
+      "updated_at": "2026-12-05T14:45:36Z",
+      "created_at": "2026-08-15T18:01:27Z",
+      "open_issues_count": 0,
+      "default_branch": "master",
+      "topics": [
+        "agent-tools",
+        "ai-agent",
+        "charts",
+        "corporate-template",
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "html-presentation",
+        "html-slides",
+        "llm-tools",
+        "mermaid",
+        "office",
+        "ppt",
+        "pptx",
+        "pptx-generator",
+        "presentation",
+        "slide-deck",
+        "slide-master",
+        "slides"
+      ],
+      "license": "MIT",
+      "fork": false,
+      "archived": false,
+      "registry_seen_at": "2026-12-05T17:06:26.152Z",
+      "pkg_name": "dsh-ppt",
+      "version": "1.1.5",
+      "npm_version": "1.1.5",
+      "npm_pkg_name": "dsh-ppt",
+      "risk_tier": "safe",
+      "risk_at": "2026-12-05T14:45:36Z",
+      "category": "document",
+      "stars_delta_7d": 25,
+      "stars_delta_30d": 57
     },
     {
       "full_name": "WM-CODER/custom-first-control-prompt",
@@ -23575,7 +23950,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-28T13:38:06Z",
       "category": "tool",
-      "stars_delta_7d": 2,
+      "stars_delta_7d": 1,
       "stars_delta_30d": 30
     },
     {
@@ -23715,7 +24090,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-12-02T03:51:27Z",
       "category": "tool",
-      "stars_delta_7d": 3,
+      "stars_delta_7d": 2,
       "stars_delta_30d": 7
     },
     {
@@ -23751,7 +24126,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-12-04T14:40:23Z",
       "category": "coding",
-      "stars_delta_7d": 2,
+      "stars_delta_7d": 1,
       "stars_delta_30d": 11
     },
     {
@@ -24064,7 +24439,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-28T09:35:01Z",
       "category": "memory",
-      "stars_delta_7d": 1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": 6
     },
     {
@@ -24286,7 +24661,7 @@
       "stargazers_count": 70,
       "updated_at": "2026-11-15T23:14:16Z",
       "created_at": "2026-01-29T23:09:28Z",
-      "open_issues_count": 51,
+      "open_issues_count": 52,
       "default_branch": "dev",
       "topics": [
         "ai-agents",
@@ -25950,7 +26325,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-27T18:05:00Z",
       "category": "tool",
-      "stars_delta_7d": 1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": 6
     },
     {
@@ -25986,7 +26361,7 @@
       "risk_at": "2026-12-04T02:21:41Z",
       "category": "tool",
       "installable": "manual",
-      "stars_delta_7d": 8,
+      "stars_delta_7d": 6,
       "stars_delta_30d": 30
     },
     {
@@ -27184,7 +27559,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-28T11:41:37Z",
       "category": "web-ui",
-      "stars_delta_7d": -1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": 2
     },
     {
@@ -27609,6 +27984,88 @@
       "stars_delta_30d": 37
     },
     {
+      "full_name": "huangziyuan-general/dsh-novel-forge",
+      "name": "dsh-novel-forge",
+      "description": "AI 写长篇的四个死法：设定崩、看不见前文、水文超字数、满屏 AI 味——这个插件全用代码堵死。细纲不批准就不给写章，设定改值直接拒绝，重复句段机审拦下，八维去 AI 味扫描零 token。右侧栏锻炉面板带听书、全书体检、批量起草断点续跑；24 个 novel_* 工具，你只管讲故事，把关交给代码。Novel-writing guardrails plugin for DeepSeek Harness (DSH).",
+      "html_url": "https://github.com/huangziyuan-general/dsh-novel-forge",
+      "stargazers_count": 56,
+      "updated_at": "2026-12-05T15:39:27Z",
+      "created_at": "2026-09-11T16:44:18Z",
+      "open_issues_count": 0,
+      "default_branch": "main",
+      "topics": [
+        "ai-writing",
+        "chinese",
+        "deepseek",
+        "dsh-plugin",
+        "guardrails",
+        "mcp-server",
+        "novel",
+        "novel-writing",
+        "writing-tools",
+        "xiaoshuo"
+      ],
+      "license": "Apache-2.0",
+      "fork": false,
+      "archived": false,
+      "registry_seen_at": "2026-12-05T17:06:26.152Z",
+      "pkg_name": "dsh-novel-forge",
+      "version": "1.14.0",
+      "npm_version": "1.14.0",
+      "npm_pkg_name": "dsh-novel-forge",
+      "risk_tier": "safe",
+      "risk_at": "2026-12-05T15:39:27Z",
+      "category": "coding",
+      "stars_delta_7d": 4,
+      "stars_delta_30d": 16
+    },
+    {
+      "full_name": "Wenaixi/dsh-ponytail",
+      "name": "dsh-ponytail",
+      "description": "DeepSeek Harness plugin: DietrichGebert/ponytail lazy senior mode & 7-rung ladder port, 6 skills with bilingual descriptions & per-skill toggles, zero tools, zero-cache-miss | DeepSeek Harness 插件：DietrichGebert/ponytail 懒人 senior 模式与七阶梯子完美移植，6 个技能描述双语自由切换，各个技能自由开关，零 tool 注册，全场景零缓存破坏",
+      "html_url": "https://github.com/Wenaixi/dsh-ponytail",
+      "stargazers_count": 56,
+      "updated_at": "2026-12-05T05:13:11Z",
+      "created_at": "2026-08-21T17:53:14Z",
+      "open_issues_count": 0,
+      "default_branch": "main",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "code-review",
+        "cordis",
+        "cursor",
+        "deepseek",
+        "deepseek-harness",
+        "developer-tools",
+        "dsh",
+        "dsh-plugin",
+        "kv-cache",
+        "lazy",
+        "llm",
+        "over-engineering",
+        "ponytail",
+        "prompt-caching",
+        "prompt-engineering",
+        "typescript",
+        "yagni"
+      ],
+      "license": "MIT",
+      "fork": false,
+      "archived": false,
+      "registry_seen_at": "2026-12-05T17:06:26.152Z",
+      "pkg_name": "@wenaixi/dsh-ponytail",
+      "version": "5.6.9",
+      "npm_version": "5.6.9",
+      "npm_pkg_name": "@wenaixi/dsh-ponytail",
+      "risk_tier": "safe",
+      "risk_at": "2026-12-05T05:13:11Z",
+      "category": "tool",
+      "stars_delta_7d": 2,
+      "stars_delta_30d": 18
+    },
+    {
       "full_name": "KDDKBD/DeepSeek-splash-animation",
       "name": "DeepSeek-splash-animation",
       "description": "给 DSH 加一段自定义开屏动画",
@@ -27968,7 +28425,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-30T09:14:09Z",
       "category": "web-ui",
-      "stars_delta_7d": -1,
+      "stars_delta_7d": 1,
       "stars_delta_30d": 3
     },
     {
@@ -28044,7 +28501,7 @@
       "stargazers_count": 54,
       "updated_at": "2026-12-01T14:21:36Z",
       "created_at": "2026-10-18T14:47:31Z",
-      "open_issues_count": 1,
+      "open_issues_count": 0,
       "default_branch": "main",
       "topics": [
         "ai-tutor",
@@ -28060,8 +28517,8 @@
       "archived": false,
       "registry_seen_at": "2026-12-05T14:47:36.439Z",
       "pkg_name": "dsh-aha-tutor",
-      "version": "1.17.3",
-      "npm_version": "1.17.3",
+      "version": "1.18.0",
+      "npm_version": "1.18.0",
       "npm_pkg_name": "dsh-aha-tutor",
       "risk_tier": "safe",
       "risk_at": "2026-12-01T14:21:36Z",
@@ -28172,7 +28629,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-12-03T08:32:13Z",
       "category": "tool",
-      "stars_delta_7d": 2,
+      "stars_delta_7d": 1,
       "stars_delta_30d": 3
     },
     {
@@ -28551,7 +29008,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-12-02T07:49:39Z",
       "category": "conversation",
-      "stars_delta_7d": 5,
+      "stars_delta_7d": 4,
       "stars_delta_30d": 9
     },
     {
@@ -29052,7 +29509,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-12-03T01:55:29Z",
       "category": "web-ui",
-      "stars_delta_7d": 4,
+      "stars_delta_7d": 3,
       "stars_delta_30d": null
     },
     {
@@ -29250,7 +29707,7 @@
       "stargazers_count": 51,
       "updated_at": "2026-12-04T21:23:57Z",
       "created_at": "2026-08-30T08:12:15Z",
-      "open_issues_count": 0,
+      "open_issues_count": 1,
       "default_branch": "main",
       "topics": [
         "cordis",
@@ -29276,7 +29733,7 @@
       "market_tags": [
         "community-pick"
       ],
-      "stars_delta_7d": 5,
+      "stars_delta_7d": 4,
       "stars_delta_30d": 20
     },
     {
@@ -29742,8 +30199,8 @@
       "archived": false,
       "registry_seen_at": "2026-12-05T14:47:36.439Z",
       "pkg_name": "dsh-better-edit",
-      "version": "1.4.0",
-      "npm_version": "1.4.0",
+      "version": "1.5.0",
+      "npm_version": "1.5.0",
       "npm_pkg_name": "dsh-better-edit",
       "risk_tier": "safe",
       "risk_at": "2026-11-18T23:29:25Z",
@@ -29830,7 +30287,7 @@
       "stargazers_count": 49,
       "updated_at": "2026-12-02T00:17:24Z",
       "created_at": "2026-11-04T15:54:47Z",
-      "open_issues_count": 3,
+      "open_issues_count": 4,
       "default_branch": "main",
       "topics": [
         "deepseek-harness",
@@ -30297,7 +30754,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-12-03T17:32:42Z",
       "category": "coding",
-      "stars_delta_7d": 3,
+      "stars_delta_7d": 2,
       "stars_delta_30d": 9
     },
     {
@@ -30433,7 +30890,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-30T08:07:07Z",
       "category": "tool",
-      "stars_delta_7d": 0,
+      "stars_delta_7d": -1,
       "stars_delta_30d": 2
     },
     {
@@ -30667,7 +31124,7 @@
       "risk_at": "2026-11-30T06:16:03Z",
       "category": "resource",
       "installable": "non-plugin",
-      "stars_delta_7d": 4,
+      "stars_delta_7d": 3,
       "stars_delta_30d": 10
     },
     {
@@ -30891,7 +31348,7 @@
       "risk_at": "2026-11-24T14:14:04Z",
       "category": "document",
       "stars_delta_7d": 0,
-      "stars_delta_30d": 7
+      "stars_delta_30d": 6
     },
     {
       "full_name": "niiang/dsh-kimino-theme",
@@ -31048,7 +31505,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-12-04T00:26:37Z",
       "category": "conversation",
-      "stars_delta_7d": 4,
+      "stars_delta_7d": 3,
       "stars_delta_30d": 6
     },
     {
@@ -31985,7 +32442,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-12-02T01:48:27Z",
       "category": "coding",
-      "stars_delta_7d": 0,
+      "stars_delta_7d": -1,
       "stars_delta_30d": 5
     },
     {
@@ -32019,7 +32476,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-28T10:37:43Z",
       "category": "document",
-      "stars_delta_7d": -1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": 5
     },
     {
@@ -33473,7 +33930,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-30T04:07:55Z",
       "category": "memory",
-      "stars_delta_7d": 2,
+      "stars_delta_7d": 1,
       "stars_delta_30d": null
     },
     {
@@ -34139,6 +34596,130 @@
       "stars_delta_30d": null
     },
     {
+      "full_name": "AIcivilization/dsh-model",
+      "name": "dsh-model",
+      "description": "Daily check-in credits claimed for you (Trae, Qoder, WorkBuddy China) · one OpenAI-compatible address relaying every model · free and subscription model sources. 每天自动签到领积分 · 一个地址中转所有模型 · 免费和订阅模型随你接。",
+      "html_url": "https://github.com/AIcivilization/dsh-model",
+      "stargazers_count": 38,
+      "updated_at": "2026-12-05T16:02:37Z",
+      "created_at": "2026-10-08T13:33:46Z",
+      "open_issues_count": 1,
+      "default_branch": "main",
+      "topics": [
+        "ai-gateway",
+        "cliproxyapi",
+        "codex",
+        "daily-checkin",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "free-llm",
+        "gemini",
+        "kimi",
+        "llm-gateway",
+        "llm-router",
+        "ollama",
+        "openai-compatible",
+        "openai-proxy",
+        "opencode",
+        "openrouter",
+        "self-hosted",
+        "vps",
+        "workbuddy"
+      ],
+      "license": "MIT",
+      "fork": false,
+      "archived": false,
+      "registry_seen_at": "2026-12-05T17:06:26.152Z",
+      "pkg_name": "dsh-model",
+      "version": "0.38.12",
+      "npm_version": "0.38.12",
+      "npm_pkg_name": "dsh-model",
+      "risk_tier": "safe",
+      "risk_at": "2026-12-05T16:02:37Z",
+      "category": "tool",
+      "stars_delta_7d": 11,
+      "stars_delta_30d": 35
+    },
+    {
+      "full_name": "JingYu-er/dsh-stm32",
+      "name": "dsh-stm32",
+      "description": "DSH插件：STM32全流程工具--环境探测、.ico事务、生成工程、编译、烧录、调试 | DSH plugin: STM32 complete process tool - environment detection, .ico transactions, generating project, compiling, burning, debugging",
+      "html_url": "https://github.com/JingYu-er/dsh-stm32",
+      "stargazers_count": 38,
+      "updated_at": "2026-12-05T12:36:31Z",
+      "created_at": "2026-10-22T11:43:37Z",
+      "open_issues_count": 0,
+      "default_branch": "main",
+      "topics": [
+        "cortex-m3",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "dsh-plugins",
+        "openocd",
+        "stm32",
+        "stm32cubemx"
+      ],
+      "license": "Apache-2.0",
+      "fork": false,
+      "archived": false,
+      "registry_seen_at": "2026-12-05T17:06:26.152Z",
+      "pkg_name": "dsh-stm32",
+      "version": "0.1.11",
+      "npm_version": "0.1.9",
+      "npm_pkg_name": "dsh-stm32",
+      "risk_tier": "safe",
+      "risk_at": "2026-12-05T12:36:31Z",
+      "category": "coding",
+      "stars_delta_7d": 31,
+      "stars_delta_30d": 36
+    },
+    {
+      "full_name": "KyoMio/dsh-zen-remote",
+      "name": "dsh-zen-remote",
+      "description": "Encrypted peer-to-peer mesh, phone PWA & Web Push, and host/client session sharing for DeepSeek Harness — zero public IPs required. 零公网 IP 加密组网互通多台 DSH 电脑会话，同时支持手机 PWA 远程操控与锁屏推送。",
+      "html_url": "https://github.com/KyoMio/dsh-zen-remote",
+      "stargazers_count": 38,
+      "updated_at": "2026-12-05T15:53:54Z",
+      "created_at": "2026-08-17T17:09:14Z",
+      "open_issues_count": 1,
+      "default_branch": "main",
+      "topics": [
+        "ai-agent",
+        "deepseek",
+        "deepseek-harness",
+        "dsh-plugin",
+        "e2ee",
+        "e2ee-sharing",
+        "mesh-network",
+        "mobile",
+        "mobile-pwa",
+        "multi-machine",
+        "p2p",
+        "p2p-mesh",
+        "pwa",
+        "remote-access",
+        "remote-session",
+        "self-hosted",
+        "self-hosted-runner",
+        "web-push"
+      ],
+      "license": "NOASSERTION",
+      "fork": false,
+      "archived": false,
+      "registry_seen_at": "2026-12-05T17:06:26.152Z",
+      "pkg_name": "dsh-zen-remote",
+      "version": "3.0.0",
+      "npm_version": "3.0.0",
+      "npm_pkg_name": "dsh-zen-remote",
+      "risk_tier": "safe",
+      "risk_at": "2026-12-05T15:53:54Z",
+      "category": "tool",
+      "stars_delta_7d": 7,
+      "stars_delta_30d": 12
+    },
+    {
       "full_name": "lhh010/dsh-minigames",
       "name": "dsh-minigames",
       "description": "DSH 小游戏面板：258 款离线小游戏（六类分类+经典策展），塔台指挥、调车场、打铁锻造、风筝等原创机制，等模型回复时的摸鱼神器。",
@@ -34165,7 +34746,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-12-05T11:13:24Z",
       "category": "web-ui",
-      "stars_delta_7d": -1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": 0
     },
     {
@@ -34411,7 +34992,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-12-01T02:43:00Z",
       "category": "memory",
-      "stars_delta_7d": 2,
+      "stars_delta_7d": 1,
       "stars_delta_30d": 5
     },
     {
@@ -34496,7 +35077,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-12-03T02:33:12Z",
       "category": "notify",
-      "stars_delta_7d": 2,
+      "stars_delta_7d": 1,
       "stars_delta_30d": 5
     },
     {
@@ -34623,36 +35204,36 @@
       "stars_delta_30d": 6
     },
     {
-      "full_name": "AIcivilization/dsh-model",
-      "name": "dsh-model",
-      "description": "Daily check-in credits claimed for you (Trae, Qoder, WorkBuddy China) · one OpenAI-compatible address relaying every model · free and subscription model sources. 每天自动签到领积分 · 一个地址中转所有模型 · 免费和订阅模型随你接。",
-      "html_url": "https://github.com/AIcivilization/dsh-model",
+      "full_name": "Vikrant-Aleph/dsh-opencode-bridge",
+      "name": "dsh-opencode-bridge",
+      "description": "通过伪装官方客户端协议，无需 API Key在 DeepSeek Harness 中使用 OpenCode 免费模型。|  Use free OpenCode models in DeepSeek Harness without an API key by emulating the official client protocol.",
+      "html_url": "https://github.com/Vikrant-Aleph/dsh-opencode-bridge",
       "stargazers_count": 37,
       "updated_at": "2026-12-04T08:22:38Z",
       "created_at": "2026-10-08T13:33:46Z",
       "open_issues_count": 1,
       "default_branch": "main",
       "topics": [
-        "ai-gateway",
-        "cliproxyapi",
-        "codex",
-        "daily-checkin",
+        "agentic-coding",
+        "ai-agents",
+        "ai-coding",
+        "deepseek",
         "deepseek-harness",
+        "deepseek-harness-plugin",
         "dsh",
         "dsh-plugin",
+        "dsh-plugin-market",
+        "dsh-plugins",
+        "free-ai",
         "free-llm",
-        "gemini",
-        "kimi",
-        "llm-gateway",
-        "llm-router",
-        "ollama",
-        "openai-compatible",
-        "openai-proxy",
+        "free-models",
+        "llm-adapter",
+        "llm-agents",
+        "llm-provider",
+        "no-api-key",
         "opencode",
-        "openrouter",
-        "self-hosted",
-        "vps",
-        "workbuddy"
+        "opencode-zen",
+        "vibe-coding"
       ],
       "license": "MIT",
       "fork": false,
@@ -34663,9 +35244,9 @@
       "npm_version": "0.38.12",
       "npm_pkg_name": "dsh-model",
       "risk_tier": "safe",
-      "risk_at": "2026-12-04T08:22:38Z",
+      "risk_at": "2026-12-05T13:49:18Z",
       "category": "tool",
-      "stars_delta_7d": 12,
+      "stars_delta_7d": 1,
       "stars_delta_30d": 34
     },
     {
@@ -35369,7 +35950,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-29T11:27:28Z",
       "category": "document",
-      "stars_delta_7d": 2,
+      "stars_delta_7d": 1,
       "stars_delta_30d": 6
     },
     {
@@ -35411,7 +35992,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-30T10:18:03Z",
       "category": "memory",
-      "stars_delta_7d": 0,
+      "stars_delta_7d": 1,
       "stars_delta_30d": null
     },
     {
@@ -36047,7 +36628,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-27T21:38:53Z",
       "category": "web-ui",
-      "stars_delta_7d": 1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": 2
     },
     {
@@ -36116,7 +36697,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-12-03T02:36:41Z",
       "category": "tool",
-      "stars_delta_7d": 6,
+      "stars_delta_7d": 5,
       "stars_delta_30d": 14
     },
     {
@@ -36181,7 +36762,7 @@
       "risk_at": "2026-12-04T02:07:31Z",
       "category": "memory",
       "installable": "non-plugin",
-      "stars_delta_7d": 4,
+      "stars_delta_7d": 3,
       "stars_delta_30d": 5
     },
     {
@@ -36630,7 +37211,7 @@
       "archived": false,
       "registry_seen_at": "2026-12-05T14:47:36.439Z",
       "pkg_name": "@dsh-electron/dsh-plugin-multi-root-workspace",
-      "version": "0.1.25",
+      "version": "0.1.26-beta.1",
       "npm_version": "0.1.25",
       "npm_pkg_name": "@dsh-electron/dsh-plugin-multi-root-workspace",
       "risk_tier": "safe",
@@ -36919,7 +37500,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-12-02T08:51:53Z",
       "category": "other",
-      "stars_delta_7d": 3,
+      "stars_delta_7d": 2,
       "stars_delta_30d": 16
     },
     {
@@ -37091,6 +37672,40 @@
       "stars_delta_30d": 19
     },
     {
+      "full_name": "drscrewdriver/dsh-thinking-levels",
+      "name": "dsh-thinking-levels",
+      "description": "deepseek-harness dsh thinging levels 调整 reasoning强度调整",
+      "html_url": "https://github.com/drscrewdriver/dsh-thinking-levels",
+      "stargazers_count": 33,
+      "updated_at": "2026-12-05T08:50:09Z",
+      "created_at": "2026-08-18T15:39:30Z",
+      "open_issues_count": 0,
+      "default_branch": "main",
+      "topics": [
+        "deepseek-harness",
+        "dsh",
+        "dsh-bundle",
+        "dsh-plugin",
+        "dsh-plugin-market",
+        "dsh-plugins",
+        "node",
+        "typescript"
+      ],
+      "license": "MIT",
+      "fork": false,
+      "archived": false,
+      "registry_seen_at": "2026-12-05T17:06:26.152Z",
+      "pkg_name": "dsh-thinking-levels",
+      "version": "4.13.5",
+      "npm_version": "4.13.6",
+      "npm_pkg_name": "dsh-thinking-levels",
+      "risk_tier": "safe",
+      "risk_at": "2026-12-05T08:50:09Z",
+      "category": "other",
+      "stars_delta_7d": 4,
+      "stars_delta_30d": 19
+    },
+    {
       "full_name": "Player-MINEPIG/dsh-tavern",
       "name": "dsh-tavern",
       "description": "以 DSH 原生会话与执行机制为权威的酒馆兼容插件，提供前后端 API，支持自由组合酒馆能力与 DSH 原生功能。 | A SillyTavern compatibility plugin that keeps DSH authoritative over sessions and execution, with frontend and backend APIs for composing Tavern capabilities with native DSH features.",
@@ -37114,7 +37729,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-28T12:26:04Z",
       "category": "conversation",
-      "stars_delta_7d": -1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": 1
     },
     {
@@ -38097,7 +38712,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-27T17:24:28Z",
       "category": "other",
-      "stars_delta_7d": 1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": 4
     },
     {
@@ -38813,7 +39428,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-12-01T12:29:55Z",
       "category": "model",
-      "stars_delta_7d": 4,
+      "stars_delta_7d": 3,
       "stars_delta_30d": null
     },
     {
@@ -38824,7 +39439,7 @@
       "stargazers_count": 30,
       "updated_at": "2026-12-02T01:13:46Z",
       "created_at": "2026-10-18T11:12:25Z",
-      "open_issues_count": 5,
+      "open_issues_count": 6,
       "default_branch": "main",
       "topics": [
         "deepseek-harness",
@@ -39859,7 +40474,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-12-03T03:30:39Z",
       "category": "web-ui",
-      "stars_delta_7d": 2,
+      "stars_delta_7d": 1,
       "stars_delta_30d": 7
     },
     {
@@ -39894,7 +40509,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-12-03T22:56:29Z",
       "category": "memory",
-      "stars_delta_7d": 13,
+      "stars_delta_7d": 10,
       "stars_delta_30d": null
     },
     {
@@ -39928,7 +40543,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-12-04T17:57:06Z",
       "category": "web-ui",
-      "stars_delta_7d": 9,
+      "stars_delta_7d": 8,
       "stars_delta_30d": null
     },
     {
@@ -40529,7 +41144,7 @@
       "risk_at": "2026-11-28T06:13:17Z",
       "category": "coding",
       "installable": "manual",
-      "stars_delta_7d": 1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": 1
     },
     {
@@ -40599,7 +41214,7 @@
       "stargazers_count": 28,
       "updated_at": "2026-12-03T00:44:17Z",
       "created_at": "2026-09-01T03:03:43Z",
-      "open_issues_count": 1,
+      "open_issues_count": 2,
       "default_branch": "main",
       "topics": [
         "deepseek-harness",
@@ -40618,7 +41233,7 @@
       "risk_at": "2026-12-03T00:44:17Z",
       "category": "web-ui",
       "stars_delta_7d": 2,
-      "stars_delta_30d": 4
+      "stars_delta_30d": null
     },
     {
       "full_name": "gulagala001/dsh-intelligent-ui",
@@ -40714,7 +41329,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-12-04T06:56:59Z",
       "category": "coding",
-      "stars_delta_7d": 2,
+      "stars_delta_7d": 1,
       "stars_delta_30d": 16
     },
     {
@@ -41217,7 +41832,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-27T14:30:27Z",
       "category": "other",
-      "stars_delta_7d": 1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": 4
     },
     {
@@ -41250,7 +41865,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-28T08:01:39Z",
       "category": "web-ui",
-      "stars_delta_7d": 1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": 3
     },
     {
@@ -41293,7 +41908,7 @@
       "risk_at": "2026-11-28T11:50:03Z",
       "category": "coding",
       "installable": "manual",
-      "stars_delta_7d": 1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": 4
     },
     {
@@ -41320,7 +41935,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-12-01T12:48:08Z",
       "category": "other",
-      "stars_delta_7d": 2,
+      "stars_delta_7d": 1,
       "stars_delta_30d": 5
     },
     {
@@ -42277,7 +42892,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-12-03T03:57:55Z",
       "category": "tool",
-      "stars_delta_7d": 2,
+      "stars_delta_7d": 1,
       "stars_delta_30d": 10
     },
     {
@@ -43375,7 +43990,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-12-02T06:34:33Z",
       "category": "other",
-      "stars_delta_7d": 3,
+      "stars_delta_7d": 2,
       "stars_delta_30d": 15
     },
     {
@@ -44789,8 +45404,8 @@
       "name": "dsh-session-delete",
       "description": "deepseek harness 会话回收站",
       "html_url": "https://github.com/xrn1997/dsh-session-delete",
-      "stargazers_count": 24,
-      "updated_at": "2026-12-04T09:46:29Z",
+      "stargazers_count": 23,
+      "updated_at": "2026-12-05T15:43:49Z",
       "created_at": "2026-09-30T03:42:10Z",
       "open_issues_count": 0,
       "default_branch": "main",
@@ -44808,10 +45423,10 @@
       "npm_version": "0.13.0",
       "npm_pkg_name": "@xrn1997/dsh-session-delete",
       "risk_tier": "safe",
-      "risk_at": "2026-12-04T09:46:29Z",
+      "risk_at": "2026-12-05T15:43:49Z",
       "category": "conversation",
-      "stars_delta_7d": 5,
-      "stars_delta_30d": 18
+      "stars_delta_7d": 4,
+      "stars_delta_30d": 17
     },
     {
       "full_name": "HarcoChen/dsh-vsc-integration",
@@ -44907,7 +45522,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-28T07:04:50Z",
       "category": "other",
-      "stars_delta_7d": -1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": 0
     },
     {
@@ -45548,7 +46163,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-28T23:34:14Z",
       "category": "resource",
-      "stars_delta_7d": 0,
+      "stars_delta_7d": 1,
       "stars_delta_30d": 2
     },
     {
@@ -47079,7 +47694,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-27T18:16:49Z",
       "category": "notify",
-      "stars_delta_7d": 1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": 0
     },
     {
@@ -47409,7 +48024,7 @@
       "stargazers_count": 22,
       "updated_at": "2026-12-03T01:56:08Z",
       "created_at": "2026-10-28T01:57:51Z",
-      "open_issues_count": 0,
+      "open_issues_count": 1,
       "default_branch": "main",
       "topics": [
         "dsh-plugin"
@@ -47500,7 +48115,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-12-04T03:10:25Z",
       "category": "web-ui",
-      "stars_delta_7d": 3,
+      "stars_delta_7d": 2,
       "stars_delta_30d": null
     },
     {
@@ -49665,7 +50280,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-30T08:14:25Z",
       "category": "tool",
-      "stars_delta_7d": 2,
+      "stars_delta_7d": 1,
       "stars_delta_30d": 5
     },
     {
@@ -49796,7 +50411,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-12-02T11:24:43Z",
       "category": "web-ui",
-      "stars_delta_7d": 2,
+      "stars_delta_7d": 1,
       "stars_delta_30d": 6
     },
     {
@@ -49822,7 +50437,7 @@
       "risk_at": "2026-12-02T08:02:12Z",
       "category": "memory",
       "installable": "non-plugin",
-      "stars_delta_7d": 4,
+      "stars_delta_7d": 3,
       "stars_delta_30d": 4
     },
     {
@@ -51047,7 +51662,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-28T10:14:27Z",
       "category": "tool",
-      "stars_delta_7d": 1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": 1
     },
     {
@@ -51074,7 +51689,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-28T13:55:50Z",
       "category": "memory",
-      "stars_delta_7d": 2,
+      "stars_delta_7d": 1,
       "stars_delta_30d": null
     },
     {
@@ -53061,7 +53676,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-12-03T09:10:18Z",
       "category": "conversation",
-      "stars_delta_7d": 2,
+      "stars_delta_7d": 1,
       "stars_delta_30d": 4
     },
     {
@@ -53185,8 +53800,8 @@
       "archived": false,
       "registry_seen_at": "2026-12-05T14:47:36.443Z",
       "pkg_name": "dsh-wechat-studio",
-      "version": "0.4.2",
-      "npm_version": "0.4.2",
+      "version": "0.4.3",
+      "npm_version": "0.4.3",
       "npm_pkg_name": "dsh-wechat-studio",
       "risk_tier": "safe",
       "risk_at": "2026-12-04T15:58:20Z",
@@ -54590,7 +55205,7 @@
       "risk_at": "2026-12-02T08:58:28Z",
       "category": "other",
       "installable": "non-plugin",
-      "stars_delta_7d": 3,
+      "stars_delta_7d": 2,
       "stars_delta_30d": 3
     },
     {
@@ -54871,7 +55486,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-12-04T05:09:00Z",
       "category": "tool",
-      "stars_delta_7d": null,
+      "stars_delta_7d": 16,
       "stars_delta_30d": null
     },
     {
@@ -55178,7 +55793,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-27T14:56:29Z",
       "category": "web-ui",
-      "stars_delta_7d": -1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": 2
     },
     {
@@ -56862,7 +57477,7 @@
       "stargazers_count": 16,
       "updated_at": "2026-12-01T13:11:46Z",
       "created_at": "2026-10-28T11:24:13Z",
-      "open_issues_count": 0,
+      "open_issues_count": 1,
       "default_branch": "main",
       "topics": [
         "deepseek",
@@ -59242,7 +59857,7 @@
       "stargazers_count": 15,
       "updated_at": "2026-12-04T02:01:51Z",
       "created_at": "2026-10-02T04:31:48Z",
-      "open_issues_count": 0,
+      "open_issues_count": 1,
       "default_branch": "main",
       "topics": [
         "ai-agent",
@@ -61845,7 +62460,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-28T10:22:55Z",
       "category": "vision",
-      "stars_delta_7d": 1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": 1
     },
     {
@@ -61880,7 +62495,7 @@
       "risk_at": "2026-11-28T10:49:51Z",
       "category": "resource",
       "installable": "manual",
-      "stars_delta_7d": 1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": 2
     },
     {
@@ -62548,7 +63163,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-12-04T02:58:05Z",
       "category": "resource",
-      "stars_delta_7d": 2,
+      "stars_delta_7d": 1,
       "stars_delta_30d": null
     },
     {
@@ -64285,7 +64900,7 @@
       "archived": false,
       "registry_seen_at": "2026-12-05T14:47:36.445Z",
       "pkg_name": "dsh-context-compression-improved",
-      "version": "0.21.3",
+      "version": "0.22.0-rc.1",
       "npm_version": "0.21.3",
       "npm_pkg_name": "dsh-context-compression-improved",
       "risk_tier": "safe",
@@ -64709,7 +65324,7 @@
       "risk_at": "2026-11-27T16:17:20Z",
       "category": "memory",
       "installable": "non-plugin",
-      "stars_delta_7d": 1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": 1
     },
     {
@@ -65475,7 +66090,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-12-03T00:44:23Z",
       "category": "notify",
-      "stars_delta_7d": 3,
+      "stars_delta_7d": 2,
       "stars_delta_30d": 5
     },
     {
@@ -65533,7 +66148,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-12-03T05:25:08Z",
       "category": "agent",
-      "stars_delta_7d": 2,
+      "stars_delta_7d": 1,
       "stars_delta_30d": 4
     },
     {
@@ -65579,7 +66194,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-12-03T05:23:04Z",
       "category": "coding",
-      "stars_delta_7d": 10,
+      "stars_delta_7d": 7,
       "stars_delta_30d": null
     },
     {
@@ -67077,8 +67692,8 @@
       "archived": false,
       "registry_seen_at": "2026-12-05T14:47:36.445Z",
       "pkg_name": "dsh-suzu-memory",
-      "version": "0.9.0",
-      "npm_version": "0.9.0",
+      "version": "1.0.0",
+      "npm_version": "1.0.0",
       "npm_pkg_name": "dsh-suzu-memory",
       "risk_tier": "safe",
       "risk_at": "2026-11-11T04:42:16Z",
@@ -68129,7 +68744,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-27T17:04:32Z",
       "category": "web-ui",
-      "stars_delta_7d": 1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": 2
     },
     {
@@ -68549,7 +69164,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-12-01T20:32:14Z",
       "category": "coding",
-      "stars_delta_7d": 2,
+      "stars_delta_7d": 1,
       "stars_delta_30d": 2
     },
     {
@@ -68649,7 +69264,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-12-02T01:32:42Z",
       "category": "other",
-      "stars_delta_7d": 2,
+      "stars_delta_7d": 1,
       "stars_delta_30d": 8
     },
     {
@@ -71362,7 +71977,7 @@
       "stargazers_count": 11,
       "updated_at": "2026-11-24T00:55:55Z",
       "created_at": "2026-10-13T17:19:43Z",
-      "open_issues_count": 0,
+      "open_issues_count": 1,
       "default_branch": "main",
       "topics": [
         "deepseek-harness",
@@ -71929,7 +72544,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-28T11:44:04Z",
       "category": "web-ui",
-      "stars_delta_7d": 1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": 3
     },
     {
@@ -72039,7 +72654,7 @@
       "risk_at": "2026-11-28T16:34:00Z",
       "category": "web-ui",
       "installable": "non-plugin",
-      "stars_delta_7d": 0,
+      "stars_delta_7d": 1,
       "stars_delta_30d": null
     },
     {
@@ -72467,7 +73082,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-30T07:19:44Z",
       "category": "tool",
-      "stars_delta_7d": 3,
+      "stars_delta_7d": 2,
       "stars_delta_30d": 7
     },
     {
@@ -72792,46 +73407,42 @@
       "stars_delta_30d": 6
     },
     {
-      "full_name": "ultrafastmov/ultrafast",
-      "name": "ultrafast",
-      "description": "Shot on the GPU. Shaders, 3D, motion type and camera optics, written by your agent and rendered on the GPU. Open source.",
-      "html_url": "https://github.com/ultrafastmov/ultrafast",
+      "full_name": "yidasanqian/dsh-mac-intel-desktop",
+      "name": "dsh-mac-intel-desktop",
+      "description": "DSH Mac Desktop for Intel Macs (x86_64) — unofficial DeepSeek Harness (DSH) macOS desktop builds + lightweight self-updater | DSH Mac Intel 桌面版构建与自更新器",
+      "html_url": "https://github.com/yidasanqian/dsh-mac-intel-desktop",
       "stargazers_count": 11,
-      "updated_at": "2026-12-04T20:25:42Z",
-      "created_at": "2026-11-21T18:21:12Z",
-      "open_issues_count": 2,
+      "updated_at": "2026-12-05T03:13:21Z",
+      "created_at": "2026-11-27T13:59:55Z",
+      "open_issues_count": 0,
       "default_branch": "main",
       "topics": [
-        "3d",
-        "agent-skills",
-        "claude-code",
+        "deepseek",
+        "deepseek-harness",
+        "desktop",
+        "dmg",
+        "dsh",
+        "dsh-mac",
         "dsh-plugin",
-        "gemini-cli-extension",
-        "gpu",
-        "hyperframes-alternative",
-        "lottie",
-        "mcp",
-        "mcp-server",
-        "metal",
-        "motion-graphics",
-        "programmatic-video",
-        "remotion-alternative",
-        "rust",
-        "shaders",
-        "video-editing",
-        "video-generation",
-        "video-rendering",
-        "vulkan"
+        "electron",
+        "intel",
+        "intel-mac",
+        "launchagent",
+        "mac",
+        "macos",
+        "macos-app",
+        "macos-intel",
+        "updater",
+        "x86-64"
       ],
-      "license": "Apache-2.0",
+      "license": "MIT",
       "fork": false,
       "archived": false,
       "registry_seen_at": "2026-12-05T14:47:36.447Z",
       "risk_tier": "safe",
-      "risk_at": "2026-12-04T20:25:42Z",
-      "category": "coding",
-      "installable": "manual",
-      "stars_delta_7d": 7,
+      "risk_at": "2026-12-05T03:13:21Z",
+      "category": "other",
+      "stars_delta_7d": 11,
       "stars_delta_30d": null
     },
     {
@@ -77284,7 +77895,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-27T20:42:37Z",
       "category": "conversation",
-      "stars_delta_7d": 1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": 1
     },
     {
@@ -77315,7 +77926,7 @@
       "risk_at": "2026-11-27T13:46:06Z",
       "category": "tool",
       "installable": "non-plugin",
-      "stars_delta_7d": 1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": 1
     },
     {
@@ -77347,7 +77958,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-27T14:38:16Z",
       "category": "vision",
-      "stars_delta_7d": 1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": 3
     },
     {
@@ -77381,7 +77992,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-28T11:09:27Z",
       "category": "memory",
-      "stars_delta_7d": 1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": 5
     },
     {
@@ -77440,7 +78051,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-29T09:17:44Z",
       "category": "vision",
-      "stars_delta_7d": 2,
+      "stars_delta_7d": 1,
       "stars_delta_30d": 2
     },
     {
@@ -77470,7 +78081,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-29T06:35:36Z",
       "category": "tool",
-      "stars_delta_7d": 2,
+      "stars_delta_7d": 1,
       "stars_delta_30d": 5
     },
     {
@@ -77665,7 +78276,7 @@
       "stargazers_count": 10,
       "updated_at": "2026-12-01T07:27:07Z",
       "created_at": "2026-08-19T02:49:06Z",
-      "open_issues_count": 8,
+      "open_issues_count": 6,
       "default_branch": "master",
       "topics": [
         "agent-tools",
@@ -77689,8 +78300,8 @@
       "archived": false,
       "registry_seen_at": "2026-12-05T14:47:36.447Z",
       "pkg_name": "dsh-map-tools",
-      "version": "0.7.3",
-      "npm_version": "0.7.3",
+      "version": "0.7.4",
+      "npm_version": "0.7.4",
       "npm_pkg_name": "dsh-map-tools",
       "risk_tier": "safe",
       "risk_at": "2026-12-01T07:27:07Z",
@@ -78078,7 +78689,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-12-03T07:09:16Z",
       "category": "web-ui",
-      "stars_delta_7d": null,
+      "stars_delta_7d": 2,
       "stars_delta_30d": null
     },
     {
@@ -78561,7 +79172,7 @@
       "risk_at": "2026-12-05T06:19:23Z",
       "category": "other",
       "installable": "manual",
-      "stars_delta_7d": -1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": 2
     },
     {
@@ -78594,7 +79205,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-28T11:18:42Z",
       "category": "memory",
-      "stars_delta_7d": -1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": null
     },
     {
@@ -83144,7 +83755,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-28T08:20:01Z",
       "category": "web-ui",
-      "stars_delta_7d": 1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": null
     },
     {
@@ -83174,7 +83785,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-28T05:41:55Z",
       "category": "coding",
-      "stars_delta_7d": 1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": 1
     },
     {
@@ -83238,7 +83849,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-27T14:09:11Z",
       "category": "web-ui",
-      "stars_delta_7d": 1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": 3
     },
     {
@@ -83573,7 +84184,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-12-01T02:08:46Z",
       "category": "memory",
-      "stars_delta_7d": 2,
+      "stars_delta_7d": 1,
       "stars_delta_30d": 4
     },
     {
@@ -87779,8 +88390,8 @@
       "archived": false,
       "registry_seen_at": "2026-12-05T14:47:36.440Z",
       "pkg_name": "femo-plugin",
-      "version": "1.0.5",
-      "npm_version": "1.0.5",
+      "version": "1.0.6",
+      "npm_version": "1.0.6",
       "npm_pkg_name": "femo-plugin",
       "risk_tier": "safe",
       "risk_at": "2026-11-05T15:46:27Z",
@@ -89249,7 +89860,7 @@
       "stargazers_count": 8,
       "updated_at": "2026-11-19T02:57:46Z",
       "created_at": "2026-10-20T07:32:54Z",
-      "open_issues_count": 64,
+      "open_issues_count": 68,
       "default_branch": "main",
       "topics": [
         "ai-agents",
@@ -91049,7 +91660,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-28T07:04:54Z",
       "category": "tool",
-      "stars_delta_7d": 1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": 1
     },
     {
@@ -91081,7 +91692,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-28T06:39:19Z",
       "category": "tool",
-      "stars_delta_7d": 1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": 7
     },
     {
@@ -91109,7 +91720,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-28T02:02:04Z",
       "category": "web-ui",
-      "stars_delta_7d": 1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": 5
     },
     {
@@ -91136,7 +91747,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-28T06:35:43Z",
       "category": "other",
-      "stars_delta_7d": 1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": 4
     },
     {
@@ -91871,8 +92482,8 @@
       "risk_tier": "safe",
       "risk_at": "2026-12-02T08:32:53Z",
       "category": "tool",
-      "stars_delta_7d": 2,
-      "stars_delta_30d": 8
+      "stars_delta_7d": 1,
+      "stars_delta_30d": null
     },
     {
       "full_name": "Dogtiti/dsh-subagent-bridge",
@@ -92461,7 +93072,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-12-04T13:30:10Z",
       "category": "tool",
-      "stars_delta_7d": 3,
+      "stars_delta_7d": 2,
       "stars_delta_30d": 6
     },
     {
@@ -92528,6 +93139,50 @@
       ],
       "stars_delta_7d": 3,
       "stars_delta_30d": 7
+    },
+    {
+      "full_name": "JasperPengC/agent-blackbox",
+      "name": "agent-blackbox",
+      "description": "AI 编程 agent 的飞行记录仪：本地优先，回放、归因与对比 DSH / Claude Code / Codex / ACP 会话。零运行时依赖，无遥测。",
+      "html_url": "https://github.com/JasperPengC/agent-blackbox",
+      "stargazers_count": 8,
+      "updated_at": "2026-12-04T08:57:39Z",
+      "created_at": "2026-10-24T17:57:19Z",
+      "open_issues_count": 1,
+      "default_branch": "main",
+      "topics": [
+        "agent-monitoring",
+        "agent-observability",
+        "agent-tooling",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "cost-tracking",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "event-sourcing",
+        "local-first",
+        "mit",
+        "observability",
+        "plugin",
+        "replay",
+        "session-replay"
+      ],
+      "license": "MIT",
+      "fork": false,
+      "archived": false,
+      "registry_seen_at": "2026-12-05T17:06:26.153Z",
+      "pkg_name": "agent-blackbox-core",
+      "version": "0.2.1",
+      "npm_version": "0.2.1",
+      "npm_pkg_name": "agent-blackbox-core",
+      "risk_tier": "safe",
+      "risk_at": "2026-12-04T08:57:39Z",
+      "category": "coding",
+      "installable": "non-plugin",
+      "stars_delta_7d": 1,
+      "stars_delta_30d": 2
     },
     {
       "full_name": "WeiYe6/dsh-session-handoff",
@@ -99585,7 +100240,7 @@
       "stargazers_count": 7,
       "updated_at": "2026-11-20T02:25:48Z",
       "created_at": "2026-10-02T06:46:47Z",
-      "open_issues_count": 7,
+      "open_issues_count": 8,
       "default_branch": "main",
       "topics": [
         "deepseek-harness",
@@ -100999,7 +101654,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-28T08:30:15Z",
       "category": "conversation",
-      "stars_delta_7d": 1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": 2
     },
     {
@@ -101030,7 +101685,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-28T05:12:42Z",
       "category": "memory",
-      "stars_delta_7d": 1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": 2
     },
     {
@@ -101057,7 +101712,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-28T09:01:10Z",
       "category": "web-ui",
-      "stars_delta_7d": 1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": null
     },
     {
@@ -101087,7 +101742,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-28T07:11:13Z",
       "category": "tool",
-      "stars_delta_7d": 1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": 5
     },
     {
@@ -101340,7 +101995,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-28T15:43:24Z",
       "category": "tool",
-      "stars_delta_7d": 2,
+      "stars_delta_7d": 1,
       "stars_delta_30d": null
     },
     {
@@ -102109,7 +102764,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-30T17:55:45Z",
       "category": "vision",
-      "stars_delta_7d": 2,
+      "stars_delta_7d": 1,
       "stars_delta_30d": null
     },
     {
@@ -102136,7 +102791,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-12-01T00:27:17Z",
       "category": "other",
-      "stars_delta_7d": 3,
+      "stars_delta_7d": 2,
       "stars_delta_30d": null
     },
     {
@@ -102350,7 +103005,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-12-02T12:15:03Z",
       "category": "tool",
-      "stars_delta_7d": 3,
+      "stars_delta_7d": 2,
       "stars_delta_30d": null
     },
     {
@@ -112663,7 +113318,7 @@
       "category": "web-ui",
       "installable": "non-plugin",
       "stars_delta_7d": 0,
-      "stars_delta_30d": null
+      "stars_delta_30d": 6
     },
     {
       "full_name": "annkun/dsh-memory",
@@ -113627,7 +114282,7 @@
       "stargazers_count": 6,
       "updated_at": "2026-11-26T14:36:42Z",
       "created_at": "2026-10-31T18:11:05Z",
-      "open_issues_count": 2,
+      "open_issues_count": 1,
       "default_branch": "master",
       "topics": [
         "agent-orchestration",
@@ -113644,7 +114299,7 @@
       "archived": false,
       "registry_seen_at": "2026-12-05T14:47:36.447Z",
       "pkg_name": "dsh-super-agent",
-      "version": "0.18.1",
+      "version": "0.18.2",
       "npm_version": "0.0.5",
       "npm_pkg_name": "dsh-super-agent",
       "risk_tier": "safe",
@@ -113942,7 +114597,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-28T09:23:22Z",
       "category": "notify",
-      "stars_delta_7d": 1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": 1
     },
     {
@@ -113972,7 +114627,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-28T07:22:20Z",
       "category": "notify",
-      "stars_delta_7d": 1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": 1
     },
     {
@@ -114008,7 +114663,7 @@
       "risk_at": "2026-11-28T00:14:28Z",
       "category": "tool",
       "installable": "non-plugin",
-      "stars_delta_7d": 1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": 2
     },
     {
@@ -114040,7 +114695,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-28T08:24:08Z",
       "category": "conversation",
-      "stars_delta_7d": 2,
+      "stars_delta_7d": 0,
       "stars_delta_30d": 2
     },
     {
@@ -114275,7 +114930,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-29T12:39:04Z",
       "category": "tool",
-      "stars_delta_7d": 2,
+      "stars_delta_7d": 1,
       "stars_delta_30d": 2
     },
     {
@@ -114578,7 +115233,7 @@
       "risk_at": "2026-11-30T04:44:16Z",
       "category": "web-ui",
       "installable": "non-plugin",
-      "stars_delta_7d": 3,
+      "stars_delta_7d": 2,
       "stars_delta_30d": 5
     },
     {
@@ -114883,7 +115538,9 @@
       "risk_at": "2026-12-03T00:52:55Z",
       "category": "model",
       "stars_delta_7d": 2,
-      "stars_delta_30d": null
+      "stars_delta_30d": null,
+      "npm_version": "1.1.3",
+      "npm_pkg_name": "dsh-go-workbuddy"
     },
     {
       "full_name": "cmm00100/dsh-autocad-bridge",
@@ -116506,7 +117163,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-28T11:09:11Z",
       "category": "coding",
-      "stars_delta_7d": -1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": -1
     },
     {
@@ -123574,7 +124231,9 @@
       "risk_at": "2026-10-28T12:57:41Z",
       "category": "web-ui",
       "stars_delta_7d": 0,
-      "stars_delta_30d": 0
+      "stars_delta_30d": 0,
+      "npm_version": "0.6.4",
+      "npm_pkg_name": "dsh-web-restart"
     },
     {
       "full_name": "zeroa234/dsh-preset-minimal-windows",
@@ -127695,7 +128354,7 @@
       "risk_at": "2026-11-15T12:17:14Z",
       "category": "notify",
       "stars_delta_7d": 0,
-      "stars_delta_30d": null
+      "stars_delta_30d": 5
     },
     {
       "full_name": "bxsexc/dsh-roblox-studio",
@@ -129865,7 +130524,7 @@
       "category": "other",
       "installable": "non-plugin",
       "stars_delta_7d": 0,
-      "stars_delta_30d": null
+      "stars_delta_30d": 5
     },
     {
       "full_name": "studyzy/dsh-lazy-tools",
@@ -131237,7 +131896,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-28T05:56:07Z",
       "category": "agent",
-      "stars_delta_7d": 1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": 1
     },
     {
@@ -132421,7 +133080,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-12-02T12:56:12Z",
       "category": "memory",
-      "stars_delta_7d": 2,
+      "stars_delta_7d": 1,
       "stars_delta_30d": 3
     },
     {
@@ -132631,7 +133290,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-12-03T13:51:42Z",
       "category": "document",
-      "stars_delta_7d": null,
+      "stars_delta_7d": 5,
       "stars_delta_30d": null
     },
     {
@@ -133295,7 +133954,7 @@
       "description": "DSH 分层记忆插件：核心记忆 + 归档笔记 + 踩坑记录 + 编码规范 + 会话图谱 + billion-context 桥接",
       "html_url": "https://github.com/china-cdw/dsh-soul-memory",
       "stargazers_count": 5,
-      "updated_at": "2026-12-04T14:50:58Z",
+      "updated_at": "2026-12-05T13:35:02Z",
       "created_at": "2026-11-11T12:43:04Z",
       "open_issues_count": 0,
       "default_branch": "main",
@@ -133321,7 +133980,7 @@
       "npm_version": "0.4.34",
       "npm_pkg_name": "dsh-soul-memory",
       "risk_tier": "safe",
-      "risk_at": "2026-12-04T14:50:58Z",
+      "risk_at": "2026-12-05T13:35:02Z",
       "category": "memory",
       "stars_delta_7d": null,
       "stars_delta_30d": null
@@ -133334,7 +133993,7 @@
       "stargazers_count": 5,
       "updated_at": "2026-12-04T13:31:35Z",
       "created_at": "2026-10-25T13:32:34Z",
-      "open_issues_count": 31,
+      "open_issues_count": 16,
       "default_branch": "main",
       "topics": [
         "agent-skills",
@@ -152662,7 +153321,7 @@
       "stargazers_count": 4,
       "updated_at": "2026-11-19T05:59:50Z",
       "created_at": "2026-08-14T17:06:57Z",
-      "open_issues_count": 3,
+      "open_issues_count": 4,
       "default_branch": "main",
       "topics": [
         "deepseek-harness",
@@ -156676,7 +157335,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-28T09:21:37Z",
       "category": "tool",
-      "stars_delta_7d": 1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": 2
     },
     {
@@ -156710,7 +157369,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-27T16:32:09Z",
       "category": "web-ui",
-      "stars_delta_7d": 1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": 1
     },
     {
@@ -156748,7 +157407,7 @@
       "risk_at": "2026-11-28T10:30:00Z",
       "category": "web-ui",
       "installable": "non-plugin",
-      "stars_delta_7d": 1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": 1
     },
     {
@@ -156779,7 +157438,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-28T05:55:58Z",
       "category": "resource",
-      "stars_delta_7d": 1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": 1
     },
     {
@@ -156811,7 +157470,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-28T09:19:42Z",
       "category": "notify",
-      "stars_delta_7d": 1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": 2
     },
     {
@@ -156843,7 +157502,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-30T05:29:18Z",
       "category": "memory",
-      "stars_delta_7d": 1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": null
     },
     {
@@ -156883,7 +157542,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-28T11:26:55Z",
       "category": "tool",
-      "stars_delta_7d": 1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": 4
     },
     {
@@ -156914,7 +157573,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-28T10:10:20Z",
       "category": "document",
-      "stars_delta_7d": 1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": 3
     },
     {
@@ -156976,7 +157635,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-28T11:20:42Z",
       "category": "agent",
-      "stars_delta_7d": 1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": null
     },
     {
@@ -158195,7 +158854,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-12-01T14:29:09Z",
       "category": "coding",
-      "stars_delta_7d": 2,
+      "stars_delta_7d": 1,
       "stars_delta_30d": null
     },
     {
@@ -159516,7 +160175,7 @@
       "risk_at": "2026-12-03T03:41:18Z",
       "category": "tool",
       "installable": "manual",
-      "stars_delta_7d": 3,
+      "stars_delta_7d": 2,
       "stars_delta_30d": 3
     },
     {
@@ -159713,7 +160372,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-12-04T08:47:28Z",
       "category": "tool",
-      "stars_delta_7d": 0,
+      "stars_delta_7d": 1,
       "stars_delta_30d": 3
     },
     {
@@ -161568,7 +162227,7 @@
       "archived": false,
       "registry_seen_at": "2026-12-05T14:47:36.458Z",
       "pkg_name": "dsh-llm-openai-completions",
-      "version": "0.4.11",
+      "version": "0.4.13",
       "npm_version": "0.4.12",
       "npm_pkg_name": "dsh-llm-openai-completions",
       "risk_tier": "safe",
@@ -167803,10 +168462,10 @@
     {
       "full_name": "akslcw/dsh-negative-ledger",
       "name": "dsh-negative-ledger",
-      "description": null,
+      "description": "A negative-knowledge ledger for coding agents: records disproven paths with their evidence, warns or denies retries until the evidence changes. Plugin for DeepSeek Harness (DSH).",
       "html_url": "https://github.com/akslcw/dsh-negative-ledger",
       "stargazers_count": 3,
-      "updated_at": "2026-12-03T13:07:52Z",
+      "updated_at": "2026-12-05T15:15:14Z",
       "created_at": "2026-08-14T06:01:54Z",
       "open_issues_count": 0,
       "default_branch": "main",
@@ -167825,7 +168484,7 @@
       "npm_version": "0.5.0",
       "npm_pkg_name": "@akslcw/dsh-negative-ledger",
       "risk_tier": "safe",
-      "risk_at": "2026-12-03T13:07:52Z",
+      "risk_at": "2026-12-05T15:15:14Z",
       "category": "memory",
       "stars_delta_7d": 0,
       "stars_delta_30d": 0
@@ -190204,8 +190863,8 @@
       "archived": false,
       "registry_seen_at": "2026-12-05T14:47:36.446Z",
       "pkg_name": "@jidekaixin2dian/dsh-toolgate",
-      "version": "0.2.7",
-      "npm_version": "0.2.7",
+      "version": "0.2.8",
+      "npm_version": "0.2.8",
       "npm_pkg_name": "@jidekaixin2dian/dsh-toolgate",
       "risk_tier": "safe",
       "risk_at": "2026-11-14T19:49:22Z",
@@ -202624,7 +203283,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-28T11:12:31Z",
       "category": "tool",
-      "stars_delta_7d": 1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": 1
     },
     {
@@ -202654,7 +203313,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-28T06:50:36Z",
       "category": "vision",
-      "stars_delta_7d": 1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": 1
     },
     {
@@ -202683,7 +203342,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-28T02:54:50Z",
       "category": "conversation",
-      "stars_delta_7d": 1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": 1
     },
     {
@@ -202710,7 +203369,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-27T15:56:35Z",
       "category": "coding",
-      "stars_delta_7d": 1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": null
     },
     {
@@ -202740,7 +203399,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-28T10:03:01Z",
       "category": "coding",
-      "stars_delta_7d": 1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": 3
     },
     {
@@ -202769,7 +203428,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-27T16:57:20Z",
       "category": "tool",
-      "stars_delta_7d": 1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": null
     },
     {
@@ -202801,7 +203460,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-28T11:30:32Z",
       "category": "memory",
-      "stars_delta_7d": 1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": 2
     },
     {
@@ -202832,7 +203491,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-28T08:50:03Z",
       "category": "tool",
-      "stars_delta_7d": 1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": null
     },
     {
@@ -202866,7 +203525,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-27T16:56:52Z",
       "category": "coding",
-      "stars_delta_7d": 1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": null
     },
     {
@@ -202897,7 +203556,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-27T16:53:32Z",
       "category": "web-ui",
-      "stars_delta_7d": 2,
+      "stars_delta_7d": 0,
       "stars_delta_30d": null
     },
     {
@@ -204225,7 +204884,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-30T03:41:58Z",
       "category": "model",
-      "stars_delta_7d": 2,
+      "stars_delta_7d": 1,
       "stars_delta_30d": null
     },
     {
@@ -204252,7 +204911,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-30T03:45:27Z",
       "category": "notify",
-      "stars_delta_7d": 2,
+      "stars_delta_7d": 1,
       "stars_delta_30d": null
     },
     {
@@ -205364,7 +206023,7 @@
       "description": "dsh插件-画布设计。一键出html原型设计，选中元素即可批注返修，可直接落地到项目中。支持移动端、PC端和网页端预览。11套内置设计风格，可自定义设计系统，设计出你的专属风格。",
       "html_url": "https://github.com/lanlan0811/dsh-lan-canvas",
       "stargazers_count": 3,
-      "updated_at": "2026-12-04T22:10:12Z",
+      "updated_at": "2026-12-05T14:20:14Z",
       "created_at": "2026-11-23T01:46:54Z",
       "open_issues_count": 0,
       "default_branch": "main",
@@ -205387,7 +206046,7 @@
       "npm_version": "1.2.4",
       "npm_pkg_name": "dsh-lan-canvas",
       "risk_tier": "safe",
-      "risk_at": "2026-12-04T22:10:12Z",
+      "risk_at": "2026-12-05T14:20:14Z",
       "category": "web-ui",
       "stars_delta_7d": 1,
       "stars_delta_30d": null
@@ -205445,7 +206104,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-12-02T05:24:06Z",
       "category": "other",
-      "stars_delta_7d": null,
+      "stars_delta_7d": 3,
       "stars_delta_30d": null
     },
     {
@@ -206102,7 +206761,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-12-02T01:40:51Z",
       "category": "tool",
-      "stars_delta_7d": 2,
+      "stars_delta_7d": 1,
       "stars_delta_30d": 3
     },
     {
@@ -206129,7 +206788,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-12-02T00:35:11Z",
       "category": "tool",
-      "stars_delta_7d": null,
+      "stars_delta_7d": 3,
       "stars_delta_30d": null
     },
     {
@@ -207461,18 +208120,21 @@
       "description": "不用再在学校各个页面东翻西找了，有了这个插件，对 AI 说句话就行。DSH/词元工坊插件给你自动记录的时间表帮你做报名二课、交作业、预约图书馆、查往期资料等各种事情",
       "html_url": "https://github.com/TwinJades/dsh-ustc-campus",
       "stargazers_count": 3,
-      "updated_at": "2026-12-05T02:12:26Z",
-      "created_at": "2026-12-01T19:25:28Z",
+      "updated_at": "2026-12-05T11:03:58Z",
+      "created_at": "2026-12-05T03:00:56Z",
       "open_issues_count": 0,
       "default_branch": "main",
       "topics": [
-        "agent",
         "dsh",
+        "dsh-bundle",
+        "dsh-desktop",
         "dsh-plugin",
-        "mcp",
-        "ustc"
+        "dsh-plugin-desktop",
+        "dsh-plugin-market",
+        "dsh-plugins",
+        "dsh-skill"
       ],
-      "license": "AGPL-3.0",
+      "license": "MIT",
       "fork": false,
       "archived": false,
       "registry_seen_at": "2026-12-05T14:47:36.446Z",
@@ -207481,8 +208143,8 @@
       "npm_version": "0.3.3",
       "npm_pkg_name": "dsh-ustc-campus",
       "risk_tier": "safe",
-      "risk_at": "2026-12-05T02:12:26Z",
-      "category": "other",
+      "risk_at": "2026-12-05T11:03:58Z",
+      "category": "vision",
       "stars_delta_7d": null,
       "stars_delta_30d": null
     },
@@ -208553,7 +209215,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-11-28T03:56:45Z",
       "category": "web-ui",
-      "stars_delta_7d": -1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": 0
     },
     {
@@ -253341,6 +254003,8 @@
       "version": "0.15.0",
       "npm_version": "0.15.0",
       "npm_pkg_name": "@restregular/dsh-visual-browser",
+      "risk_tier": "safe",
+      "risk_at": "2026-11-02T04:41:37Z",
       "category": "web-ui",
       "stars_delta_7d": 0,
       "stars_delta_30d": 0
@@ -266615,7 +267279,7 @@
       "stargazers_count": 2,
       "updated_at": "2026-11-13T09:21:37Z",
       "created_at": "2026-11-08T00:29:43Z",
-      "open_issues_count": 0,
+      "open_issues_count": 1,
       "default_branch": "main",
       "topics": [
         "dsh-plugin"
@@ -269329,6 +269993,8 @@
       "version": "1.1.1",
       "npm_version": "1.1.0",
       "npm_pkg_name": "dsh-minecraft-theme",
+      "risk_tier": "safe",
+      "risk_at": "2026-11-16T10:10:24Z",
       "category": "web-ui",
       "stars_delta_7d": 0,
       "stars_delta_30d": 1
@@ -271880,6 +272546,8 @@
       "version": "0.2.19",
       "npm_version": "0.2.19",
       "npm_pkg_name": "dsh-refuse-compaction",
+      "risk_tier": "safe",
+      "risk_at": "2026-11-18T10:57:01Z",
       "category": "tool",
       "stars_delta_7d": 0,
       "stars_delta_30d": null
@@ -272645,9 +273313,11 @@
       "archived": false,
       "registry_seen_at": "2026-12-05T14:47:36.465Z",
       "pkg_name": "dsh-bat-runner",
-      "version": "0.4.3",
+      "version": "0.4.4",
       "npm_version": "0.4.3",
       "npm_pkg_name": "dsh-bat-runner",
+      "risk_tier": "safe",
+      "risk_at": "2026-11-20T23:48:09Z",
       "category": "coding",
       "stars_delta_7d": 0,
       "stars_delta_30d": null
@@ -275276,6 +275946,8 @@
       "registry_seen_at": "2026-12-05T14:47:36.473Z",
       "pkg_name": "numes-deepseek-harness",
       "version": "1.3.0",
+      "risk_tier": "safe",
+      "risk_at": "2026-11-21T13:22:11Z",
       "category": "model",
       "stars_delta_7d": 0,
       "stars_delta_30d": null
@@ -281225,6 +281897,8 @@
       "version": "1.2.1",
       "npm_version": "1.2.0",
       "npm_pkg_name": "dsh-apikeys-plugin",
+      "risk_tier": "safe",
+      "risk_at": "2026-11-26T15:18:41Z",
       "category": "web-ui",
       "stars_delta_7d": 0,
       "stars_delta_30d": null
@@ -282110,7 +282784,7 @@
       "stargazers_count": 2,
       "updated_at": "2026-12-04T01:11:18Z",
       "created_at": "2026-11-24T16:45:30Z",
-      "open_issues_count": 0,
+      "open_issues_count": 1,
       "default_branch": "main",
       "topics": [
         "cordis",
@@ -282356,7 +283030,7 @@
       "npm_version": "0.2.1",
       "npm_pkg_name": "dsh-router-loomy",
       "category": "other",
-      "stars_delta_7d": 1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": 1
     },
     {
@@ -282517,7 +283191,7 @@
       "npm_pkg_name": "@chenacc/agentbridge",
       "category": "notify",
       "installable": "non-plugin",
-      "stars_delta_7d": 1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": null
     },
     {
@@ -282782,7 +283456,7 @@
       "npm_pkg_name": "codesight",
       "category": "coding",
       "installable": "non-plugin",
-      "stars_delta_7d": 1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": null
     },
     {
@@ -282807,7 +283481,7 @@
       "npm_version": "0.5.6",
       "npm_pkg_name": "@grape-dev/grape-dsh",
       "category": "tool",
-      "stars_delta_7d": 1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": null
     },
     {
@@ -282883,7 +283557,7 @@
       "npm_version": "1.5.1",
       "npm_pkg_name": "dsh-button",
       "category": "conversation",
-      "stars_delta_7d": 2,
+      "stars_delta_7d": 0,
       "stars_delta_30d": 2
     },
     {
@@ -282963,7 +283637,7 @@
       "npm_version": "2.1.0",
       "npm_pkg_name": "@laivikto/dsh-ssh-servers",
       "category": "tool",
-      "stars_delta_7d": null,
+      "stars_delta_7d": 0,
       "stars_delta_30d": null
     },
     {
@@ -282993,7 +283667,7 @@
       "pkg_name": "dsh-plugin-locale-tr",
       "version": "1.0.0",
       "category": "web-ui",
-      "stars_delta_7d": null,
+      "stars_delta_7d": 0,
       "stars_delta_30d": null,
       "risk_tier": "safe",
       "risk_at": "2026-11-28T13:55:52Z"
@@ -283189,7 +283863,9 @@
       "archived": false,
       "registry_seen_at": "2026-12-05T14:47:36.449Z",
       "pkg_name": "dsh-v41-pro",
-      "version": "2.1.0",
+      "version": "2.2.0",
+      "risk_tier": "safe",
+      "risk_at": "2026-11-29T03:08:24Z",
       "category": "tool",
       "stars_delta_7d": 1,
       "stars_delta_30d": null
@@ -283264,7 +283940,7 @@
       "npm_version": "0.0.1",
       "npm_pkg_name": "dsh-brain",
       "category": "memory",
-      "stars_delta_7d": null,
+      "stars_delta_7d": 1,
       "stars_delta_30d": null
     },
     {
@@ -283288,6 +283964,8 @@
       "version": "0.2.0",
       "npm_version": "0.2.0",
       "npm_pkg_name": "dsh-meeting-anywhere",
+      "risk_tier": "safe",
+      "risk_at": "2026-11-29T06:29:02Z",
       "category": "tool",
       "stars_delta_7d": null,
       "stars_delta_30d": null
@@ -284310,6 +284988,8 @@
       "registry_seen_at": "2026-12-05T14:47:36.448Z",
       "pkg_name": "@dsh-local/git-panel",
       "version": "1.4.0",
+      "risk_tier": "safe",
+      "risk_at": "2026-11-29T23:49:06Z",
       "category": "web-ui",
       "stars_delta_7d": 1,
       "stars_delta_30d": 2
@@ -285533,7 +286213,7 @@
       "archived": false,
       "registry_seen_at": "2026-12-05T14:47:36.447Z",
       "pkg_name": "dsh-fishpal",
-      "version": "0.10.1",
+      "version": "0.10.2",
       "npm_version": "0.10.1",
       "npm_pkg_name": "dsh-fishpal",
       "category": "tool",
@@ -287547,7 +288227,7 @@
       "market_tags": [
         "community-pick"
       ],
-      "stars_delta_7d": 2,
+      "stars_delta_7d": 1,
       "stars_delta_30d": null
     },
     {
@@ -287632,7 +288312,7 @@
       "npm_version": "1.3.0",
       "npm_pkg_name": "dsh-git-sidepanel",
       "category": "web-ui",
-      "stars_delta_7d": null,
+      "stars_delta_7d": 2,
       "stars_delta_30d": null
     },
     {
@@ -288870,7 +289550,7 @@
       "npm_version": "1.7.2",
       "npm_pkg_name": "dsh-health-management",
       "category": "tool",
-      "stars_delta_7d": 2,
+      "stars_delta_7d": 1,
       "stars_delta_30d": null
     },
     {
@@ -290540,10 +291220,10 @@
     {
       "full_name": "provon/provon",
       "name": "provon",
-      "description": "Security Gateway for Agents",
+      "description": "Agent Security Gateway",
       "html_url": "https://github.com/provon/provon",
       "stargazers_count": 2,
-      "updated_at": "2026-12-04T17:55:32Z",
+      "updated_at": "2026-12-05T14:58:08Z",
       "created_at": "2026-08-24T11:31:53Z",
       "open_issues_count": 0,
       "default_branch": "main",
@@ -290651,6 +291331,395 @@
       "pkg_name": "dsh-native-video",
       "version": "1.1.2",
       "category": "vision",
+      "stars_delta_7d": null,
+      "stars_delta_30d": null
+    },
+    {
+      "full_name": "qiaozy-16/dsh-vhcu",
+      "name": "dsh-vhcu",
+      "description": "A multimodal Computer Use Agent (CUA) plugin for DSH, featuring on-demand vision, local audio transcription, and self-evolving macros.",
+      "html_url": "https://github.com/qiaozy-16/dsh-vhcu",
+      "stargazers_count": 2,
+      "updated_at": "2026-12-05T15:52:24Z",
+      "created_at": "2026-11-07T05:46:41Z",
+      "open_issues_count": 0,
+      "default_branch": "main",
+      "topics": [
+        "computer-use",
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin"
+      ],
+      "license": "MIT",
+      "fork": false,
+      "archived": false,
+      "registry_seen_at": "2026-12-05T17:06:26.154Z",
+      "pkg_name": "dsh-vhcu",
+      "version": "1.1.2",
+      "npm_version": "1.1.2",
+      "npm_pkg_name": "dsh-vhcu",
+      "risk_tier": "safe",
+      "risk_at": "2026-12-05T15:52:24Z",
+      "category": "vision",
+      "stars_delta_7d": 1,
+      "stars_delta_30d": null
+    },
+    {
+      "full_name": "feigo313/dsh-leader",
+      "name": "dsh-leader",
+      "description": "Root-session Leader contract for DeepSeek Harness: orchestrate, delegate to subagents, audit.",
+      "html_url": "https://github.com/feigo313/dsh-leader",
+      "stargazers_count": 2,
+      "updated_at": "2026-12-05T03:28:49Z",
+      "created_at": "2026-11-26T16:01:08Z",
+      "open_issues_count": 0,
+      "default_branch": "main",
+      "topics": [
+        "dsh-plugin"
+      ],
+      "license": "MIT",
+      "fork": false,
+      "archived": false,
+      "registry_seen_at": "2026-12-05T17:06:26.153Z",
+      "pkg_name": "dsh-leader",
+      "version": "0.5.3",
+      "npm_version": "0.5.3",
+      "npm_pkg_name": "dsh-leader",
+      "risk_tier": "safe",
+      "risk_at": "2026-12-05T03:28:49Z",
+      "category": "agent",
+      "stars_delta_7d": 1,
+      "stars_delta_30d": null
+    },
+    {
+      "full_name": "shaot92-del/dsh-job-board",
+      "name": "dsh-job-board",
+      "description": "把「团队 · 作业板」接进 DSH 的插件：12 个 board_* 工具 + 4 个 sh_* 工具 + 侧栏面板与 /api/board/ui/* 路由",
+      "html_url": "https://github.com/shaot92-del/dsh-job-board",
+      "stargazers_count": 2,
+      "updated_at": "2026-12-05T12:00:20Z",
+      "created_at": "2026-10-30T14:42:15Z",
+      "open_issues_count": 1,
+      "default_branch": "main",
+      "topics": [
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "multi-machine",
+        "shell",
+        "task-board",
+        "team"
+      ],
+      "license": "MIT",
+      "fork": false,
+      "archived": false,
+      "registry_seen_at": "2026-12-05T17:06:26.154Z",
+      "pkg_name": "@wfcj/dsh-job-board",
+      "version": "2.8.24",
+      "npm_version": "2.7.3",
+      "npm_pkg_name": "@wfcj/dsh-job-board",
+      "risk_tier": "safe",
+      "risk_at": "2026-12-05T12:00:20Z",
+      "category": "coding",
+      "stars_delta_7d": 2,
+      "stars_delta_30d": null
+    },
+    {
+      "full_name": "AhaCrazy/dsh-nav-history",
+      "name": "dsh-nav-history",
+      "description": "DSH plugin: global back/forward navigation history across sessions and whole-page panels, with a configurable bottom strip and browser-style shortcuts.",
+      "html_url": "https://github.com/AhaCrazy/dsh-nav-history",
+      "stargazers_count": 2,
+      "updated_at": "2026-12-05T07:10:50Z",
+      "created_at": "2026-10-22T08:35:04Z",
+      "open_issues_count": 0,
+      "default_branch": "main",
+      "topics": [
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "history",
+        "navigation"
+      ],
+      "license": "MIT",
+      "fork": false,
+      "archived": false,
+      "registry_seen_at": "2026-12-05T17:06:26.153Z",
+      "pkg_name": "dsh-nav-history",
+      "version": "1.3.0",
+      "npm_version": "1.3.0",
+      "npm_pkg_name": "dsh-nav-history",
+      "risk_tier": "safe",
+      "risk_at": "2026-12-05T07:10:50Z",
+      "category": "web-ui",
+      "market_tags": [
+        "community-pick"
+      ],
+      "stars_delta_7d": 2,
+      "stars_delta_30d": 2
+    },
+    {
+      "full_name": "Iwen-source/dsh-agent-behavior-analyst",
+      "name": "dsh-agent-behavior-analyst",
+      "description": "A skill to diagnose AI agent session logs (DSH v4 / generic JSONL): goal drift, wasted retries, tool inefficiency, context decay, constraint loss - evidence-anchored fixes (R01-R20).",
+      "html_url": "https://github.com/Iwen-source/dsh-agent-behavior-analyst",
+      "stargazers_count": 2,
+      "updated_at": "2026-12-05T09:42:01Z",
+      "created_at": "2026-11-30T11:53:05Z",
+      "open_issues_count": 1,
+      "default_branch": "main",
+      "topics": [
+        "agent-skills",
+        "antigravity",
+        "claude-code",
+        "claude-plugin",
+        "codex",
+        "deepseek-harness",
+        "dsh-plugin",
+        "llm-observability",
+        "prompt-engineering",
+        "session-log",
+        "workbuddy"
+      ],
+      "license": "MIT",
+      "fork": false,
+      "archived": false,
+      "registry_seen_at": "2026-12-05T17:06:26.153Z",
+      "pkg_name": "dsh-agent-behavior-analyst",
+      "version": "0.5.9",
+      "risk_tier": "safe",
+      "risk_at": "2026-12-05T09:42:01Z",
+      "category": "tool",
+      "stars_delta_7d": null,
+      "stars_delta_30d": null
+    },
+    {
+      "full_name": "baiyuqi/dsh-governance",
+      "name": "dsh-governance",
+      "description": null,
+      "html_url": "https://github.com/baiyuqi/dsh-governance",
+      "stargazers_count": 2,
+      "updated_at": "2026-12-05T13:11:44Z",
+      "created_at": "2026-12-02T23:39:41Z",
+      "open_issues_count": 0,
+      "default_branch": "master",
+      "topics": [
+        "dsh-plugin"
+      ],
+      "license": null,
+      "fork": false,
+      "archived": false,
+      "registry_seen_at": "2026-12-05T17:06:26.154Z",
+      "pkg_name": "dsh-governance",
+      "version": "0.2.0",
+      "risk_tier": "safe",
+      "risk_at": "2026-12-05T13:11:44Z",
+      "category": "other",
+      "stars_delta_7d": null,
+      "stars_delta_30d": null
+    },
+    {
+      "full_name": "zjy365/dsh-douyin-open-cli",
+      "name": "dsh-douyin-open-cli",
+      "description": "Douyin Open CLI connector plugin for DeepSeek Harness (dsh): managed CLI installation, QR account login, skills & tools",
+      "html_url": "https://github.com/zjy365/dsh-douyin-open-cli",
+      "stargazers_count": 2,
+      "updated_at": "2026-12-05T15:02:38Z",
+      "created_at": "2026-12-04T05:10:44Z",
+      "open_issues_count": 0,
+      "default_branch": "main",
+      "topics": [
+        "cli",
+        "deepseek-harness",
+        "douyin",
+        "dsh-plugin"
+      ],
+      "license": "MIT",
+      "fork": false,
+      "archived": false,
+      "registry_seen_at": "2026-12-05T17:06:26.153Z",
+      "pkg_name": "dsh-douyin-open-cli",
+      "version": "0.1.0",
+      "risk_tier": "safe",
+      "risk_at": "2026-12-05T15:02:38Z",
+      "category": "tool",
+      "stars_delta_7d": null,
+      "stars_delta_30d": null
+    },
+    {
+      "full_name": "PersistentJZH/dsh-memory-bond",
+      "name": "dsh-memory-bond",
+      "description": "A local-first, layered memory plugin for DeepSeek Harness with cross-session recall, versioned memories, and source tracking — helping your agent remember what matters, understand you better, and work smarter.",
+      "html_url": "https://github.com/PersistentJZH/dsh-memory-bond",
+      "stargazers_count": 2,
+      "updated_at": "2026-12-05T15:27:34Z",
+      "created_at": "2026-12-04T14:28:09Z",
+      "open_issues_count": 1,
+      "default_branch": "main",
+      "topics": [
+        "deepseek-harness",
+        "dsh-plugin",
+        "memory"
+      ],
+      "license": "MIT",
+      "fork": false,
+      "archived": false,
+      "registry_seen_at": "2026-12-05T17:06:26.153Z",
+      "pkg_name": "dsh-memory-bond",
+      "version": "1.1.0",
+      "npm_version": "1.1.0",
+      "npm_pkg_name": "dsh-memory-bond",
+      "risk_tier": "safe",
+      "risk_at": "2026-12-05T15:27:34Z",
+      "category": "memory",
+      "stars_delta_7d": null,
+      "stars_delta_30d": null
+    },
+    {
+      "full_name": "VMatrices/dsh-toolcall-compat",
+      "name": "dsh-toolcall-compat",
+      "description": null,
+      "html_url": "https://github.com/VMatrices/dsh-toolcall-compat",
+      "stargazers_count": 2,
+      "updated_at": "2026-12-05T15:11:10Z",
+      "created_at": "2026-12-02T02:09:09Z",
+      "open_issues_count": 0,
+      "default_branch": "main",
+      "topics": [
+        "dsh-plugin"
+      ],
+      "license": null,
+      "fork": false,
+      "archived": false,
+      "registry_seen_at": "2026-12-05T17:06:26.153Z",
+      "pkg_name": "@local/dsh-toolcall-compat",
+      "version": "1.1.1",
+      "risk_tier": "safe",
+      "risk_at": "2026-12-05T15:11:10Z",
+      "category": "tool",
+      "stars_delta_7d": null,
+      "stars_delta_30d": null
+    },
+    {
+      "full_name": "Fatfish6657/dsh-plugin-auto-trade",
+      "name": "dsh-plugin-auto-trade",
+      "description": "DeepSeek (DSH) 零第三方依赖 A 股专业盯盘与模拟盘插件 · 全市场分页 / 月K放大镜 / 个股基本面 / 情绪轮动与龙虎榜 / 五大RPG职业A/B回测 / MCP护栏",
+      "html_url": "https://github.com/Fatfish6657/dsh-plugin-auto-trade",
+      "stargazers_count": 2,
+      "updated_at": "2026-12-05T10:44:08Z",
+      "created_at": "2026-12-05T08:06:50Z",
+      "open_issues_count": 0,
+      "default_branch": "main",
+      "topics": [
+        "deepseek",
+        "deepseek-harness",
+        "deepseek-plugin",
+        "dsh-plugin",
+        "mcp",
+        "python",
+        "stock-analysis"
+      ],
+      "license": "MIT",
+      "fork": false,
+      "archived": false,
+      "registry_seen_at": "2026-12-05T17:06:26.153Z",
+      "pkg_name": "dsh-plugin-auto-trade",
+      "version": "0.7.0",
+      "risk_tier": "safe",
+      "risk_at": "2026-12-05T10:44:08Z",
+      "category": "tool",
+      "stars_delta_7d": null,
+      "stars_delta_30d": null
+    },
+    {
+      "full_name": "Toushou-114514/dsh-duckai-free",
+      "name": "dsh-duckai-free",
+      "description": "在DSH里加入Duckai免费提供商：Live Duck.ai模型目录、Live Thinking Tiers和通过本地Duckai2API中继生成的GPT Image 2。",
+      "html_url": "https://github.com/Toushou-114514/dsh-duckai-free",
+      "stargazers_count": 2,
+      "updated_at": "2026-12-05T13:49:15Z",
+      "created_at": "2026-12-05T08:02:09Z",
+      "open_issues_count": 0,
+      "default_branch": "main",
+      "topics": [
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "duck-ai",
+        "duckai",
+        "duckduckgo",
+        "llm",
+        "model-provider",
+        "openai-compatible"
+      ],
+      "license": "MIT",
+      "fork": false,
+      "archived": false,
+      "registry_seen_at": "2026-12-05T17:06:26.154Z",
+      "pkg_name": "dsh-duckai-free",
+      "version": "1.5.0",
+      "npm_version": "1.4.1",
+      "npm_pkg_name": "dsh-duckai-free",
+      "risk_tier": "safe",
+      "risk_at": "2026-12-05T13:49:15Z",
+      "category": "resource",
+      "stars_delta_7d": null,
+      "stars_delta_30d": null
+    },
+    {
+      "full_name": "shalockcurry-sketch/dsh-study-workbench",
+      "name": "dsh-study-workbench",
+      "description": "把学习流程做成 DSH 插件：五个右侧栏面板、15 个功能开关、7 个学习技能与可移植工作台模板。",
+      "html_url": "https://github.com/shalockcurry-sketch/dsh-study-workbench",
+      "stargazers_count": 2,
+      "updated_at": "2026-12-05T12:50:32Z",
+      "created_at": "2026-12-04T07:35:00Z",
+      "open_issues_count": 0,
+      "default_branch": "main",
+      "topics": [
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin"
+      ],
+      "license": "MIT",
+      "fork": false,
+      "archived": false,
+      "registry_seen_at": "2026-12-05T17:06:26.154Z",
+      "risk_tier": "safe",
+      "risk_at": "2026-12-05T12:50:32Z",
+      "category": "web-ui",
+      "stars_delta_7d": null,
+      "stars_delta_30d": null
+    },
+    {
+      "full_name": "QwQBiG/dsh-quiz",
+      "name": "dsh-quiz",
+      "description": "DSH plugin: reads a whole Chaoxing assignment, answers it, fills the options and blanks, then stops before Submit. 学习通答题填充，永不提交。",
+      "html_url": "https://github.com/QwQBiG/dsh-quiz",
+      "stargazers_count": 2,
+      "updated_at": "2026-12-05T11:31:56Z",
+      "created_at": "2026-11-28T11:01:07Z",
+      "open_issues_count": 4,
+      "default_branch": "main",
+      "topics": [
+        "browser-automation",
+        "cdp",
+        "chaoxing",
+        "dsh-plugin",
+        "xuexitong"
+      ],
+      "license": "Apache-2.0",
+      "fork": false,
+      "archived": false,
+      "registry_seen_at": "2026-12-05T17:06:26.154Z",
+      "pkg_name": "dsh-quiz",
+      "version": "0.5.0",
+      "npm_version": "0.0.1",
+      "npm_pkg_name": "dsh-quiz",
+      "risk_tier": "safe",
+      "risk_at": "2026-12-05T11:31:56Z",
+      "category": "tool",
       "stars_delta_7d": null,
       "stars_delta_30d": null
     },
@@ -325363,8 +326432,8 @@
       "archived": false,
       "registry_seen_at": "2026-12-05T14:47:36.451Z",
       "pkg_name": "@riffkit/dsh-plugin",
-      "version": "1.11.2",
-      "npm_version": "1.11.2",
+      "version": "1.11.4",
+      "npm_version": "1.11.4",
       "npm_pkg_name": "@riffkit/dsh-plugin",
       "category": "agent",
       "stars_delta_7d": 0,
@@ -328346,6 +329415,8 @@
       "version": "0.2.1",
       "npm_version": "0.1.2",
       "npm_pkg_name": "dsh-life-core",
+      "risk_tier": "safe",
+      "risk_at": "2026-11-12T04:32:52Z",
       "category": "other",
       "stars_delta_7d": 0,
       "stars_delta_30d": 0
@@ -342284,6 +343355,8 @@
       "registry_seen_at": "2026-12-05T14:47:36.450Z",
       "pkg_name": "dsh-aiops",
       "version": "0.2.0-rc.1",
+      "risk_tier": "safe",
+      "risk_at": "2026-11-08T10:45:45Z",
       "category": "other",
       "stars_delta_7d": 0,
       "stars_delta_30d": 0
@@ -376056,6 +377129,8 @@
       "version": "0.1.2",
       "npm_version": "0.1.2",
       "npm_pkg_name": "@deepwhale-cn/dsh-mcp-audit",
+      "risk_tier": "safe",
+      "risk_at": "2026-11-05T11:52:18Z",
       "category": "tool",
       "stars_delta_7d": 0,
       "stars_delta_30d": 0
@@ -388271,6 +389346,8 @@
       "version": "0.3.7",
       "npm_version": "0.3.6",
       "npm_pkg_name": "dsh-workspace-status",
+      "risk_tier": "safe",
+      "risk_at": "2026-10-28T09:32:35Z",
       "category": "web-ui",
       "stars_delta_7d": 0,
       "stars_delta_30d": 0
@@ -414225,7 +415302,7 @@
       "risk_at": "2026-11-06T02:18:08Z",
       "category": "other",
       "stars_delta_7d": 0,
-      "stars_delta_30d": null
+      "stars_delta_30d": 1
     },
     {
       "full_name": "lzyxczw-cyber/dsh-thinking-cn",
@@ -417860,7 +418937,7 @@
       "stargazers_count": 1,
       "updated_at": "2026-11-07T15:47:53Z",
       "created_at": "2026-10-24T16:52:14Z",
-      "open_issues_count": 2,
+      "open_issues_count": 3,
       "default_branch": "main",
       "topics": [
         "deepseek-harness",
@@ -417878,6 +418955,8 @@
       "version": "0.5.1",
       "npm_version": "0.5.1",
       "npm_pkg_name": "dsh-tutorloop",
+      "risk_tier": "safe",
+      "risk_at": "2026-11-07T15:47:53Z",
       "category": "other",
       "stars_delta_7d": 0,
       "stars_delta_30d": 1
@@ -427338,6 +428417,8 @@
       "version": "0.6.0",
       "npm_version": "0.6.0",
       "npm_pkg_name": "dsh-mcloud",
+      "risk_tier": "safe",
+      "risk_at": "2026-11-12T15:49:10Z",
       "category": "resource",
       "stars_delta_7d": 0,
       "stars_delta_30d": null
@@ -430245,6 +431326,8 @@
       "registry_seen_at": "2026-12-05T14:47:36.482Z",
       "pkg_name": "dsh-pm-plugin",
       "version": "1.0.0",
+      "risk_tier": "safe",
+      "risk_at": "2026-11-12T01:37:18Z",
       "category": "other",
       "installable": "non-plugin",
       "stars_delta_7d": 0,
@@ -437658,6 +438741,8 @@
       "version": "1.24.0",
       "npm_version": "1.17.11",
       "npm_pkg_name": "study-reader",
+      "risk_tier": "safe",
+      "risk_at": "2026-11-27T09:30:55Z",
       "category": "document",
       "stars_delta_7d": 0,
       "stars_delta_30d": null
@@ -448110,10 +449195,10 @@
       "license": "MIT",
       "fork": false,
       "archived": false,
-      "registry_seen_at": "2026-12-05T02:31:31.912Z",
+      "registry_seen_at": "2026-12-05T17:06:26.156Z",
       "pkg_name": "@magic6/dsh-llm-resilience",
-      "version": "0.6.2",
-      "npm_version": "0.6.1",
+      "version": "0.6.3",
+      "npm_version": "0.6.3",
       "npm_pkg_name": "@magic6/dsh-llm-resilience",
       "risk_tier": "safe",
       "risk_at": "2026-11-18T11:10:15Z",
@@ -454946,8 +456031,8 @@
       "archived": false,
       "registry_seen_at": "2026-12-05T14:47:36.450Z",
       "pkg_name": "dsh-approval-popup",
-      "version": "1.6.1",
-      "npm_version": "1.6.1",
+      "version": "1.6.2",
+      "npm_version": "1.6.2",
       "npm_pkg_name": "dsh-approval-popup",
       "category": "other",
       "stars_delta_7d": 0,
@@ -455512,6 +456597,8 @@
       "version": "26.12.5-212800",
       "npm_version": "26.12.5-212600",
       "npm_pkg_name": "dsh-theme-engine",
+      "risk_tier": "safe",
+      "risk_at": "2026-11-20T17:23:18Z",
       "category": "web-ui",
       "stars_delta_7d": 0,
       "stars_delta_30d": null
@@ -457525,6 +458612,8 @@
       "version": "1.1.4",
       "npm_version": "1.1.4",
       "npm_pkg_name": "@oakzhong/dsh-sticky-notes",
+      "risk_tier": "safe",
+      "risk_at": "2026-11-25T04:42:36Z",
       "category": "memory",
       "stars_delta_7d": 0,
       "stars_delta_30d": null
@@ -457958,8 +459047,8 @@
       "archived": false,
       "registry_seen_at": "2026-12-05T14:47:36.482Z",
       "pkg_name": "dsh-plugin-rack",
-      "version": "0.1.11",
-      "npm_version": "0.1.11",
+      "version": "0.1.12",
+      "npm_version": "0.1.12",
       "npm_pkg_name": "dsh-plugin-rack",
       "category": "resource",
       "stars_delta_7d": 0,
@@ -463422,6 +464511,8 @@
       "registry_seen_at": "2026-12-05T14:47:36.472Z",
       "pkg_name": "dsh-composer-prediction-workspace",
       "version": "0.8.0-beta.4",
+      "risk_tier": "safe",
+      "risk_at": "2026-11-24T00:56:07Z",
       "category": "web-ui",
       "installable": "non-plugin",
       "stars_delta_7d": 0,
@@ -465993,6 +467084,8 @@
       "version": "0.3.0",
       "npm_version": "0.2.1",
       "npm_pkg_name": "dsh-disk-ops",
+      "risk_tier": "safe",
+      "risk_at": "2026-11-29T13:24:38Z",
       "category": "conversation",
       "stars_delta_7d": 0,
       "stars_delta_30d": 1
@@ -467180,6 +468273,8 @@
       "registry_seen_at": "2026-12-05T14:47:36.482Z",
       "pkg_name": "tg-bot-security-auditor",
       "version": "2.1.0",
+      "risk_tier": "safe",
+      "risk_at": "2026-11-25T12:49:00Z",
       "category": "notify",
       "stars_delta_7d": 0,
       "stars_delta_30d": null
@@ -467720,6 +468815,8 @@
       "registry_seen_at": "2026-12-05T14:47:36.451Z",
       "pkg_name": "dsh-vyra-plugins",
       "version": "0.1.0",
+      "risk_tier": "safe",
+      "risk_at": "2026-11-25T05:46:12Z",
       "category": "other",
       "installable": "non-plugin",
       "stars_delta_7d": 0,
@@ -469775,6 +470872,8 @@
       "registry_seen_at": "2026-12-05T14:47:36.481Z",
       "pkg_name": "autonomous-dev-security-auditor-skills",
       "version": "1.0.0",
+      "risk_tier": "safe",
+      "risk_at": "2026-11-26T20:41:42Z",
       "category": "notify",
       "stars_delta_7d": 0,
       "stars_delta_30d": null
@@ -469879,9 +470978,11 @@
       "archived": false,
       "registry_seen_at": "2026-12-05T14:47:36.515Z",
       "pkg_name": "dsh-saynext",
-      "version": "0.1.11",
+      "version": "0.2.0",
       "npm_version": "0.1.11",
       "npm_pkg_name": "dsh-saynext",
+      "risk_tier": "safe",
+      "risk_at": "2026-11-27T03:16:50Z",
       "category": "conversation",
       "stars_delta_7d": 0,
       "stars_delta_30d": null
@@ -471110,7 +472211,7 @@
       "stargazers_count": 1,
       "updated_at": "2026-11-27T06:27:26Z",
       "created_at": "2026-11-06T07:36:22Z",
-      "open_issues_count": 0,
+      "open_issues_count": 1,
       "default_branch": "master",
       "topics": [
         "deepseek-harness",
@@ -472219,6 +473320,8 @@
       "version": "0.1.0-rc.3",
       "npm_version": "0.1.0-rc.3",
       "npm_pkg_name": "dsh-plugin-cealum-tint",
+      "risk_tier": "safe",
+      "risk_at": "2026-11-27T08:31:57Z",
       "category": "conversation",
       "stars_delta_7d": 0,
       "stars_delta_30d": null
@@ -474135,7 +475238,7 @@
       "npm_version": "0.1.8",
       "npm_pkg_name": "dsh-keeper-plugin",
       "category": "web-ui",
-      "stars_delta_7d": 1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": null
     },
     {
@@ -474186,7 +475289,7 @@
       "pkg_name": "@dsh-community/dsh-plugin-update-all",
       "version": "0.1.0",
       "category": "web-ui",
-      "stars_delta_7d": 1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": null,
       "risk_tier": "safe",
       "risk_at": "2026-11-27T16:46:23Z"
@@ -474246,7 +475349,7 @@
       "pkg_name": "chubby-fish-studio",
       "version": "0.10.0",
       "category": "agent",
-      "stars_delta_7d": 1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": null
     },
     {
@@ -474524,7 +475627,7 @@
       "npm_version": "0.3.8",
       "npm_pkg_name": "dsh-memory-yuan",
       "category": "memory",
-      "stars_delta_7d": 1,
+      "stars_delta_7d": 0,
       "stars_delta_30d": null
     },
     {
@@ -474696,7 +475799,7 @@
       "npm_version": "0.2.3",
       "npm_pkg_name": "dsh-issue-tree",
       "category": "other",
-      "stars_delta_7d": null,
+      "stars_delta_7d": 0,
       "stars_delta_30d": null
     },
     {
@@ -474722,7 +475825,7 @@
       "pkg_name": "oh-my-bigbluefish",
       "version": "7.6.2",
       "category": "memory",
-      "stars_delta_7d": null,
+      "stars_delta_7d": 0,
       "stars_delta_30d": null
     },
     {
@@ -475232,7 +476335,7 @@
       "npm_version": "0.6.1",
       "npm_pkg_name": "dsh-team-room",
       "category": "conversation",
-      "stars_delta_7d": null,
+      "stars_delta_7d": 1,
       "stars_delta_30d": null
     },
     {
@@ -475676,7 +476779,7 @@
       "npm_version": "1.2.2",
       "npm_pkg_name": "dsh-toolcast",
       "category": "coding",
-      "stars_delta_7d": null,
+      "stars_delta_7d": 1,
       "stars_delta_30d": null
     },
     {
@@ -476510,7 +477613,7 @@
       "stargazers_count": 1,
       "updated_at": "2026-11-29T10:52:29Z",
       "created_at": "2026-11-17T06:44:39Z",
-      "open_issues_count": 0,
+      "open_issues_count": 1,
       "default_branch": "main",
       "topics": [
         "agent-memory",
@@ -479803,6 +480906,8 @@
       "version": "2.5.2",
       "npm_version": "2.5.2",
       "npm_pkg_name": "dsh-delete-guard",
+      "risk_tier": "safe",
+      "risk_at": "2026-12-04T09:47:55Z",
       "category": "tool",
       "stars_delta_7d": null,
       "stars_delta_30d": null
@@ -480403,7 +481508,7 @@
       "pkg_name": "dsh-sheet-music",
       "version": "1.1.0",
       "category": "tool",
-      "stars_delta_7d": null,
+      "stars_delta_7d": 1,
       "stars_delta_30d": null
     },
     {
@@ -483510,7 +484615,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-12-02T00:44:35Z",
       "category": "memory",
-      "stars_delta_7d": null,
+      "stars_delta_7d": 1,
       "stars_delta_30d": null
     },
     {
@@ -488892,7 +489997,7 @@
       "risk_tier": "safe",
       "risk_at": "2026-12-04T09:10:36Z",
       "category": "tool",
-      "stars_delta_7d": null,
+      "stars_delta_7d": 1,
       "stars_delta_30d": null
     },
     {
@@ -489058,7 +490163,7 @@
       "stargazers_count": 1,
       "updated_at": "2026-12-04T11:59:06Z",
       "created_at": "2026-12-01T04:56:37Z",
-      "open_issues_count": 2,
+      "open_issues_count": 1,
       "default_branch": "main",
       "topics": [
         "dsh",
@@ -580305,6 +581410,8 @@
       "version": "0.5.0",
       "npm_version": "0.5.0",
       "npm_pkg_name": "dsh-treekeeper",
+      "risk_tier": "safe",
+      "risk_at": "2026-11-06T11:22:14Z",
       "category": "tool",
       "stars_delta_7d": 0,
       "stars_delta_30d": 0
@@ -593308,6 +594415,8 @@
       "version": "0.5.0",
       "npm_version": "0.5.0",
       "npm_pkg_name": "dsh-ballast",
+      "risk_tier": "safe",
+      "risk_at": "2026-11-06T11:22:26Z",
       "category": "web-ui",
       "stars_delta_7d": 0,
       "stars_delta_30d": 0
@@ -597079,6 +598188,8 @@
       "registry_seen_at": "2026-12-05T14:47:36.458Z",
       "pkg_name": "@rickylabs/harness-monorepo",
       "version": "0.0.0",
+      "risk_tier": "safe",
+      "risk_at": "2026-11-10T22:09:11Z",
       "category": "agent",
       "installable": "non-plugin",
       "stars_delta_7d": 0,
@@ -597666,6 +598777,8 @@
       "registry_seen_at": "2026-12-05T14:47:36.485Z",
       "pkg_name": "dsh-evolution-core",
       "version": "0.1.0",
+      "risk_tier": "safe",
+      "risk_at": "2026-11-11T22:37:18Z",
       "category": "memory",
       "stars_delta_7d": 0,
       "stars_delta_30d": 0
@@ -607131,6 +608244,8 @@
       "version": "0.4.1",
       "npm_version": "0.4.1",
       "npm_pkg_name": "dsh-unsandboxed-winbash",
+      "risk_tier": "safe",
+      "risk_at": "2026-11-06T11:22:37Z",
       "category": "coding",
       "stars_delta_7d": 0,
       "stars_delta_30d": 0
@@ -608710,6 +609825,8 @@
       "version": "1.9.6",
       "npm_version": "1.7.9",
       "npm_pkg_name": "dsh-postapi-bridge",
+      "risk_tier": "safe",
+      "risk_at": "2026-11-11T03:32:41Z",
       "category": "notify",
       "stars_delta_7d": 0,
       "stars_delta_30d": 0
@@ -630142,6 +631259,8 @@
       "version": "0.2.0",
       "npm_version": "0.2.0",
       "npm_pkg_name": "@blksword/dsh-flowus",
+      "risk_tier": "safe",
+      "risk_at": "2026-10-19T10:20:54Z",
       "category": "web-ui",
       "stars_delta_7d": 0,
       "stars_delta_30d": 0
@@ -634278,6 +635397,8 @@
       "version": "0.1.2",
       "npm_version": "0.1.2",
       "npm_pkg_name": "@deepwhale-cn/dsh-algorithm-filing",
+      "risk_tier": "safe",
+      "risk_at": "2026-11-05T11:48:28Z",
       "category": "tool",
       "stars_delta_7d": 0,
       "stars_delta_30d": 0
@@ -634314,6 +635435,8 @@
       "version": "0.1.1",
       "npm_version": "0.1.2",
       "npm_pkg_name": "@deepwhale-cn/dsh-cn-filing",
+      "risk_tier": "safe",
+      "risk_at": "2026-10-22T02:06:52Z",
       "category": "tool",
       "stars_delta_7d": 0,
       "stars_delta_30d": 0
@@ -643289,6 +644412,8 @@
       "registry_seen_at": "2026-12-05T14:47:36.461Z",
       "pkg_name": "dsh-reading-comfort",
       "version": "0.1.0",
+      "risk_tier": "safe",
+      "risk_at": "2026-10-15T23:12:37Z",
       "category": "web-ui",
       "stars_delta_7d": 0,
       "stars_delta_30d": 0
@@ -656749,9 +657874,11 @@
       "archived": false,
       "registry_seen_at": "2026-12-05T14:47:36.461Z",
       "pkg_name": "@carbonzhao/dsh-desktop-notify",
-      "version": "0.4.0",
-      "npm_version": "0.4.0",
+      "version": "0.5.0",
+      "npm_version": "0.5.0",
       "npm_pkg_name": "@carbonzhao/dsh-desktop-notify",
+      "risk_tier": "safe",
+      "risk_at": "2026-10-18T05:06:26Z",
       "category": "notify",
       "stars_delta_7d": 0,
       "stars_delta_30d": 0
@@ -670405,6 +671532,8 @@
       "version": "0.2.4",
       "npm_version": "0.2.4",
       "npm_pkg_name": "@deepwhale-cn/dsh-compliance-doc",
+      "risk_tier": "safe",
+      "risk_at": "2026-11-28T13:43:47Z",
       "category": "tool",
       "stars_delta_7d": 0,
       "stars_delta_30d": 0
@@ -671905,6 +673034,8 @@
       "version": "0.3.3",
       "npm_version": "0.3.3",
       "npm_pkg_name": "@deepwhale-cn/dsh-plugin-updater",
+      "risk_tier": "safe",
+      "risk_at": "2026-10-28T06:09:12Z",
       "category": "tool",
       "stars_delta_7d": 0,
       "stars_delta_30d": 0
@@ -688745,6 +689876,8 @@
       "version": "0.1.5",
       "npm_version": "0.1.5",
       "npm_pkg_name": "dsh-resend-mcp",
+      "risk_tier": "safe",
+      "risk_at": "2026-11-05T04:11:21Z",
       "category": "tool",
       "stars_delta_7d": 0,
       "stars_delta_30d": 0
@@ -696798,6 +697931,8 @@
       "version": "0.4.0",
       "npm_version": "0.4.0",
       "npm_pkg_name": "@ypingcn/dsh-web-search-insights",
+      "risk_tier": "safe",
+      "risk_at": "2026-11-07T01:48:44Z",
       "category": "web-ui",
       "stars_delta_7d": 0,
       "stars_delta_30d": 0
@@ -710428,6 +711563,8 @@
       "version": "0.1.5",
       "npm_version": "0.1.5",
       "npm_pkg_name": "@deepwhale-cn/dsh-contract-check",
+      "risk_tier": "safe",
+      "risk_at": "2026-11-28T13:43:46Z",
       "category": "memory",
       "stars_delta_7d": 0,
       "stars_delta_30d": 0
@@ -712311,6 +713448,8 @@
       "version": "0.4.1",
       "npm_version": "0.4.1",
       "npm_pkg_name": "dsh-whitelist-auto-approval",
+      "risk_tier": "safe",
+      "risk_at": "2026-11-07T04:27:22Z",
       "category": "coding",
       "stars_delta_7d": 0,
       "stars_delta_30d": 0
@@ -715785,6 +716924,8 @@
       "registry_seen_at": "2026-12-05T14:47:36.458Z",
       "pkg_name": "@deepwhale-cn/dsh-legal-damages",
       "version": "0.1.0",
+      "risk_tier": "safe",
+      "risk_at": "2026-11-28T13:43:42Z",
       "category": "tool",
       "stars_delta_7d": 0,
       "stars_delta_30d": 0
@@ -715954,6 +717095,8 @@
       "version": "0.1.1",
       "npm_version": "0.1.1",
       "npm_pkg_name": "@deepwhale-cn/dsh-legal-hub",
+      "risk_tier": "safe",
+      "risk_at": "2026-11-28T13:42:43Z",
       "category": "web-ui",
       "stars_delta_7d": 0,
       "stars_delta_30d": 0
@@ -716608,6 +717751,8 @@
       "version": "0.5.5",
       "npm_version": "0.5.5",
       "npm_pkg_name": "@deepwhale-cn/dsh-legal-viz",
+      "risk_tier": "safe",
+      "risk_at": "2026-11-28T12:48:05Z",
       "category": "document",
       "stars_delta_7d": 0,
       "stars_delta_30d": 0
@@ -717364,6 +718509,8 @@
       "registry_seen_at": "2026-12-05T14:47:36.457Z",
       "pkg_name": "dsh-longhorizon",
       "version": "0.1.0",
+      "risk_tier": "safe",
+      "risk_at": "2026-10-15T15:29:26Z",
       "category": "other",
       "stars_delta_7d": 0,
       "stars_delta_30d": 0
@@ -733285,6 +734432,8 @@
       "version": "0.7.1",
       "npm_version": "0.7.1",
       "npm_pkg_name": "dsh-mini-utility-dock",
+      "risk_tier": "safe",
+      "risk_at": "2026-11-06T11:04:58Z",
       "category": "web-ui",
       "installable": "non-plugin",
       "stars_delta_7d": 0,
@@ -748264,6 +749413,8 @@
       "registry_seen_at": "2026-12-05T14:47:36.457Z",
       "pkg_name": "@eedsh/workspace",
       "version": "0.0.0",
+      "risk_tier": "safe",
+      "risk_at": "2026-11-05T07:29:10Z",
       "category": "other",
       "installable": "non-plugin",
       "stars_delta_7d": 0,
@@ -757023,7 +758174,7 @@
       "category": "memory",
       "installable": "manual",
       "stars_delta_7d": 0,
-      "stars_delta_30d": null
+      "stars_delta_30d": 0
     },
     {
       "full_name": "Avan0203/dsh-skin",
@@ -757785,7 +758936,7 @@
       "npm_pkg_name": "dsh-feishu-oauth",
       "category": "other",
       "stars_delta_7d": 0,
-      "stars_delta_30d": null
+      "stars_delta_30d": 0
     },
     {
       "full_name": "oobitoooo/dsh-writing-discipline",
@@ -757999,7 +759150,7 @@
       "npm_pkg_name": "@feng0531/dsh-code-report",
       "category": "memory",
       "stars_delta_7d": 0,
-      "stars_delta_30d": null
+      "stars_delta_30d": 0
     },
     {
       "full_name": "xiamuwnagwang/dsh-yce",
@@ -762398,7 +763549,7 @@
       "stargazers_count": 0,
       "updated_at": "2026-12-04T13:19:36Z",
       "created_at": "2026-11-06T04:45:08Z",
-      "open_issues_count": 0,
+      "open_issues_count": 1,
       "default_branch": "main",
       "topics": [
         "agent-preset",
@@ -784417,6 +785568,8 @@
       "version": "0.2.12",
       "npm_version": "0.2.12",
       "npm_pkg_name": "gemus-dsh-plugin",
+      "risk_tier": "safe",
+      "risk_at": "2026-11-09T08:13:47Z",
       "category": "tool",
       "stars_delta_7d": 0,
       "stars_delta_30d": null
@@ -785297,7 +786450,9 @@
       "archived": false,
       "registry_seen_at": "2026-12-05T14:47:36.462Z",
       "pkg_name": "dsh-control-studio",
-      "version": "0.3.2",
+      "version": "0.3.3",
+      "risk_tier": "safe",
+      "risk_at": "2026-10-30T04:44:30Z",
       "category": "web-ui",
       "stars_delta_7d": 0,
       "stars_delta_30d": null
@@ -798384,6 +799539,8 @@
       "version": "0.3.3",
       "npm_version": "0.3.3",
       "npm_pkg_name": "dsh-remote-go",
+      "risk_tier": "safe",
+      "risk_at": "2026-11-19T15:55:31Z",
       "category": "web-ui",
       "stars_delta_7d": 0,
       "stars_delta_30d": null
@@ -800304,6 +801461,8 @@
       "version": "1.2.1",
       "npm_version": "1.2.1",
       "npm_pkg_name": "@mrkillerbad/dsh-session-delete",
+      "risk_tier": "safe",
+      "risk_at": "2026-11-11T13:48:22Z",
       "category": "web-ui",
       "stars_delta_7d": 0,
       "stars_delta_30d": null
@@ -803265,8 +804424,8 @@
       "archived": false,
       "registry_seen_at": "2026-12-05T14:47:36.458Z",
       "pkg_name": "dsh-web-mobile-pmsfh",
-      "version": "3.6.0",
-      "npm_version": "3.6.0",
+      "version": "3.7.0",
+      "npm_version": "3.7.0",
       "npm_pkg_name": "dsh-web-mobile-pmsfh",
       "category": "web-ui",
       "stars_delta_7d": 0,
@@ -806308,6 +807467,8 @@
       "version": "0.1.1",
       "npm_version": "0.1.1",
       "npm_pkg_name": "@deepwhale-cn/dsh-mcp-tools",
+      "risk_tier": "safe",
+      "risk_at": "2026-11-12T03:29:48Z",
       "category": "web-ui",
       "installable": "non-plugin",
       "stars_delta_7d": 0,
@@ -812745,6 +813906,8 @@
       "version": "0.3.3",
       "npm_version": "0.3.0",
       "npm_pkg_name": "dsh-nan-provider",
+      "risk_tier": "safe",
+      "risk_at": "2026-11-12T15:28:00Z",
       "category": "other",
       "stars_delta_7d": 0,
       "stars_delta_30d": null
@@ -818740,6 +819903,8 @@
       "version": "0.4.0",
       "npm_version": "0.3.0",
       "npm_pkg_name": "dsh-jev-auto-approve",
+      "risk_tier": "safe",
+      "risk_at": "2026-11-13T18:35:47Z",
       "category": "tool",
       "stars_delta_7d": 0,
       "stars_delta_30d": null
@@ -820163,6 +821328,8 @@
       "registry_seen_at": "2026-12-05T14:47:36.458Z",
       "pkg_name": "@deepwhale-cn/dsh-legal-evidence",
       "version": "0.1.0",
+      "risk_tier": "safe",
+      "risk_at": "2026-11-30T12:00:28Z",
       "category": "tool",
       "stars_delta_7d": 0,
       "stars_delta_30d": null
@@ -821423,6 +822590,8 @@
       "version": "1.4.5",
       "npm_version": "0.0.1",
       "npm_pkg_name": "dsh-delegate",
+      "risk_tier": "safe",
+      "risk_at": "2026-11-14T02:25:17Z",
       "category": "tool",
       "stars_delta_7d": 0,
       "stars_delta_30d": null
@@ -824024,6 +825193,8 @@
       "registry_seen_at": "2026-12-05T14:47:36.485Z",
       "pkg_name": "dsh-china-weather",
       "version": "1.3.0",
+      "risk_tier": "safe",
+      "risk_at": "2026-11-14T15:36:46Z",
       "category": "tool",
       "stars_delta_7d": 0,
       "stars_delta_30d": null
@@ -826022,6 +827193,8 @@
       "version": "0.1.0",
       "npm_version": "0.1.0",
       "npm_pkg_name": "@deepwhale-cn/dsh-mcp-inventory",
+      "risk_tier": "safe",
+      "risk_at": "2026-11-30T12:00:03Z",
       "category": "other",
       "stars_delta_7d": 0,
       "stars_delta_30d": null
@@ -826049,6 +827222,8 @@
       "version": "0.1.0",
       "npm_version": "0.2.0",
       "npm_pkg_name": "@deepwhale-cn/dsh-mcp-guard",
+      "risk_tier": "safe",
+      "risk_at": "2026-11-30T12:00:04Z",
       "category": "tool",
       "stars_delta_7d": 0,
       "stars_delta_30d": null
@@ -826131,6 +827306,8 @@
       "registry_seen_at": "2026-12-05T14:47:36.458Z",
       "pkg_name": "@deepwhale-cn/dsh-legal-notice",
       "version": "0.1.0",
+      "risk_tier": "safe",
+      "risk_at": "2026-11-30T12:00:05Z",
       "category": "notify",
       "stars_delta_7d": 0,
       "stars_delta_30d": null
@@ -826682,6 +827859,8 @@
       "registry_seen_at": "2026-12-05T14:47:36.452Z",
       "pkg_name": "@deepwhale-cn/dsh-cn-genai-filing-kit",
       "version": "0.1.0",
+      "risk_tier": "safe",
+      "risk_at": "2026-11-30T12:00:24Z",
       "category": "tool",
       "stars_delta_7d": 0,
       "stars_delta_30d": null
@@ -828871,6 +830050,8 @@
       "version": "0.1.2",
       "npm_version": "0.1.2",
       "npm_pkg_name": "dsh-activity-board",
+      "risk_tier": "safe",
+      "risk_at": "2026-11-15T11:21:03Z",
       "category": "other",
       "stars_delta_7d": 0,
       "stars_delta_30d": null
@@ -830338,6 +831519,8 @@
       "version": "0.3.0",
       "npm_version": "0.3.0",
       "npm_pkg_name": "dsh-modpack-kit",
+      "risk_tier": "safe",
+      "risk_at": "2026-12-05T07:38:49Z",
       "category": "coding",
       "stars_delta_7d": 0,
       "stars_delta_30d": null
@@ -832246,8 +833429,8 @@
       "archived": false,
       "registry_seen_at": "2026-12-05T14:47:36.479Z",
       "pkg_name": "dsh-stage-prose",
-      "version": "1.0.0",
-      "npm_version": "1.0.0",
+      "version": "1.0.1",
+      "npm_version": "1.0.1",
       "npm_pkg_name": "dsh-stage-prose",
       "category": "agent",
       "stars_delta_7d": 0,
@@ -838248,6 +839431,8 @@
       "version": "0.2.2",
       "npm_version": "0.2.2",
       "npm_pkg_name": "dsh-whale-music",
+      "risk_tier": "safe",
+      "risk_at": "2026-11-16T20:18:33Z",
       "category": "web-ui",
       "stars_delta_7d": 0,
       "stars_delta_30d": null
@@ -840365,6 +841550,8 @@
       "version": "0.1.9",
       "npm_version": "0.1.8",
       "npm_pkg_name": "dsh-project-tasks",
+      "risk_tier": "safe",
+      "risk_at": "2026-11-17T07:59:26Z",
       "category": "tool",
       "stars_delta_7d": 0,
       "stars_delta_30d": null
@@ -852045,9 +853232,11 @@
       "archived": false,
       "registry_seen_at": "2026-12-05T14:47:36.477Z",
       "pkg_name": "dsh-dafeiyu-counter",
-      "version": "0.1.2",
-      "npm_version": "0.1.2",
+      "version": "0.1.3",
+      "npm_version": "0.1.3",
       "npm_pkg_name": "dsh-dafeiyu-counter",
+      "risk_tier": "safe",
+      "risk_at": "2026-11-18T13:50:39Z",
       "category": "web-ui",
       "stars_delta_7d": 0,
       "stars_delta_30d": null
@@ -855471,6 +856660,8 @@
       "registry_seen_at": "2026-12-05T14:47:36.458Z",
       "pkg_name": "aios-plugin-forma",
       "version": "0.2.1",
+      "risk_tier": "safe",
+      "risk_at": "2026-09-17T08:42:44Z",
       "category": "coding",
       "stars_delta_7d": 0,
       "stars_delta_30d": null
@@ -857841,6 +859032,8 @@
       "version": "0.1.2",
       "npm_version": "0.1.1",
       "npm_pkg_name": "dsh-ecad",
+      "risk_tier": "safe",
+      "risk_at": "2026-11-19T04:24:34Z",
       "category": "tool",
       "stars_delta_7d": 0,
       "stars_delta_30d": null
@@ -860084,6 +861277,8 @@
       "version": "0.2.1",
       "npm_version": "0.2.1",
       "npm_pkg_name": "dsh-token-tally",
+      "risk_tier": "safe",
+      "risk_at": "2026-11-19T18:02:34Z",
       "category": "resource",
       "stars_delta_7d": 0,
       "stars_delta_30d": null
@@ -860300,6 +861495,8 @@
       "version": "2.7.15",
       "npm_version": "2.7.15",
       "npm_pkg_name": "dsh-ai-credits",
+      "risk_tier": "safe",
+      "risk_at": "2026-11-25T12:31:08Z",
       "category": "resource",
       "stars_delta_7d": 0,
       "stars_delta_30d": null
@@ -876011,7 +877208,7 @@
       "description": "Screenshot plugin for DeepSeek Harness: pick any region of any monitor and it lands in the composer, ready to read, translate, or describe.",
       "html_url": "https://github.com/reiaaaaa/dsh-3-features-screenshot",
       "stargazers_count": 0,
-      "updated_at": "2026-11-24T05:34:01Z",
+      "updated_at": "2026-12-05T16:13:23Z",
       "created_at": "2026-11-21T06:44:58Z",
       "open_issues_count": 0,
       "default_branch": "main",
@@ -876027,9 +877224,11 @@
       "archived": false,
       "registry_seen_at": "2026-12-05T14:47:36.471Z",
       "pkg_name": "dsh-3-features-screenshot",
-      "version": "1.2.1",
-      "npm_version": "1.2.0",
+      "version": "1.2.3",
+      "npm_version": "1.2.3",
       "npm_pkg_name": "dsh-3-features-screenshot",
+      "risk_tier": "safe",
+      "risk_at": "2026-12-05T16:13:23Z",
       "category": "vision",
       "stars_delta_7d": 0,
       "stars_delta_30d": null
@@ -877298,6 +878497,8 @@
       "version": "0.4.13",
       "npm_version": "0.4.13",
       "npm_pkg_name": "deep-projects",
+      "risk_tier": "safe",
+      "risk_at": "2026-11-21T20:13:50Z",
       "category": "memory",
       "stars_delta_7d": 0,
       "stars_delta_30d": null
@@ -881345,6 +882546,8 @@
       "version": "0.2.1",
       "npm_version": "0.2.1",
       "npm_pkg_name": "dsh-web-inspect",
+      "risk_tier": "safe",
+      "risk_at": "2026-11-22T11:29:58Z",
       "category": "coding",
       "stars_delta_7d": 0,
       "stars_delta_30d": null
@@ -901334,6 +902537,8 @@
       "version": "0.1.0",
       "npm_version": "0.1.0",
       "npm_pkg_name": "dsh-desktop-plus",
+      "risk_tier": "safe",
+      "risk_at": "2026-11-25T14:10:09Z",
       "category": "other",
       "stars_delta_7d": 0,
       "stars_delta_30d": null
@@ -901909,6 +903114,8 @@
       "registry_seen_at": "2026-12-05T14:47:36.485Z",
       "pkg_name": "memorydex",
       "version": "0.1.0",
+      "risk_tier": "safe",
+      "risk_at": "2026-11-25T12:29:06Z",
       "category": "memory",
       "installable": "non-plugin",
       "stars_delta_7d": 0,
@@ -903164,7 +904371,7 @@
       "stargazers_count": 0,
       "updated_at": "2026-11-27T08:56:28Z",
       "created_at": "2026-11-22T18:04:45Z",
-      "open_issues_count": 1,
+      "open_issues_count": 0,
       "default_branch": "main",
       "topics": [
         "dsh-plugin"
@@ -906490,6 +907697,8 @@
       "version": "0.3.0",
       "npm_version": "0.2.0",
       "npm_pkg_name": "pet-dress",
+      "risk_tier": "safe",
+      "risk_at": "2026-11-26T11:18:37Z",
       "category": "other",
       "stars_delta_7d": 0,
       "stars_delta_30d": null
@@ -910351,9 +911560,11 @@
       "archived": false,
       "registry_seen_at": "2026-12-05T14:47:36.479Z",
       "pkg_name": "@akira-yylm/session-calendar",
-      "version": "1.1.2",
+      "version": "2.0.0",
       "npm_version": "1.1.2",
       "npm_pkg_name": "@akira-yylm/session-calendar",
+      "risk_tier": "safe",
+      "risk_at": "2026-11-27T06:59:33Z",
       "category": "conversation",
       "stars_delta_7d": 0,
       "stars_delta_30d": null
@@ -913960,8 +915171,8 @@
       "archived": false,
       "registry_seen_at": "2026-12-05T14:47:36.471Z",
       "pkg_name": "dsh-appshot",
-      "version": "0.2.1",
-      "npm_version": "0.2.1",
+      "version": "0.2.2",
+      "npm_version": "0.2.2",
       "npm_pkg_name": "dsh-appshot",
       "category": "vision",
       "stars_delta_7d": 0,
@@ -915231,7 +916442,7 @@
       "pkg_name": "glass-cards-ui",
       "version": "1.0.11",
       "category": "web-ui",
-      "stars_delta_7d": null,
+      "stars_delta_7d": 0,
       "stars_delta_30d": null
     },
     {
@@ -915286,7 +916497,7 @@
       "registry_seen_at": "2026-12-05T14:47:36.479Z",
       "category": "coding",
       "installable": "manual",
-      "stars_delta_7d": null,
+      "stars_delta_7d": 0,
       "stars_delta_30d": null
     },
     {
@@ -915314,7 +916525,7 @@
       "pkg_name": "dsh-plugin-aci",
       "version": "0.1.0",
       "category": "memory",
-      "stars_delta_7d": null,
+      "stars_delta_7d": 0,
       "stars_delta_30d": null
     },
     {
@@ -915369,7 +916580,7 @@
       "npm_version": "0.7.7",
       "npm_pkg_name": "dsh-freecad-draft",
       "category": "web-ui",
-      "stars_delta_7d": null,
+      "stars_delta_7d": 0,
       "stars_delta_30d": null
     },
     {
@@ -915397,7 +916608,7 @@
       "npm_version": "0.1.1",
       "npm_pkg_name": "dsh-session-attachments",
       "category": "tool",
-      "stars_delta_7d": null,
+      "stars_delta_7d": 0,
       "stars_delta_30d": null
     },
     {
@@ -915626,7 +916837,7 @@
       "registry_seen_at": "2026-12-05T14:47:36.463Z",
       "category": "tool",
       "installable": "manual",
-      "stars_delta_7d": null,
+      "stars_delta_7d": 0,
       "stars_delta_30d": null
     },
     {
@@ -915650,7 +916861,7 @@
       "archived": false,
       "registry_seen_at": "2026-12-05T14:47:36.457Z",
       "category": "memory",
-      "stars_delta_7d": null,
+      "stars_delta_7d": 0,
       "stars_delta_30d": null
     },
     {
@@ -915710,7 +916921,7 @@
       "npm_version": "0.4.1",
       "npm_pkg_name": "@yangdw2024/omni-desktop-mcp",
       "category": "vision",
-      "stars_delta_7d": null,
+      "stars_delta_7d": 0,
       "stars_delta_30d": null
     },
     {
@@ -915719,12 +916930,11 @@
       "description": "用 SolidWorks API 静默读取 .SLDDRW 的结构化数据，先计算确定性预标记，再交给 DSH 当前选择的模型逐项判定 GB/T 制图规范与车间可读性。",
       "html_url": "https://github.com/MaGician330/dsh-slddrw-review",
       "stargazers_count": 0,
-      "updated_at": "2026-11-28T08:30:14Z",
+      "updated_at": "2026-12-05T15:59:21Z",
       "created_at": "2026-11-28T08:22:48Z",
       "open_issues_count": 0,
       "default_branch": "main",
       "topics": [
-        "cad",
         "deepseek-harness",
         "deepseek-harness-plugin",
         "drawing-checker",
@@ -915742,7 +916952,7 @@
       "pkg_name": "dsh-slddrw-review",
       "version": "1.3.1",
       "category": "tool",
-      "stars_delta_7d": null,
+      "stars_delta_7d": 0,
       "stars_delta_30d": null
     },
     {
@@ -915884,7 +917094,7 @@
       "npm_version": "0.7.3",
       "npm_pkg_name": "dsh-coding-next-preset",
       "category": "coding",
-      "stars_delta_7d": null,
+      "stars_delta_7d": 0,
       "stars_delta_30d": null
     },
     {
@@ -915913,7 +917123,7 @@
       "npm_version": "0.3.7",
       "npm_pkg_name": "dsh-fleetseek",
       "category": "tool",
-      "stars_delta_7d": null,
+      "stars_delta_7d": 0,
       "stars_delta_30d": null
     },
     {
@@ -915995,7 +917205,7 @@
       "pkg_name": "@local/dsh-ai-dev-workflow",
       "version": "0.2.5-dev",
       "category": "agent",
-      "stars_delta_7d": null,
+      "stars_delta_7d": 0,
       "stars_delta_30d": null
     },
     {
@@ -916024,7 +917234,7 @@
       "pkg_name": "@local/dsh-ctf-preset",
       "version": "1.5.1",
       "category": "tool",
-      "stars_delta_7d": null,
+      "stars_delta_7d": 0,
       "stars_delta_30d": null
     },
     {
@@ -916163,7 +917373,7 @@
       "npm_version": "0.5.3",
       "npm_pkg_name": "dsh-compact-panel",
       "category": "web-ui",
-      "stars_delta_7d": null,
+      "stars_delta_7d": 0,
       "stars_delta_30d": null
     },
     {
@@ -916296,7 +917506,7 @@
       "npm_version": "1.3.2",
       "npm_pkg_name": "dsh-plugin-ysjf-materialdownload",
       "category": "other",
-      "stars_delta_7d": null,
+      "stars_delta_7d": 0,
       "stars_delta_30d": null
     },
     {
@@ -916327,7 +917537,7 @@
       "npm_version": "0.1.0",
       "npm_pkg_name": "@huantian/dsh-ht-better-hyperv",
       "category": "agent",
-      "stars_delta_7d": null,
+      "stars_delta_7d": 0,
       "stars_delta_30d": null
     },
     {
@@ -916501,7 +917711,7 @@
       "pkg_name": "dsh-tutor-mode",
       "version": "0.2.0",
       "category": "other",
-      "stars_delta_7d": null,
+      "stars_delta_7d": 0,
       "stars_delta_30d": null
     },
     {
@@ -916781,7 +917991,7 @@
       "registry_seen_at": "2026-12-05T14:47:36.479Z",
       "category": "other",
       "installable": "non-plugin",
-      "stars_delta_7d": null,
+      "stars_delta_7d": 0,
       "stars_delta_30d": null
     },
     {
@@ -916808,7 +918018,7 @@
       "pkg_name": "antigravity-dsh-bridge",
       "version": "0.5.4",
       "category": "other",
-      "stars_delta_7d": null,
+      "stars_delta_7d": 0,
       "stars_delta_30d": null
     },
     {
@@ -916866,7 +918076,7 @@
       "pkg_name": "dsh-sidebar-browser-driver",
       "version": "0.2.0",
       "category": "vision",
-      "stars_delta_7d": null,
+      "stars_delta_7d": 0,
       "stars_delta_30d": null
     },
     {
@@ -916898,7 +918108,7 @@
       "npm_version": "0.3.6-e",
       "npm_pkg_name": "super-dsh",
       "category": "vision",
-      "stars_delta_7d": null,
+      "stars_delta_7d": 0,
       "stars_delta_30d": null
     },
     {
@@ -916984,7 +918194,7 @@
       "npm_version": "1.3.7",
       "npm_pkg_name": "dsh-composite-preset",
       "category": "conversation",
-      "stars_delta_7d": null,
+      "stars_delta_7d": 0,
       "stars_delta_30d": null
     },
     {
@@ -917099,7 +918309,7 @@
       "npm_version": "1.1.3",
       "npm_pkg_name": "dsh-session-path-export",
       "category": "web-ui",
-      "stars_delta_7d": null,
+      "stars_delta_7d": 0,
       "stars_delta_30d": null
     },
     {
@@ -917214,7 +918424,7 @@
       "npm_version": "0.1.6",
       "npm_pkg_name": "@ryuu-64/dsh-goal-history",
       "category": "web-ui",
-      "stars_delta_7d": null,
+      "stars_delta_7d": 0,
       "stars_delta_30d": null
     },
     {
@@ -919028,6 +920238,8 @@
       "version": "3.0.0",
       "npm_version": "3.0.0",
       "npm_pkg_name": "dsh-the-model-list",
+      "risk_tier": "safe",
+      "risk_at": "2026-11-29T05:35:28Z",
       "category": "resource",
       "stars_delta_7d": null,
       "stars_delta_30d": null
@@ -919082,8 +920294,8 @@
       "archived": false,
       "registry_seen_at": "2026-12-05T14:47:36.463Z",
       "pkg_name": "dsh-3d-magic-house",
-      "version": "0.8.6",
-      "npm_version": "0.8.6",
+      "version": "0.8.7",
+      "npm_version": "0.8.7",
       "npm_pkg_name": "dsh-3d-magic-house",
       "category": "conversation",
       "market_tags": [
@@ -920625,6 +921837,8 @@
       "version": "0.2.1",
       "npm_version": "0.2.2",
       "npm_pkg_name": "dsh-go-usage-hud",
+      "risk_tier": "safe",
+      "risk_at": "2026-11-29T10:36:14Z",
       "category": "coding",
       "stars_delta_7d": null,
       "stars_delta_30d": null
@@ -921866,6 +923080,8 @@
       "version": "0.1.6",
       "npm_version": "0.1.6",
       "npm_pkg_name": "dsh-zh-server",
+      "risk_tier": "safe",
+      "risk_at": "2026-11-29T09:22:00Z",
       "category": "tool",
       "stars_delta_7d": null,
       "stars_delta_30d": null
@@ -921895,7 +923111,7 @@
       "registry_seen_at": "2026-12-05T14:47:36.485Z",
       "pkg_name": "dsh-hanlin",
       "version": "0.4.3",
-      "npm_version": "0.4.2",
+      "npm_version": "0.4.3",
       "npm_pkg_name": "dsh-hanlin",
       "category": "memory",
       "stars_delta_7d": null,
@@ -922593,7 +923809,7 @@
       "stargazers_count": 0,
       "updated_at": "2026-11-29T16:10:16Z",
       "created_at": "2026-11-29T16:06:16Z",
-      "open_issues_count": 3,
+      "open_issues_count": 2,
       "default_branch": "main",
       "topics": [
         "ai-agents",
@@ -924250,6 +925466,8 @@
       "version": "0.3.13",
       "npm_version": "0.3.13",
       "npm_pkg_name": "dsh-buzbuzz",
+      "risk_tier": "safe",
+      "risk_at": "2026-11-30T02:13:23Z",
       "category": "agent",
       "stars_delta_7d": null,
       "stars_delta_30d": null
@@ -924718,6 +925936,8 @@
       "version": "0.7.4",
       "npm_version": "0.7.4",
       "npm_pkg_name": "dsh-laimao-site",
+      "risk_tier": "safe",
+      "risk_at": "2026-11-30T03:35:21Z",
       "category": "web-ui",
       "stars_delta_7d": null,
       "stars_delta_30d": null
@@ -931988,7 +933208,7 @@
       "archived": false,
       "registry_seen_at": "2026-12-05T14:47:36.458Z",
       "pkg_name": "dsh-pocket-plugin",
-      "version": "2.12.13",
+      "version": "2.12.14",
       "npm_version": "2.12.12",
       "npm_pkg_name": "dsh-pocket-plugin",
       "category": "tool",
@@ -934340,8 +935560,8 @@
       "archived": false,
       "registry_seen_at": "2026-12-05T14:47:36.442Z",
       "pkg_name": "@formamindpro/dsh-vibeforma",
-      "version": "1.1.0",
-      "npm_version": "1.1.0",
+      "version": "1.1.1",
+      "npm_version": "1.1.1",
       "npm_pkg_name": "@formamindpro/dsh-vibeforma",
       "category": "tool",
       "stars_delta_7d": null,
@@ -944040,9 +945260,11 @@
       "archived": false,
       "registry_seen_at": "2026-12-05T14:47:36.484Z",
       "pkg_name": "dsh-subagent-readonly",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "npm_version": "0.1.0",
       "npm_pkg_name": "dsh-subagent-readonly",
+      "risk_tier": "safe",
+      "risk_at": "2026-12-04T02:32:33Z",
       "category": "agent",
       "stars_delta_7d": null,
       "stars_delta_30d": null
