@@ -1,41 +1,20 @@
 {
-  "generated_at": "2026-12-04T19:20:54.254Z",
-  "count": 5,
+  "generated_at": "2026-12-05T02:41:10.577Z",
+  "count": 2,
   "items": [
     {
-      "full_name": "MaxBill/dsh-file-explorer",
-      "previous": "tool",
-      "current": "coding",
-      "desc_now": "文件管理器：DSH里的文件工作台——文件浏览、预览、编辑、操作、开终端、把文件交给Agent（AI 助手），一个面板全部搞定。",
-      "desc_prev": "DeepSeek Harness中的文件管理插件，可以管理本地文件，并快捷的和会话等联动操作"
-    },
-    {
-      "full_name": "ITC-cloud-soft/biz-ai",
-      "previous": "conversation",
-      "current": "agent",
-      "desc_now": "Biz AI — DeepSeek Harness (DSH) plugins that make your business system speak first: it tells only the right person in Slack, LINE, Feishu, Teams…, answers with each employee's own permissions, and people approve. Works on a plain SQLite/PostgreSQL table too.",
-      "desc_prev": "Biz AI — DeepSeek Harness (DSH) plugins that make your business system speak first: it tells only the right person in Slack, LINE, Feishu, Teams…, answers with each employee's own permissions, and people approve. Works on a plain SQLite/PostgreSQL table too."
-    },
-    {
-      "full_name": "EoLW/dsh-selection-explainer",
-      "previous": "conversation",
-      "current": "web-ui",
-      "desc_now": "轻便、小巧：选中文本即在卡片里解释，结合上下文读懂术语、命令、参数与报错码。不发消息、不写会话，不污染上下文。 Small and light: select any text and a card explains it in place — terms, commands, arguments and error codes, read in context. No message is sent, nothing is written to the session. ",
-      "desc_prev": "Explain a selected term in a small card, without writing to the conversation"
-    },
-    {
-      "full_name": "coldrainthreeautumnleaves/dsh-concierge",
-      "previous": "web-ui",
-      "current": "memory",
-      "desc_now": "DeepSeek Harness 维护中心：应用与插件更新回退、插件管理、提示词与记忆及知识库、聊天性能与打字机，以及玻璃皮肤与动态壁纸（Wallpaper Engine 场景 WebGL 实时渲染）。",
-      "desc_prev": "DeepSeek Harness 维护中心：应用与插件更新、回退启停、聊天性能面板、打字机，以及玻璃皮肤与动态壁纸（Wallpaper Engine 场景由 WebGL 实时渲染，跑不动自动退回静态图）。"
-    },
-    {
-      "full_name": "comoror/dsh-lights",
+      "full_name": "cogito0823/dsh-motion",
       "previous": "other",
-      "current": "web-ui",
-      "desc_now": "Always-on-top status strip for DeepSeek Harness: one light per Session — running, waiting, done, error.",
-      "desc_prev": null
+      "current": "agent",
+      "desc_now": "任意动画生成插件：Agent 为 brief 写 HTML/Canvas scene，Chrome JPEG→ffmpeg 直出，probe/review。",
+      "desc_prev": "Code-generated math & science animations for DeepSeek Harness: render Manim clips, probe frames, verify formulas."
+    },
+    {
+      "full_name": "881047/dsh-autopilot",
+      "previous": "other",
+      "current": "tool",
+      "desc_now": "DeepSeek Harness skill and plugin: keep multi-step tasks moving to delivery instead of stopping to propose next steps or wait for a decision.",
+      "desc_prev": "DeepSeek Harness skill and plugin: keep multi-step tasks moving to delivery instead of stopping to propose next steps or wait for a decision."
     }
   ]
 }
