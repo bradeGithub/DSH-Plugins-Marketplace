@@ -1,20 +1,55 @@
 {
-  "generated_at": "2026-12-05T02:41:10.577Z",
-  "count": 2,
+  "generated_at": "2026-12-05T15:24:36.343Z",
+  "count": 7,
   "items": [
     {
-      "full_name": "cogito0823/dsh-motion",
-      "previous": "other",
-      "current": "agent",
-      "desc_now": "任意动画生成插件：Agent 为 brief 写 HTML/Canvas scene，Chrome JPEG→ffmpeg 直出，probe/review。",
-      "desc_prev": "Code-generated math & science animations for DeepSeek Harness: render Manim clips, probe frames, verify formulas."
+      "full_name": "Bytedesk/bytedesk",
+      "previous": "notify",
+      "current": "web-ui",
+      "desc_now": "Open Souce customer service Agent，alternative to sierra",
+      "desc_prev": "Open Souce IM with AI powered live-chat, email, ticket support, omni-channel customer service，alternative to slack + zendesk"
     },
     {
-      "full_name": "881047/dsh-autopilot",
+      "full_name": "cogito0823/dsh-motion",
+      "previous": "agent",
+      "current": "tool",
+      "desc_now": "DeepSeek Harness plugin for making animated short videos. Describe the video you want; the agent writes the animation as code; dsh-motion shows preview frames, turns the code into an MP4, adds optional narration and music, and checks the final video.",
+      "desc_prev": "任意动画生成插件：Agent 为 brief 写 HTML/Canvas scene，Chrome JPEG→ffmpeg 直出，probe/review。"
+    },
+    {
+      "full_name": "abcdefg592/dsh-reconcile",
       "previous": "other",
       "current": "tool",
-      "desc_now": "DeepSeek Harness skill and plugin: keep multi-step tasks moving to delivery instead of stopping to propose next steps or wait for a decision.",
-      "desc_prev": "DeepSeek Harness skill and plugin: keep multi-step tasks moving to delivery instead of stopping to propose next steps or wait for a decision."
+      "desc_now": "给 AI 的任务收尾装一份能被复查的账 · An auditable closing ledger for DeepSeek Harness tasks: the plugin runs the acceptance checks itself.",
+      "desc_prev": "交账 — DSH 插件：先核事实、含糊度打分、收工对账（evidence-backed reconciliation）"
+    },
+    {
+      "full_name": "BioAIEvolu/dsh-pane-find",
+      "previous": "tool",
+      "current": "memory",
+      "desc_now": "Find-in-page search for DeepSeek Harness: Ctrl+F across conversation, sidebar and right panel, with highlight navigation, draggable memory panel, composer history recall and message tools.",
+      "desc_prev": null
+    },
+    {
+      "full_name": "Aj-LLY/dsh-relocate",
+      "previous": "other",
+      "current": "tool",
+      "desc_now": "DSH migration workbench: relocate workspaces/sessions locally, export & import projects across machines, and sync devices through your own private Git repository. 44 HTTP routes, 9 agent tools.",
+      "desc_prev": "Move DSH workspaces and sessions to a new path in another DSH home: copy, verify, rollback."
+    },
+    {
+      "full_name": "lmx494/dsh-ai-review",
+      "previous": "other",
+      "current": "tool",
+      "desc_now": "DSH plugin · independent code review by a different model family — the ai_review tool hands your code, docs or plan to a judge model from another family, with a rubric, line-numbered evidence, deterministic quote verification and a structured verdict.",
+      "desc_prev": null
+    },
+    {
+      "full_name": "mjyoke1111/dsh-workbuddy-pro",
+      "previous": "web-ui",
+      "current": "tool",
+      "desc_now": "Smart multi-account WorkBuddy and CodeBuddy provider for DeepSeek Harness (Desktop, Web, CLI, DSH-Go): credit-expiry routing, scoped cooldowns, telemetry, and mobile console.",
+      "desc_prev": "Smart multi-account WorkBuddy / CodeBuddy provider for DeepSeek Harness (Desktop, Web, CLI) & DSH-Go — credit/expiry routing, scoped cooldowns, EN/ZH UI & native mobile console"
     }
   ]
 }
