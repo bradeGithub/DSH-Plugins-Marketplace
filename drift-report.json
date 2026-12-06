@@ -1,62 +1,27 @@
 {
-  "generated_at": "2026-12-06T15:19:29.974Z",
-  "count": 8,
+  "generated_at": "2026-12-06T22:12:21.763Z",
+  "count": 3,
   "items": [
     {
-      "full_name": "ZjzMisaka/dsh-meeting",
-      "previous": "tool",
-      "current": "memory",
-      "desc_now": "线下会议插件：麦克风录音、屏幕浮窗实时多语字幕、带说话人标签的转写，以及可点回原文的会议纪要。",
-      "desc_prev": "线下会议插件：麦克风录音、屏幕浮窗实时多语字幕、带说话人标签的转写，以及可点回原文的会议纪要。"
-    },
-    {
-      "full_name": "LynLiCoder/scan-corrector",
-      "previous": "document",
-      "current": "vision",
-      "desc_now": "DSH (DeepSeek Harness) plugin: 扫描件智能纠偏 — 6 种检测方法融合决策（Tesseract OSD + 霍夫变换 + 四向试探 + 文字密度 + 区域 OSD + 多区域放大重检），自动检测并修正 PDF 页面方向（0°/90°/180°/270°）。100% 本地处理，零数据上传，生成可解释的 JSON 修正报告。",
-      "desc_prev": "6 种检测方法融合决策（Tesseract OSD + 霍夫变换 + 四向试探 + 文字密度 + 区域 OSD + 多区域放大重检），自动检测并修正 PDF 页面方向（0°/90°/180°/270°）。100% 本地处理，零数据上传，生成可解释的 JSON 修正报告。"
-    },
-    {
-      "full_name": "useragent-1/dsh-cnb",
-      "previous": "other",
-      "current": "coding",
-      "desc_now": "CNB console inside DSH: QR sign-in, repo and cloud-environment management, 1600+ template market with one-click deploy, org usage, NPC dispatch, AI gateway wiring and keepalive.",
-      "desc_prev": "cnb"
-    },
-    {
-      "full_name": "DuffyChenug/skillscan-dsh",
+      "full_name": "liceses/dsh-memes-reply",
       "previous": "conversation",
-      "current": "tool",
-      "desc_now": "Turn DeepSeek Harness chats into reusable skills. Discover locally, review with optional AI help, then install or export a ZIP. 从对话中本地发现做法，可选 AI 起草，审核后安装或导出技能包。",
-      "desc_prev": "Save reusable workflows from DeepSeek Harness chats. 在 DSH 对话里保存做法、回顾历史并发现重复流程。"
+      "current": "web-ui",
+      "desc_now": "DSH 插件：蓝色大肥鱼表情包回复 —— 模型按语境在回复里贴一张会动的大肥鱼，支持设置页预览墙与下一轮指定",
+      "desc_prev": "DSH 插件：蓝色大肥鱼表情包回复 —— 模型按语境在回复里贴一张会动的大肥鱼，支持设置页预览墙与下一轮指定"
     },
     {
       "full_name": "mark-qtech/dsh-inline-link-preview",
-      "previous": "conversation",
+      "previous": "web-ui",
+      "current": "notify",
+      "desc_now": "把 DeepSeek Harness 里的冗长网址自动变成「平台图标 + 标题」芯片（粘贴秒变 · 已发消息右键菜单 · 敲 @ 0ms 复用 · 保留原链不烧 Token），支持飞书、公众号、B站、GitHub、arXiv 等",
+      "desc_prev": "在 DeepSeek Harness 中把冗长网址自动变成清爽的「平台图标 + 标题」（粘贴即预览 · 原生右键菜单 · @ 秒选近期链接），复制与发送始终保留原网址"
+    },
+    {
+      "full_name": "szw0825/dsh-restart-update",
+      "previous": "memory",
       "current": "web-ui",
-      "desc_now": "在 DeepSeek Harness 中把冗长网址自动变成清爽的「平台图标 + 标题」（粘贴即预览 · 原生右键菜单 · @ 秒选近期链接），复制与发送始终保留原网址",
-      "desc_prev": "Inline link title previews in the DeepSeek Harness composer."
-    },
-    {
-      "full_name": "Namiyau/dsh-execution-mode",
-      "previous": "agent",
-      "current": "vision",
-      "desc_now": "继续，继续，继续~我不懂，你看着弄！Three switches for DeepSeek Harness: where it works (5), how much it asks (4), how much it talks (2). Scene-first Smart mode with Yu-tao-Li computer-use compatibility.",
-      "desc_prev": "继续，继续，继续~我不懂，你看着弄！Three independent switches for DeepSeek Harness: where the agent works (5), how much it asks (4), how much it talks (2)."
-    },
-    {
-      "full_name": "atorber/dsh-china-model-providers",
-      "previous": "other",
-      "current": "resource",
-      "desc_now": "把国内主流大模型服务商做成一个可点选的目录，一键接入 DSH。",
-      "desc_prev": null
-    },
-    {
-      "full_name": "qingweimahuadong/dsh-approval-brief",
-      "previous": "agent",
-      "current": "other",
-      "desc_now": "审批弹窗内的授权说明，外加按只读/低/中/高风险自动审批（默认全关，附免责确认与审计）。Explain DSH approvals and optionally auto-approve them by risk.",
-      "desc_prev": "DSH 审批弹窗里的五段授权说明：用你选的模型解释这次权限在做什么、风险与后果，可开关、模型可选。Explain DSH permission requests inside the approval card."
+      "desc_now": "在 dsh web 侧边栏底部加「检查更新」与「重启」两个按钮：每小时检查 @deepseek-ai/dsh 是否有新版本，可看中英双语更新说明并一键更新重启，有任务运行时会先确认。",
+      "desc_prev": "Check for dsh web updates and restart it from the sidebar: hourly npm check, bilingual release notes, one-click install + restart."
     }
   ]
 }
