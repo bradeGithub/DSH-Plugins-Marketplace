@@ -1,0 +1,90 @@
+{
+  "generated_at": "2026-12-07T17:31:32.059Z",
+  "count": 12,
+  "items": [
+    {
+      "full_name": "liceses/dsh-memes-reply",
+      "previous": "web-ui",
+      "current": "conversation",
+      "desc_now": "DSH 插件：蓝色大肥鱼表情包回复 —— 模型按语境在回复里贴一张会动的大肥鱼，支持设置页预览墙与下一轮指定",
+      "desc_prev": "DSH 插件：蓝色大肥鱼表情包回复 —— 模型按语境在回复里贴一张会动的大肥鱼，支持设置页预览墙与下一轮指定"
+    },
+    {
+      "full_name": "leoan698-tom/dsh-sessivra",
+      "previous": "conversation",
+      "current": "document",
+      "desc_now": "DeepSeek Harness 非官方协作插件。在会话间派发任务、验收结果，和 AI 一起编辑文档、表格与白板，使用本机或 SSH 终端。",
+      "desc_prev": "DSH Sessivra 支持会话通信、拖拽分屏和任务协作。从会话树拖入草稿可添加 @ 会话引用。主会话交办任务、接收关联回复、处理共享裁决，验收产物后放行后续任务。npm 包名 dsh-plugin-sessivra。"
+    },
+    {
+      "full_name": "huasheng-labs/dsh-huasheng",
+      "previous": "other",
+      "current": "web-ui",
+      "desc_now": "在 DeepSeek Harness 里用花生做视频：和 agent 一起定选题、写稿，侧边面板看规划、报价和成片 · Huasheng video creation in DeepSeek Harness",
+      "desc_prev": "DeepSeek Harness plugin for making videos with Huasheng."
+    },
+    {
+      "full_name": "qinvnb/dsh-cursor-integration",
+      "previous": "other",
+      "current": "web-ui",
+      "desc_now": "Use Cursor SDK models in DeepSeek Harness with multi-account routing, native session reuse, and a usage status bar.",
+      "desc_prev": null
+    },
+    {
+      "full_name": "mengge237/dsh-composer-ease",
+      "previous": "coding",
+      "current": "tool",
+      "desc_now": "DSH Web 输入框的补全与编辑：括号引号自动配对（中文输入法的全角括号默认换半角）、选中即环绕、跳闭符、删空对；弹层给本文词 / 语言词表 / 工作区文件 / 模型名 ｜ Completion and editing for the DSH web composer: auto-pairing (full-width brackets become half-width by default), wrap-selection, closer skipping, empty-pair delete, and a popup over draft words, language tables, workspace files and model ids",
+      "desc_prev": "DSH Web 输入框的补全与编辑：括号引号自动配对（中文输入法的全角括号默认换半角）、选中即环绕、跳闭符、删空对；弹层给本文词 / 语言词表 / 工作区文件 / 模型名 ｜ Completion and editing for the DSH web composer: auto-pairing (full-width brackets become half-width by default), wrap-selection, closer skipping, empty-pair delete, and a popup over draft words, language tables, workspace files and model ids"
+    },
+    {
+      "full_name": "MorseWayne/dsh-team-router",
+      "previous": "agent",
+      "current": "tool",
+      "desc_now": "Task-category model routing, evidence-backed smart selection, and local CLI agent orchestration (Codex / AGY) for DeepSeek Harness — with live SSE viewer, multi-turn resume, and Git worktree diff/merge.",
+      "desc_prev": "Route native DeepSeek Harness subagent and team delegations across 12 built-in and up to 8 custom task categories."
+    },
+    {
+      "full_name": "qinvnb/dsh-framewake",
+      "previous": "tool",
+      "current": "other",
+      "desc_now": "Customize DeepSeek Harness startup videos, playback duration, and Windows launch window size.",
+      "desc_prev": "DSH 启动设置：导入启动视频，设置播放时长、画面比例和 Windows 启动窗口大小。"
+    },
+    {
+      "full_name": "zeudh/dsh-ticker-overlay",
+      "previous": "tool",
+      "current": "web-ui",
+      "desc_now": "Always-on-top ticker for DeepSeek Harness: watch a running session, type into it and stop it from anywhere, even when the harness window is buried under a fullscreen game.",
+      "desc_prev": "Always-on-top ticker strip for DeepSeek Harness — live session progress, scrollable history, inline reply and stop button."
+    },
+    {
+      "full_name": "mihoojj/dsh-prompt-spark",
+      "previous": "conversation",
+      "current": "web-ui",
+      "desc_now": "DeepSeek Harness 输入框增强：草稿改写、选区重写、风格预设（Web 版 + 市场图标）",
+      "desc_prev": "DeepSeek Harness ?????????:????????,????????????????????"
+    },
+    {
+      "full_name": "hyper-open/dsh-activity-board",
+      "previous": "other",
+      "current": "tool",
+      "desc_now": "DSH session activity board: read-only, zero-config three-column kanban over your sessions — in progress with live background-job progress, needs confirmation (approval/question/plan review), recent activity. Cards show last-reply excerpts; stats, time filter, search, infinite scroll, hides automation sessions, bilingual, dark mode. DSH 会话活动看板。",
+      "desc_prev": "A Workbench plugin for DSH (DeepSeek Harness): a three-column kanban over your sessions with live task progress."
+    },
+    {
+      "full_name": "p-lp/dsh-work-tree",
+      "previous": "tool",
+      "current": "other",
+      "desc_now": "dsh-work-tree：工作树/任务树，想法记录。",
+      "desc_prev": "DSH 插件：右侧栏停靠的手工工作树。节点自由摆放，子树双向同步，支持工作树分级与跨树搬运。不读对话，数据全在本地。"
+    },
+    {
+      "full_name": "zhuanglaihong/dsh-hydrosystem",
+      "previous": "other",
+      "current": "coding",
+      "desc_now": "DeepSeek Harness（DSH）水文学工具包：用于水文数据质量控制、NSE/KGE模拟诊断、水文过程线、单位转换及模型校准。内部集成了camels等多种数据源，内置xaj、gr4j等模型，也支持外部扩展模型。DSH扩展包形式安装，可在多轮对话中复用。",
+      "desc_prev": "水文领域的dsh插件"
+    }
+  ]
+}
