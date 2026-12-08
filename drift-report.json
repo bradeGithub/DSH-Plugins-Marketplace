@@ -1,48 +1,104 @@
 {
-  "generated_at": "2026-12-08T05:21:59.277Z",
-  "count": 6,
+  "generated_at": "2026-12-08T18:18:01.859Z",
+  "count": 14,
   "items": [
     {
-      "full_name": "gluztm/dsh-chief",
-      "previous": "memory",
-      "current": "vision",
-      "desc_now": "蹲在 DeepSeek Harness 旁的小助手：0 字节默认静默，独立 L0 顾问把关（双进度条/识图）、长会话 KV 缓存保护、跨对话协同、常驻认知桌面、五套主题、记忆/档案分家、6 通道传呼与四级安全防护。 Quiet DSH sidekick: 0-byte muted defaults, standalone L0 advisor, KV prefix-cache protection, cross-chat collab, Cognitive Desktop, 5 V3 themes, memory/archive split, 6-channel pagers & 4-tier guardrails.",
-      "desc_prev": "蹲在 DeepSeek Harness 旁的小助手：默认静默零打扰，五套主题与摸头三档频率、L0 只读自主顾问会诊、常驻认知桌面调容、记忆与工程档案分家、6 通道传呼及事前安全拦截。 Quiet DSH sidekick: muted defaults, 5 V3 themes, L0 advisor consult, Cognitive Desktop, memory/archive split & audited guardrails."
+      "full_name": "strukto-ai/mirage",
+      "previous": "coding",
+      "current": "notify",
+      "desc_now": "A virtual terminal and virtual filesystem for AI agents. Mount S3, Google Drive, Slack, Gmail, GitHub and databases as files and run bash over them, in Python or TypeScript.",
+      "desc_prev": "The World's First Virtual Terminal for AI Agents"
     },
     {
-      "full_name": "iceglint/azimuthd",
-      "previous": "notify",
-      "current": "other",
-      "desc_now": "Send work from QQ groups or Slack to your local Codex, Claude Code, or DeepSeek Harness, with a durable queue and delivery receipts.",
-      "desc_prev": "Azimuthd: self-hosted multi-IM (Slack, QQ/OneBot v11) & multi-harness (DeepSeek Harness, Codex) durable control plane for coding agents with SQLite delivery receipts"
+      "full_name": "yyh-001/DSH-X",
+      "previous": "other",
+      "current": "tool",
+      "desc_now": "DeepSeek Harness 跨平台启动器：多实例隔离、插件与 MCP 市场、WSL/SSH 远程、手机遥控与 dshx CLI。Cross-platform DeepSeek Harness launcher: multi-instance isolation, plugin/MCP markets, WSL/SSH remotes, mobile control & AI CLI.",
+      "desc_prev": "DeepSeek Harness 启动器：启动项与多实例，版本、插件、整合包、MCP 和技能管理。A DeepSeek Harness launcher: launch entries, multiple instances, versions, plugins, modpacks, MCP and skills."
     },
     {
-      "full_name": "Seramys/dshq",
+      "full_name": "elegant01/dsh-codearts",
       "previous": "tool",
-      "current": "resource",
-      "desc_now": "为 DeepSeek Harness (DSH) 插件打造的质量门禁与认证平台：真实卸载、effect 泄漏、生命周期、HMR、跨版本矩阵、质量分、徽章、CI 门禁与 registry。能启动 ≠ 能卸载。| Quality gates & certification for DeepSeek Harness (DSH) plugins: real unload, effect leaks, lifecycle, HMR, cross-version matrix, score, badge, CI gate and registry. It boots ≠ it unloads cleanly.",
-      "desc_prev": "为 DeepSeek Harness (DSH) 插件生态打造的插件质量与治理平台。每个插件，都该先体检，再上生产。| Plugin quality & governance for the DeepSeek Harness (DSH) ecosystem. Every plugin gets a checkup before production."
+      "current": "model",
+      "desc_now": "dsh-plugin, 在DSH中使用华为codearts的积分，token,",
+      "desc_prev": "dsh-plugin, 在DSH中使用华为codearts的积分，token,"
     },
     {
-      "full_name": "Smazinge/dsh-baidu-backup",
-      "previous": "tool",
-      "current": "web-ui",
-      "desc_now": "Baidu Netdisk backup plugin for DeepSeek Harness: settings panel plus baidu_status / baidu_plan / baidu_backup tools.",
-      "desc_prev": "DSH plugin: incremental, scheduled backup of DSH_HOME and a workspace folder to your own Baidu Netdisk account. Bring your own AppKey."
+      "full_name": "xbzbing/dsh-privacy-gateway",
+      "previous": "conversation",
+      "current": "tool",
+      "desc_now": "隐私网关：密钥、Cookie、个人信息在发给模型前自动脱敏，回复里还原；另附出站清单，按目标记下本进程发出的每个请求及处理方式。装上即用，覆盖所有模型。 / Privacy Gateway: keys, cookies and personal data are redacted before they reach the model and restored in the reply, plus an outbound inventory listing every request this process sends, by destination and by how it was handled. Install once, covers every model.",
+      "desc_prev": "隐私网关：密钥、Cookie、个人信息在发给模型前自动脱敏，回复里还原。装上即用，覆盖所有模型。 / Privacy Gateway: keys, cookies and personal data are redacted before they reach the model, and restored in the reply. Install once, covers every model."
     },
     {
-      "full_name": "Kelsonz/dsh-pulse-harness-plugin",
-      "previous": "model",
-      "current": "web-ui",
-      "desc_now": "Floating DeepSeek Pulse card for the DeepSeek Harness Web UI. Companion to the native macOS app.",
-      "desc_prev": null
-    },
-    {
-      "full_name": "GaoYangBenYang/dsh-plugin-link",
+      "full_name": "LLL-lyh0/dsh-continue-guard",
       "previous": "other",
       "current": "notify",
-      "desc_now": "用微信或 QQ 与本地 DSH 对话：扫码即连，只出站、不需要公网。",
+      "desc_now": "DeepSeek Harness (dsh) plugin: one-click continue for interrupted sessions, one-click handoff into a fresh session in the same workspace, and adaptive work snapshots committed to git with model-written messages.",
       "desc_prev": null
+    },
+    {
+      "full_name": "mark-qtech/dsh-pixel-world",
+      "previous": "agent",
+      "current": "notify",
+      "desc_now": "DeepSeek Harness 16-bit 像素桌面宠物（桌宠）与多代理置顶控台：会话与子代理 1:1 变小人打工（桌角小窗审批提醒 · Y 键准奏放行 · S 键插话纠偏 · 御书房批折子/海底捞甩面/修仙渡劫等 24 套像素世界 · 零 Key 让 DS 造新世界 · 像素打工日报海报 & GIF）",
+      "desc_prev": "像素世界 (Pixel World) — Live 16-bit pixel-art world visualization of DeepSeek Harness sessions & subagents"
+    },
+    {
+      "full_name": "jjjjjjjjnnjnn/dsh-triage",
+      "previous": "other",
+      "current": "tool",
+      "desc_now": "分诊台 / Triage — the judgment layer for DeepSeek Harness plugins: why a plugin silently disappeared, and whether a candidate survives your exact environment.",
+      "desc_prev": "分诊台 / Triage — the judgment layer for DeepSeek Harness plugins: why a plugin silently disappeared, and whether a candidate survives your exact environment."
+    },
+    {
+      "full_name": "xiyoungplus/dsh-auris-oculi",
+      "previous": "other",
+      "current": "vision",
+      "desc_now": "Local audio/video/image analysis for DSH: transcription with per-sentence anchors, prosody metrics, speaker labeling, image recognition. On-device inference.",
+      "desc_prev": null
+    },
+    {
+      "full_name": "LLL-lyh0/dsh-accelerator",
+      "previous": "other",
+      "current": "web-ui",
+      "desc_now": "Local accelerator for DeepSeek Harness (dsh): loopback MITM proxy plus hosts bootstrap and node-pool selection for SNI blocking, with per-domain forwarding to an external HTTP/SOCKS5 upstream and a settings-page UI.",
+      "desc_prev": null
+    },
+    {
+      "full_name": "DerekZhangbj/dsh-compaction-selective",
+      "previous": "web-ui",
+      "current": "tool",
+      "desc_now": "Precise context management for DeepSeek Harness — compact exactly the span of finished turns you choose, not just the oldest prefix. ｜ 中文：精准上下文管理，由你指定压缩哪一段对话，而不是只能等自动压缩砍最老的。",
+      "desc_prev": "Human-directed selective compaction for DeepSeek Harness (DSH). ｜ 中文：由人指定压缩哪几轮的 DSH 插件，把已结束的一段对话折成一条摘要（工具/面板/＋菜单三个入口，执行前人工确认）。"
+    },
+    {
+      "full_name": "coldrainthreeautumnleaves/dsh-concierge",
+      "previous": "memory",
+      "current": "vision",
+      "desc_now": "DeepSeek Harness 维护中心：更新与回退、插件管理、记忆与知识库、生图、性能调优、玻璃皮肤与动态壁纸。",
+      "desc_prev": "DeepSeek Harness 维护中心：应用与插件更新回退、插件管理、提示词与记忆及知识库、聊天性能与打字机，以及玻璃皮肤与动态壁纸（Wallpaper Engine 场景 WebGL 实时渲染）。"
+    },
+    {
+      "full_name": "751969653/dsh-fish-ears",
+      "previous": "conversation",
+      "current": "other",
+      "desc_now": "DSH 的耳朵：本地优先的语音转写（SenseVoice / Paraformer 离线 ASR + 云端兜底），支持 B站 视频音轨和本机 HTTP 接口。",
+      "desc_prev": "Local-first speech transcription for DSH: bundled SenseVoice/Paraformer ASR, optional cloud omni fallback, HTTP endpoint for chat bridges, and Bilibili video audio."
+    },
+    {
+      "full_name": "Morpho0610/dsh-bilibili",
+      "previous": "other",
+      "current": "tool",
+      "desc_now": "DSH 插件：B站工具（扫码登录、查播放与互动数据、看评论、搜视频、点赞/评论/关注）",
+      "desc_prev": "DSH插件：扫码登陆B站，点赞/评论/关注。"
+    },
+    {
+      "full_name": "tanson515/dsh-mesh-inject",
+      "previous": "tool",
+      "current": "agent",
+      "desc_now": "Let other agents call into a DSH session and keep working - including desktop sessions.",
+      "desc_prev": "DeepSeek Harness plugin: POST a message into any DSH session by id, including desktop sessions the headless CLI cannot resume."
     }
   ]
 }
