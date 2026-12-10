@@ -1309,5 +1309,25 @@ for (const withEffect of [false, true]) {
   ]);
 }
 
+
+{
+  const { deps, registered } = makeDeps();
+  const curated = { to: "example/curated", npmPackage: "@example/curated" };
+  deps.helpers.curatedNpmEntry = () => curated;
+  // A registered route with no curated metadata adapter must not use
+  // the generic npm lookup as a fallback for a curated bundle.
+  delete deps.helpers.fetchCuratedNpmBundle;
+  deps.helpers.fetchNpmLatest = async () => { throw new Error("unexpected generic npm lookup"); };
+  deps.helpers.readPackageVersion = async () => "1.0.5";
+  registerRoutes(deps);
+  const path = "/api/marketplace/check-update";
+  const res = makeResponse();
+  await registered.find((item) => item.path === path).handler({
+    method: "POST", url: path, body: { repo: curated.to },
+  }, res);
+  check("curated update without metadata adapter reports unavailable", [res.status, res.value.installedVersion, res.value.latestVersion, res.value.updateAvailable, res.value.error],
+    [200, "1.0.5", null, false, "checkUpdateNpmFail"]);
+}
+
 console.log(`\n${pass} passed, ${fail} failed`);
 process.exit(fail === 0 ? 0 : 1);
