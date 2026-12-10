@@ -1,96 +1,33 @@
 {
-  "generated_at": "2026-12-09T20:21:41.465Z",
-  "count": 13,
+  "generated_at": "2026-12-10T08:15:30.040Z",
+  "count": 4,
   "items": [
     {
-      "full_name": "gluztm/dsh-chief",
-      "previous": "vision",
-      "current": "memory",
-      "desc_now": "DeepSeek Harness (DSH) safety gate & sidekick: 0-byte in plain chats, hard pre-execute walls, L0 advisor, blocker dock, Quote-to-Steer, Alt+K palette, native Markdown docs, 5 themes & safe 3-domain migration | DSH 安全参谋长：静默零打扰、物理防线、双端阻塞条、原生 Markdown、五主题与三域安全迁移",
-      "desc_prev": "蹲在 DeepSeek Harness 旁的小助手：0 字节默认静默，独立 L0 顾问把关（双进度条/识图）、长会话 KV 缓存保护、跨对话协同、常驻认知桌面、五套主题、记忆/档案分家、6 通道传呼与四级安全防护。 Quiet DSH sidekick: 0-byte muted defaults, standalone L0 advisor, KV prefix-cache protection, cross-chat collab, Cognitive Desktop, 5 V3 themes, memory/archive split, 6-channel pagers & 4-tier guardrails."
-    },
-    {
-      "full_name": "fb0sh/dsh-pentester",
-      "previous": "web-ui",
-      "current": "coding",
-      "desc_now": "面向 DeepSeek Harness 的黑板驱动型蜂群安全插件：5 角色预设（资产探索/渗透测试/代码审计/通用/独立复核）、双图工作台、Burp 报文复核与调用前拦截网关 | Blackboard-mediated swarm security plugin for DeepSeek Harness: 5 role presets, dual-graph workspace, Burp HTTP review & pre-exec guard",
-      "desc_prev": "基于 DeepSeek Harness 的多 Agent PTES 渗透测试编排插件，支持自动化侦察、漏洞分析、验证与报告，使用 Docker/Kali 隔离工具箱 | Multi-agent PTES penetration testing plugin for DeepSeek Harness with automated recon, vulnerability analysis, validation, reporting, and Docker/Kali toolbox"
-    },
-    {
-      "full_name": "fengshenx/dsh-leader-agent",
-      "previous": "agent",
-      "current": "coding",
-      "desc_now": "一个 Leader 帮你并行开发 10 个 feature：拆卡、派工、盯完成、组织 Review，任务事实落在按项目分组的交付看板。DeepSeek Harness（dsh）的 leader/worker 编排插件。 | Leader/worker orchestration plugin for DeepSeek Harness (dsh): parallel coding agents in isolated worktrees, a delivery board, automatic worker reports and review.",
-      "desc_prev": "DSH leader/worker orchestration bundle: project tree, delivery board, worker sessions"
-    },
-    {
-      "full_name": "ai-tools-mtl/Aurify",
-      "previous": "document",
-      "current": "other",
-      "desc_now": "dsh（DeepSeek Harness）的第三方专利撰写插件：先检索中国专利给出「建议写 / 收窄后写 / 不建议写」评估及公开号证据，再走仓库挖掘、访谈、交底书、附图、实验、审查与导出全流程。",
-      "desc_prev": "dsh（DeepSeek Harness）专利撰写把关人：先检索中国专利判断点子值不值得写（可反驳可批评），再走五方对齐访谈与八章交底书全流程：附图、仿真实验、七维审查、docx/PDF 导出。"
-    },
-    {
-      "full_name": "tylina/dsh-tylina",
-      "previous": "document",
-      "current": "coding",
-      "desc_now": "Tylina visual Typst editor integration for DeepSeek Harness.",
-      "desc_prev": "Edit typeset Typst documents inside DeepSeek Harness. Share a workspace with your agent, from first draft to finished PDF."
-    },
-    {
-      "full_name": "nomadop/session-watcher",
-      "previous": "coding",
-      "current": "notify",
-      "desc_now": "Context is inventory. Stands watch over long-running agent sessions: hands off in time, never rewrites.",
-      "desc_prev": "Context is inventory. Stands watch over long agent sessions: hands off in time, never rewrites."
-    },
-    {
-      "full_name": "NeoJubao/dsh-ziwei",
-      "previous": "other",
-      "current": "web-ui",
-      "desc_now": "紫微斗数 · DSH 插件：确定性排盘（真太阳时、夏令时、出生地到县级）+ 面板内紫微师解读，还能起一课小六壬（紫微师 / 金聚）",
-      "desc_prev": "紫微斗数 Pro · DSH 插件：确定性排盘 + 紫微师解读（紫微师 / 金聚）"
-    },
-    {
-      "full_name": "Meltllsy/dsh-session-attention",
-      "previous": "other",
-      "current": "notify",
-      "desc_now": "DSH 会话提醒：agent 跑完一轮 / 向你提问 / 需要审批时发系统通知与提醒音，外加活跃会话悬浮球。Session attention notifications for DeepSeek Harness (DSH).",
-      "desc_prev": null
-    },
-    {
-      "full_name": "Meltllsy/dsh-todo-reminder",
-      "previous": "other",
-      "current": "notify",
-      "desc_now": "DSH 的全局个人待办：面板 + 右缘待办条 + 到期提醒；到期可一键交给 agent 真去做（Host 侧执行，关页面也跑完）。A global todo list and due-time reminders for DeepSeek Harness (DSH).",
-      "desc_prev": null
-    },
-    {
-      "full_name": "MorseWayne/dsh-team-router",
+      "full_name": "shuanglongdujian/dsh-doubao-signin",
       "previous": "tool",
-      "current": "agent",
-      "desc_now": "[Archived] Moved to https://github.com/MorseWayne/dsh-octopus (npm: dsh-octopus).",
-      "desc_prev": "Task-category model routing, evidence-backed smart selection, and local CLI agent orchestration (Codex / AGY) for DeepSeek Harness — with live SSE viewer, multi-turn resume, and Git worktree diff/merge."
+      "current": "vision",
+      "desc_now": "零 API Key · 零第三方依赖 · 100% 开源的 DeepSeek Harness 豆包多模态与签到插件：doubao-smart 智能省流、豆包之眼 8 模式识图、Seedream/Seedance 无水印生图生视频、免客户端隐身/全号签到、多账号池、一键体检与 OpenAI/Anthropic/MCP/ComfyUI 网关（仅限个人学习研究）",
+      "desc_prev": "DeepSeek Harness 豆包（Doubao）插件与本机 OpenAI/Anthropic 兼容网关：支持 15 模型、无痕低留痕对话、多账号池与桌面端安全签到（无 Playwright）。⚠️ 仅限个人学习与技术研究，严禁用于任何违法违规行为，一切后果由使用者自负；部分核心实现技术保留不予公开。"
     },
     {
-      "full_name": "Zmang-Tech/dsh-pdu-controller",
-      "previous": "other",
-      "current": "web-ui",
-      "desc_now": "PDU smart power plugin for DeepSeek Harness (DSH): sign in to a Terpress/DPDU unit, read live voltage, current and power, and switch each outlet on, off or reboot from the sidebar or the pdu_power tool. · PDU 智能电源面板与控制工具",
-      "desc_prev": null
-    },
-    {
-      "full_name": "qingweimahuadong/dsh-approval-brief",
-      "previous": "other",
+      "full_name": "MokoKing666/dsh-aftereffects",
+      "previous": "conversation",
       "current": "tool",
-      "desc_now": "Explains each DSH permission request in the approval card, auto-approves by risk on request, and mirrors notices to a topmost desktop window when DSH is not in front.",
-      "desc_prev": "审批弹窗内的授权说明，外加按只读/低/中/高风险自动审批（默认全关，附免责确认与审计）。Explain DSH approvals and optionally auto-approve them by risk."
+      "desc_now": "Drive Adobe After Effects 25-27 from DeepSeek Harness (24 tools + CLI-Anything): ParametricMesh 3D, IBL lights, variable fonts, masks/track mattes, 55+ effects, plugin inspection, ImageBlock previews, aerender MFR, FFmpeg/FFprobe pipelines & Four-Gate checkpoints.",
+      "desc_prev": "Drive Adobe After Effects from DeepSeek Harness: build compositions and motion-graphics templates, then render MP4 or PNG without leaving the chat."
     },
     {
-      "full_name": "ywx1510763412/dsh-fish-distance",
-      "previous": "other",
-      "current": "tool",
-      "desc_now": "让 DSH 到点主动找你：固定或随机时间、天气与作息、由 DSH 自己决定发不发的定时主动消息插件（DeepSeek Harness / DSH）",
+      "full_name": "CJYLZS/dsh-task-inbox",
+      "previous": "tool",
+      "current": "conversation",
+      "desc_now": "Turn a DeepSeek Harness conversation into a worker for another agent: The harness does the work, and only the summary goes back.",
+      "desc_prev": "Turn a DeepSeek Harness conversation into a file-driven worker for another agent: tasks arrive as files, the harness does the work, and only the summary goes back."
+    },
+    {
+      "full_name": "o12354654/model-list-youhua",
+      "previous": "resource",
+      "current": "model",
+      "desc_now": "DSH 插件：把输入框的模型菜单改成「供应商 → 模型」两级选择，保留官方协作/推理等级行，根菜单开关可一键退回官方平铺列表。",
       "desc_prev": null
     }
   ]
