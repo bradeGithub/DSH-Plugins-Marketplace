@@ -1,0 +1,34 @@
+{
+  "generated_at": "2026-12-12T09:44:03.250Z",
+  "count": 4,
+  "items": [
+    {
+      "full_name": "angel291592/dsh-submodel",
+      "previous": "tool",
+      "current": "model",
+      "desc_now": "DeepSeek Harness (DSH) plugin for subagent model routing, ordered provider failover, and task-specific specialists. 多套餐备选，按特长派活。",
+      "desc_prev": "DSH plugin: route objectively checkable work to a cheap model, keep judgment and hard problems on a strong one. 给 DSH 的按能力派活：有客观对错的执行块下放便宜模型，判断与难题留给强模型；模型按用途备注点名。"
+    },
+    {
+      "full_name": "taoziliyouchong/dsh-pdf-jump",
+      "previous": "document",
+      "current": "resource",
+      "desc_now": "在 DSH 侧栏里看本地 PDF：按页码跳、整本浏览、全文搜索、选中引用；选中文字还能在页内问答，回答基于整本手册，可以接着追问；模型也能直接搜全书、按页取原文。",
+      "desc_prev": "在 DSH 侧栏里看本地 PDF：跳到任意一页，整本连着看。"
+    },
+    {
+      "full_name": "taoziliyouchong/dsh-term-dict",
+      "previous": "web-ui",
+      "current": "tool",
+      "desc_now": "跨会话的术语字典：写一次口径，之后每个新会话第一次用到这个词就自动带上；带查、写、体检三个入口，能从对话里发现你没录过的新称谓，还能把词条与技能打包导出、在另一处导入。",
+      "desc_prev": "跨会话的术语字典：查词条、写词条、查重体检三条工具，加设置面板；某个称谓第一次出现时，把它的口径自动注入模型上下文。"
+    },
+    {
+      "full_name": "joesl3epy-cloud/dsh-pet-approval",
+      "previous": "other",
+      "current": "conversation",
+      "desc_now": "DeepSeek Harness desktop pet for one-time permission approval and manual review on macOS. | DSH 桌宠审批",
+      "desc_prev": "把 DSH 权限审批搬到 dsh-pet 桌宠上 —— 非官方 DSH 插件"
+    }
+  ]
+}
