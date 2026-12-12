@@ -43,6 +43,7 @@ import { join, dirname, basename } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { normalizeRegistryRepo as normalize } from "../lib/domain/normalize.js";
 import { hasDshPluginDeclaration, isBundlePackage } from "../lib/domain/validation.js";
+import { fetchCuratedNpmBundle } from "../lib/infra/curated-npm.js";
 import { classifyScriptHazards, classifyLifecycleHazards } from "../lib/domain/security-scan.js";
 
 const ROOT = dirname(fileURLToPath(import.meta.url));
@@ -1223,6 +1224,8 @@ async function main() {
   }
   let repos = [...merged.values()].sort((a, b) => (b.stargazers_count ?? 0) - (a.stargazers_count ?? 0));
 
+  let curatedNpmEntries = [];
+
   // 适配层（adaptor.json）：移除打错 tag 的错误条目（本体非插件等），补入真实插件条目。
   // 放在富化/分类之前，让补入条目同样获得 pkg_name / category 处理。
   if (MODE === "dsh") {
@@ -1231,10 +1234,11 @@ async function main() {
       ? adaptor.redirects.filter((r) => r && typeof r.from === "string" && r.meta && typeof r.meta.full_name === "string")
       : [];
     if (redirects.length > 0) {
-      const fromSet = new Set(redirects.map((r) => r.from));
-      repos = repos.filter((r) => !fromSet.has(r.full_name));
+      curatedNpmEntries = redirects.filter((r) => typeof r.npmPackage === "string");
+      const fromSet = new Set(redirects.map((r) => r.from.toLowerCase()));
+      repos = repos.filter((r) => !fromSet.has(r.full_name.toLowerCase()));
       for (const r of redirects) {
-        if (!repos.some((x) => x.full_name === r.meta.full_name)) {
+        if (!repos.some((x) => x.full_name.toLowerCase() === r.meta.full_name.toLowerCase())) {
           repos.push({ ...r.meta, registry_seen_at: new Date().toISOString() });
         }
         log(`适配层：${r.from} → ${r.meta.full_name}`);
@@ -1364,11 +1368,17 @@ async function main() {
     }
   }
 
+  // npm 独立分发的 bundle 不继承仓库根清单的版本、安装结论或风险徽章。
+  // 每次从 npm 官方核实同一个源；失败时保留单卡，但不宣称可安装。
+  if (MODE === "dsh") await enrichCuratedNpmRepos(repos, curatedNpmEntries);
+
   // dsh 模式：pkg_name 冲突消解——同名 npm 包在 node_modules 安装目标互斥，
   // 索引并列会误导（如 dsh-archive-viewer 的 keepermttl/csiroqa 两个仓库）。
   // skills 模式不进 node_modules，同名包不冲突，不去重。
   if (MODE === "dsh") {
-    const { repos: deduped, dropped: droppedRepos } = dedupeByPkgName(repos);
+    const curatedOwners = new Map(curatedNpmEntries.map((entry) => [entry.npmPackage, entry.to]));
+    const { repos: deduped, dropped: droppedRepos } = dedupeByPkgName(repos.filter((repo) =>
+      !curatedOwners.has(repo.pkg_name) || curatedOwners.get(repo.pkg_name) === repo.full_name));
     if (droppedRepos.length > 0) {
       for (const fullName of droppedRepos) {
         log(`pkg_name 冲突：隐藏低 Star 条目 ${fullName}（同名 npm 包只能安装一个，请原作者改名）`);
@@ -1407,7 +1417,7 @@ async function main() {
       for (const repo of repos) {
         if (verificationMap.has(String(repo.full_name ?? "").toLowerCase())) stamped++;
       }
-      applyVerification(repos, verificationMap);
+      applyVerification(repos.filter((repo) => !curatedNpmEntries.some((entry) => entry.to === repo.full_name)), verificationMap);
       log(`验证徽章盖章完成：${stamped}/${repos.length} 个仓库（${VERIFY_SOURCE.repo}）`);
     }
   }
@@ -1421,7 +1431,7 @@ async function main() {
       for (const repo of repos) {
         if (disclosureMap.has(String(repo.full_name ?? "").toLowerCase())) stamped++;
       }
-      applyDisclosure(repos, disclosureMap);
+      applyDisclosure(repos.filter((repo) => !curatedNpmEntries.some((entry) => entry.to === repo.full_name)), disclosureMap);
       log(`披露徽章盖章完成：${stamped}/${repos.length} 个仓库（${DISCLOSURE_SOURCE.repo}）`);
     }
   }
@@ -1522,6 +1532,28 @@ async function enrichPkgNames(repos, includeVersion = false) {
   };
   await Promise.all(Array.from({ length: 8 }, () => worker()));
   log(`pkg_name 富化完成：${todo.filter((r) => r.pkg_name).length}/${todo.length}${includeVersion ? `，version ${todo.filter((r) => r.version).length}` : ""}`);
+}
+
+export async function enrichCuratedNpmRepos(repos, entries, fetchBundle = fetchCuratedNpmBundle) {
+  for (const entry of entries) {
+    const row = repos.find((r) => r.full_name.toLowerCase() === entry.to.toLowerCase());
+    if (!row) continue;
+    const pkg = process.env.SKIP_ENRICH === "1" && fetchBundle === fetchCuratedNpmBundle
+      ? null : await fetchBundle(entry);
+    Object.assign(row, {
+      full_name: entry.to, name: entry.meta.name, html_url: entry.meta.html_url,
+      aliases: [entry.from], pkg_name: entry.npmPackage,
+      version: pkg?.version ?? null, npm_version: pkg?.version ?? null,
+      npm_pkg_name: pkg?.name ?? null, bundle: Boolean(pkg),
+    });
+    for (const field of ["eco_type", "risk_tier", "risk_flags", "risk_at", "verdict", "verifiedBy", "verifiedAt", "reportUrl", "schemaVersion", "waterfall", "toolsResult", "disclosure", "disclosureSchemaVersion"]) delete row[field];
+    if (Array.isArray(row.market_tags)) {
+      row.market_tags = row.market_tags.filter((tag) => tag !== "verified-install");
+    }
+    if (pkg) delete row.installable;
+    else row.installable = "manual";
+  }
+  return repos;
 }
 
 /**

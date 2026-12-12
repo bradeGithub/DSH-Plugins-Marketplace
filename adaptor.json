@@ -17,6 +17,23 @@
         "topics": ["dsh-plugin", "museai", "deepseek-harness"],
         "license": "MIT"
       }
+    },
+    {
+      "from": "officesdk/officesdk-plugin-dsh",
+      "to": "officesdk/officesdk-plugin",
+      "reason": "OfficeSDK 的 GitHub 根清单是私有工作区；DSH bundle 通过 npm 独立发布（#385）。",
+      "npmPackage": "@officesdk/officesdk-plugin-dsh",
+      "meta": {
+        "full_name": "officesdk/officesdk-plugin",
+        "name": "OfficeSDK",
+        "description": "OfficeSDK 的 DeepSeek Harness 文档插件",
+        "html_url": "https://github.com/officesdk/officesdk-plugin",
+        "default_branch": "main",
+        "topics": [
+          "dsh-plugin",
+          "office"
+        ]
+      }
     }
   ],
   "removals": [

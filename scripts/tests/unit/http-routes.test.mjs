@@ -1274,5 +1274,60 @@ for (const withEffect of [false, true]) {
   }
 }
 
+// Exercise the market HTTP endpoints without loading any third-party package.
+{
+  const { deps, registered } = makeDeps();
+  const curated = { to: "officesdk/officesdk-plugin", from: "officesdk/officesdk-plugin-dsh", npmPackage: "@officesdk/officesdk-plugin-dsh" };
+  const calls = [];
+  deps.helpers.curatedNpmEntry = (repo) => [curated.to, curated.from].includes(repo) ? curated : null;
+  deps.helpers.fetchCuratedNpmBundle = async (entry) => {
+    calls.push(["npm", entry]);
+    return { name: entry.npmPackage, version: "1.0.6" };
+  };
+  deps.helpers.readPackageVersion = async (dir) => { calls.push(["manifest", dir]); return "1.0.5"; };
+  deps.useCases.prepareInstall = async () => { throw new Error("must not clone the monorepo"); };
+  deps.useCases.installCli = async (args) => {
+    calls.push(["install", args.repo, args.cacheDir, args.curatedEntry]);
+    return { status: "done", repo: args.repo, log: [] };
+  };
+  deps.useCases.uninstall = async ({ repo }) => { calls.push(["uninstall", repo]); return { status: "done" }; };
+  registerRoutes(deps);
+  for (const path of ["/api/marketplace/install", "/api/marketplace/check-update", "/api/marketplace/uninstall"]) {
+    const res = makeResponse();
+    await registered.find((item) => item.path === path).handler({
+      method: "POST", url: path,
+      body: { repo: curated.from, npmPackage: "@other/untrusted", answers: { __confirm_cli__: "continue" } },
+    }, res);
+    check(`OfficeSDK alias via ${path}`, res.value.status, "done");
+    if (path.endsWith("check-update")) check("OfficeSDK manual update checks the same npm source", res.value.latestVersion, "1.0.6");
+  }
+  check("OfficeSDK legacy alias routes to canonical npm target", calls, [
+    ["install", curated.to, null, curated],
+    ["manifest", join("/dsh/profiles/web/node_modules", "@officesdk", "officesdk-plugin-dsh")],
+    ["npm", curated],
+    ["uninstall", curated.to],
+  ]);
+}
+
+
+{
+  const { deps, registered } = makeDeps();
+  const curated = { to: "example/curated", npmPackage: "@example/curated" };
+  deps.helpers.curatedNpmEntry = () => curated;
+  // A registered route with no curated metadata adapter must not use
+  // the generic npm lookup as a fallback for a curated bundle.
+  delete deps.helpers.fetchCuratedNpmBundle;
+  deps.helpers.fetchNpmLatest = async () => { throw new Error("unexpected generic npm lookup"); };
+  deps.helpers.readPackageVersion = async () => "1.0.5";
+  registerRoutes(deps);
+  const path = "/api/marketplace/check-update";
+  const res = makeResponse();
+  await registered.find((item) => item.path === path).handler({
+    method: "POST", url: path, body: { repo: curated.to },
+  }, res);
+  check("curated update without metadata adapter reports unavailable", [res.status, res.value.installedVersion, res.value.latestVersion, res.value.updateAvailable, res.value.error],
+    [200, "1.0.5", null, false, "checkUpdateNpmFail"]);
+}
+
 console.log(`\n${pass} passed, ${fail} failed`);
 process.exit(fail === 0 ? 0 : 1);
