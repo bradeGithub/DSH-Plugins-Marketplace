@@ -1,34 +1,48 @@
 {
-  "generated_at": "2026-12-12T09:44:03.250Z",
-  "count": 4,
+  "generated_at": "2026-12-12T21:25:48.647Z",
+  "count": 6,
   "items": [
     {
-      "full_name": "angel291592/dsh-submodel",
+      "full_name": "LittleChenLiya/teamlead",
+      "previous": "memory",
+      "current": "coding",
+      "desc_now": "Team lead for Claude Code, Codex and OpenCode: one goal becomes parallel task lines, verified artifacts, resumable runs and one merged report. CLI + MCP server + DSH plugin.",
+      "desc_prev": "DeepSeek Harness plugin: one goal becomes parallel task lines across sessions. Progress, artifacts and the merged report stay in one conversation, and a run resumes after the host restarts. 给一句目标，拆成并行的任务线，最后汇总成一份结果。"
+    },
+    {
+      "full_name": "taoziliyouchong/dsh-plc-decode",
       "previous": "tool",
-      "current": "model",
-      "desc_now": "DeepSeek Harness (DSH) plugin for subagent model routing, ordered provider failover, and task-specific specialists. 多套餐备选，按特长派活。",
-      "desc_prev": "DSH plugin: route objectively checkable work to a cheap model, keep judgment and hard problems on a strong one. 给 DSH 的按能力派活：有客观对错的执行块下放便宜模型，判断与难题留给强模型；模型按用途备注点名。"
+      "current": "coding",
+      "desc_now": "在 DSH 里读工控工程文件：PLC（CoDeSys、台达、西门子 SMART）与触摸屏（西门子 WinCC flexible SMART、繁易 FStudio、欧姆龙 NB、昆仑通态 MCGS、威纶通 EasyBuilder Pro、台达 DIAScreen）里的程序、画面、控件、变量与地址，读成能查的报告与表；解出来的程序还能在侧栏按块速览；改 .project 也给规范、参考实现与改后体检，并能用本机编辑器写正文、验能不能打开。",
+      "desc_prev": "在 DSH 里读工控工程文件：PLC（CoDeSys、台达、西门子 SMART）与触摸屏（西门子 WinCC flexible SMART、繁易 FStudio、欧姆龙 NB、昆仑通态 MCGS、威纶通 EasyBuilder Pro、台达 DIAScreen）里的程序、画面、控件、变量与地址，读成能查的报告与表；解出来的程序还能在侧栏按块速览。"
     },
     {
-      "full_name": "taoziliyouchong/dsh-pdf-jump",
-      "previous": "document",
-      "current": "resource",
-      "desc_now": "在 DSH 侧栏里看本地 PDF：按页码跳、整本浏览、全文搜索、选中引用；选中文字还能在页内问答，回答基于整本手册，可以接着追问；模型也能直接搜全书、按页取原文。",
-      "desc_prev": "在 DSH 侧栏里看本地 PDF：跳到任意一页，整本连着看。"
+      "full_name": "Stijnus/dsh-workspace-studio",
+      "previous": "conversation",
+      "current": "web-ui",
+      "desc_now": "Organize the DeepSeek Harness sidebar: collapsible workspace sections, an AI organizer, conversation moves, bulk organize and conversation delete.",
+      "desc_prev": "Move and organize DeepSeek Harness conversations across workspaces. Copies history to the target workspace and archives the original."
     },
     {
-      "full_name": "taoziliyouchong/dsh-term-dict",
+      "full_name": "Blacstar7/dsh-fps-workbench",
+      "previous": "tool",
+      "current": "web-ui",
+      "desc_now": "Review Markdown drafts in DeepSeek Harness. Send comments with the selected text, play audio and video in the sidebar, and see which files changed.",
+      "desc_prev": "A DeepSeek Harness workspace for tool progress and session outputs."
+    },
+    {
+      "full_name": "swrabbit/dsh-keeper",
       "previous": "web-ui",
-      "current": "tool",
-      "desc_now": "跨会话的术语字典：写一次口径，之后每个新会话第一次用到这个词就自动带上；带查、写、体检三个入口，能从对话里发现你没录过的新称谓，还能把词条与技能打包导出、在另一处导入。",
-      "desc_prev": "跨会话的术语字典：查词条、写词条、查重体检三条工具，加设置面板；某个称谓第一次出现时，把它的口径自动注入模型上下文。"
+      "current": "notify",
+      "desc_now": "DSH 管家（DSH Keeper）是一个 DSH 插件：集中管理工作区会话与对话搜索、归档/回收站、自动整理、统计与合并导出、插件更新、桌面通知与备份恢复。",
+      "desc_prev": "DSH 管家是一个带左侧栏入口的 DSH 插件。它把散落在 DSH 各处的事情收进一个管理页： 按工作区查看和清理会话、查看插件与侧栏入口、管理删除后的回收站，以及设置任务完成、 失败或等待操作时的横幅和提示音。"
     },
     {
-      "full_name": "joesl3epy-cloud/dsh-pet-approval",
-      "previous": "other",
-      "current": "conversation",
-      "desc_now": "DeepSeek Harness desktop pet for one-time permission approval and manual review on macOS. | DSH 桌宠审批",
-      "desc_prev": "把 DSH 权限审批搬到 dsh-pet 桌宠上 —— 非官方 DSH 插件"
+      "full_name": "CryingCamel/Pixel-Companion",
+      "previous": "conversation",
+      "current": "tool",
+      "desc_now": "Pixel companions living above the composer for Google Antigravity, Codex Desktop, DeepSeek Harness, and OpenCode Rune (GPL-3.0)",
+      "desc_prev": "Pixel companions living above the composer for Google Antigravity, Codex Desktop, and DeepSeek Harness (GPL-3.0)"
     }
   ]
 }
