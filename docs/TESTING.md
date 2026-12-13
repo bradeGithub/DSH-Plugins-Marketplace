@@ -306,6 +306,7 @@ node scripts/tests/frontend-e2e.mjs
 
 - `scripts/tests/integration/runtime-closure.test.mjs` 在导入入口前设置临时 `DSH_HOME`，通过真实 `apply()` 路由接线与确定性 fixture 验证 list/Skills、skill/preset/plugin 类型识别、三类安装卸载、installed 标注、lifecycle 确认链、重复等待复用缓存和 profile 隔离；当前 **38/38**。
 - `scripts/tests/e2e/real-dsh.e2e.mjs` 启动真实 `dsh --profile web --no-open`，使用专用端口、临时 profile、临时 `DSH_HOME` 和本地 git fixture 的 `GIT_CONFIG_GLOBAL` URL rewrite，通过真实 HTTP 验证 list、Skills、skill 安装→卸载、lifecycle cancel、profile 标注/fingerprint 切换与非法 profile；并对 list/skills/profile/install/uninstall 的真实响应做契约形状断言（`inspectMarketplacePayload`），封住「browser mock 掩盖真实输出漂移」的缺口；当前 **20/20**。
+- CI 宿主工具由 `scripts/tests/host-tools/package.json` 定义，安装在独立临时目录。旧版 DSH 的 `agent-presets` 需要 `entryListSchema`，因此用 npm overrides 固定 Cordis Include 1.1.0；更新宿主时应重验真实 E2E。/ CI installs the host tools in an isolated temporary directory. An npm override keeps Cordis Include at 1.1.0 because the legacy DSH agent-presets needs `entryListSchema`; rerun real-host E2E when upgrading DSH.
 - 真实宿主测试只回收测试创建的进程树和临时目录；不把用户 profile、`installed.json`、patch、真实 `node_modules` 或 `drift-report.json` 当作清理对象。三类安装的完整确定性结果仍由 integration 契约负责，避免复制安装实现。
 
 ### workspace 吞依赖陷阱（issue #146/#147/#168 同源根因）
