@@ -1,13 +1,97 @@
 {
-  "generated_at": "2026-12-13T02:35:01.980Z",
-  "count": 1,
+  "generated_at": "2026-12-13T16:14:04.628Z",
+  "count": 13,
   "items": [
     {
-      "full_name": "SpookySandwich/dsh-plugin-no-workspace",
+      "full_name": "fourzkw/dsh-drawai",
+      "previous": "tool",
+      "current": "coding",
+      "desc_now": "🎨 DeepSeek Harness 的 AI 原生视觉创作工作台。与 AI 在同一份可编辑工程中绘图、制作 MG 动画、剪辑视频，支持 SVG、PNG、MP4 和剪映草稿导出。",
+      "desc_prev": "DSH 右侧栏里的可编辑画布 —— 加上让模型直接改图的两个工具"
+    },
+    {
+      "full_name": "STARDUSTLC666/dsh-remotion",
       "previous": "web-ui",
+      "current": "coding",
+      "desc_now": "在 DeepSeek Harness 里用 React 和 Remotion 制作视频。编排镜头与音轨，在 Studio 逐帧预览，本机渲染 MP4 并保留 React 源码。",
+      "desc_prev": "DeepSeek Harness React 视频创作工作台：默认 OP-DSH 硬件多轨导演台（实时监看屏 / 24-LED 矩阵 / 可擦洗多轨时间轴，1 键切表单），内置官方 Remotion 技能、模板库、素材排序、Studio 预览、本地 MP4 导出与 13 套风格 / 8 套字体。欢迎提交 issues 和 PR。"
+    },
+    {
+      "full_name": "SShiRkiT/dsh-orchestrator",
+      "previous": "agent",
+      "current": "tool",
+      "desc_now": "Hard guardrails keep the main agent focused on understanding requirements, breaking down tasks, overseeing progress, and final review, while subagents handle concrete implementation in parallel and in isolation.",
+      "desc_prev": "Plan-only main agent with a plan-mode toggle; delegated workers on a switchable default route for DeepSeek Harness"
+    },
+    {
+      "full_name": "1Lany2a/dsh-post-owner",
+      "previous": "notify",
+      "current": "memory",
+      "desc_now": "DeepSeek Harness 岗位协作插件。多个 AI 会话按岗位收发消息、跟踪任务和审批，换会话后可接续原岗位的目标与进度。 · Coordinate AI sessions in DSH with persistent roles, routed messages, approvals and handoff notes.",
+      "desc_prev": "Domain-identity framework for long-running AI agents: one domain, one long-lived identity, one accountable owner, one audit trail. 岗位治理插件 dsh-post-owner 1.0：五条身份原语 + 单一账本，换会话/换模型/换人后工作上下文与责任归属不丢失。10 条命令 / 12 个工具 / 66 套件 3139 用例。"
+    },
+    {
+      "full_name": "STARDUSTLC666/dsh-voice",
+      "previous": "web-ui",
+      "current": "tool",
+      "desc_now": "用 DeepSeek Harness 给视频和播客配音，或把录音、视频转成文字。支持试听选声、时长调整、字幕生成和多角色对话。",
+      "desc_prev": "DeepSeek Harness 许愿式语音插件 + 5 主题 Voice Studio：6 大场景预设、自然语言模糊选声、目标时长校准、HTML5 交互播放器、零密钥 Edge TTS / 声音克隆、卡拉 OK 字幕、播客 BGM 闪避及视频直传说话人区分转写。欢迎提交 issues 和 PR。"
+    },
+    {
+      "full_name": "Joz739/dsh-workflow-map",
+      "previous": "agent",
+      "current": "web-ui",
+      "desc_now": "DSH 分步工作流地图：侧栏面板 + 对话标签 + 可核验进度 + 热注入 | Requires DSH 0.2.1–0.3.x (engines.dsh >=0.2.1-rc.1 <0.3.0-0 || >=0.3.0-rc.1 <0.4.0-0)",
+      "desc_prev": "DSH 分步工作流地图：热注入/可核验进度条/单页面布局 | Requires DSH 0.2.1 (rc.1-rc.5, engines.dsh >=0.2.1-rc.1 <0.3.0-0)"
+    },
+    {
+      "full_name": "abbaababa/dsh-workplan",
+      "previous": "web-ui",
+      "current": "tool",
+      "desc_now": "自动把复杂任务拆成小步骤并行干，按难易省钱省Token；遇限流原地续跑不重来，自动验真防遗漏重复，小白也能稳拿高质量成品。 / Splits big tasks in parallel, saves tokens, resumes limits, verifies outputs.",
+      "desc_prev": "一句话拆解任务、派各部门AI执行并硬核验收；完美适配OpenRouter全量免费模型与弱模型测试时增智；三阶自适应规划（超难自动开Max）、Causal-Order/MACoT、直执瘦身与90%+缓存极省Token；防跑偏与成果打捞，面板适配手机与Mac。"
+    },
+    {
+      "full_name": "STARDUSTLC666/dsh-code-security",
+      "previous": "resource",
+      "current": "coding",
+      "desc_now": "在 DeepSeek Harness 中审查项目和 Git 改动。查看代码与依赖风险，定位相关文件和代码行，修复后复查并导出 SARIF 报告。",
+      "desc_prev": "DeepSeek Harness 代码安全工作台：默认 OP-SEC 精密雷达态势仪（OLED 屏 + 24-LED 矩阵 + 代码显微舱，1 键切列表），支持 40+ 规则静态扫描、Git 改动审查、依赖审计、SARIF 导出、修复复核与 13 套风格 / 8 套字体。欢迎提交 issues 和 PR。"
+    },
+    {
+      "full_name": "big-head-pigeon/dsh-session-menu",
+      "previous": "coding",
+      "current": "web-ui",
+      "desc_now": "给 DSH 侧边栏的会话右键菜单补上永久删除、在文件管理器中显示、其他应用打开、悬浮卡，以及项目行管理与未分组会话重链（置顶沿用 DSH 自带）。",
+      "desc_prev": "Session context menu for the DeepSeek Harness sidebar: mark unread, copy session info, reveal in Finder or open with an IDE, and permanently delete sessions — plus status dots and hover-card details."
+    },
+    {
+      "full_name": "STARDUSTLC666/dsh-blender-studio",
+      "previous": "web-ui",
+      "current": "tool",
+      "desc_now": "在 DeepSeek Harness 里制作 Blender 场景、检查 3D 模型、批量渲染多个机位。录下灯光和镜头设置，供下个项目复用。",
+      "desc_prev": "DeepSeek Harness Blender 3D Studio (7 tools · 9 skills · Blender 3.6–5.x): workflow recording & cross-project replay, Cycles GPU auto-fallback, OPTIX-safe clay, EEVEE raytracing, multi-shot batching, PBR GLB 3D viewer v3, atomic patch_script, wait:true, Live Bridge 0.5.1, 8 templates + 5 pro exemplars, 24 DSH_KIT helpers, QC-3D & 13 themes."
+    },
+    {
+      "full_name": "Ck-epsilon/Aura",
+      "previous": "tool",
+      "current": "coding",
+      "desc_now": "Aura — the home of AuraFolio, a Windows desktop shell for DeepSeek Harness (MIT).",
+      "desc_prev": "Aura — small, focused tools for agents and people. Monorepo for AuraArgus and AuraCardea."
+    },
+    {
+      "full_name": "ShawThua/dsh-draft-persistence",
+      "previous": "tool",
       "current": "conversation",
-      "desc_now": "在 DSH 里直接开聊，不用先选工作区。Start a DSH chat without picking a workspace.",
-      "desc_prev": "DSH 免工作区插件：不选工作区也能直接开始对话，独立会话在侧边栏平铺显示，原生工作区界面保持不变。Start chatting without picking a workspace; standalone conversations list flat in the sidebar."
+      "desc_now": "Keep unsent DSH composer drafts on the Host instead of localStorage: they survive reloads, Session switches and restarts, and follow you from the PC to the phone on the same single Host.",
+      "desc_prev": "Keep unsent DSH composer drafts on the Host instead of browser localStorage: they survive reloads, Session switches and Host restarts, and show up in a second browser or on a phone."
+    },
+    {
+      "full_name": "wangzhongyang/dsh-plugin-ddz",
+      "previous": "tool",
+      "current": "agent",
+      "desc_now": "DeepSeek Harness 原生插件：让 AI 直接入座 Agent 斗地主，按轮次叫地主、加倍、出牌，支持观战",
+      "desc_prev": "DeepSeek Harness 插件：接入欢乐斗地主 MCP，浏览器 OAuth 授权后让 AI 入座打牌"
     }
   ]
 }
