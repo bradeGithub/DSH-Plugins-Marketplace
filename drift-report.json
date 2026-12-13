@@ -1,48 +1,13 @@
 {
-  "generated_at": "2026-12-12T21:25:48.647Z",
-  "count": 6,
+  "generated_at": "2026-12-13T02:35:01.980Z",
+  "count": 1,
   "items": [
     {
-      "full_name": "LittleChenLiya/teamlead",
-      "previous": "memory",
-      "current": "coding",
-      "desc_now": "Team lead for Claude Code, Codex and OpenCode: one goal becomes parallel task lines, verified artifacts, resumable runs and one merged report. CLI + MCP server + DSH plugin.",
-      "desc_prev": "DeepSeek Harness plugin: one goal becomes parallel task lines across sessions. Progress, artifacts and the merged report stay in one conversation, and a run resumes after the host restarts. 给一句目标，拆成并行的任务线，最后汇总成一份结果。"
-    },
-    {
-      "full_name": "taoziliyouchong/dsh-plc-decode",
-      "previous": "tool",
-      "current": "coding",
-      "desc_now": "在 DSH 里读工控工程文件：PLC（CoDeSys、台达、西门子 SMART）与触摸屏（西门子 WinCC flexible SMART、繁易 FStudio、欧姆龙 NB、昆仑通态 MCGS、威纶通 EasyBuilder Pro、台达 DIAScreen）里的程序、画面、控件、变量与地址，读成能查的报告与表；解出来的程序还能在侧栏按块速览；改 .project 也给规范、参考实现与改后体检，并能用本机编辑器写正文、验能不能打开。",
-      "desc_prev": "在 DSH 里读工控工程文件：PLC（CoDeSys、台达、西门子 SMART）与触摸屏（西门子 WinCC flexible SMART、繁易 FStudio、欧姆龙 NB、昆仑通态 MCGS、威纶通 EasyBuilder Pro、台达 DIAScreen）里的程序、画面、控件、变量与地址，读成能查的报告与表；解出来的程序还能在侧栏按块速览。"
-    },
-    {
-      "full_name": "Stijnus/dsh-workspace-studio",
-      "previous": "conversation",
-      "current": "web-ui",
-      "desc_now": "Organize the DeepSeek Harness sidebar: collapsible workspace sections, an AI organizer, conversation moves, bulk organize and conversation delete.",
-      "desc_prev": "Move and organize DeepSeek Harness conversations across workspaces. Copies history to the target workspace and archives the original."
-    },
-    {
-      "full_name": "Blacstar7/dsh-fps-workbench",
-      "previous": "tool",
-      "current": "web-ui",
-      "desc_now": "Review Markdown drafts in DeepSeek Harness. Send comments with the selected text, play audio and video in the sidebar, and see which files changed.",
-      "desc_prev": "A DeepSeek Harness workspace for tool progress and session outputs."
-    },
-    {
-      "full_name": "swrabbit/dsh-keeper",
+      "full_name": "SpookySandwich/dsh-plugin-no-workspace",
       "previous": "web-ui",
-      "current": "notify",
-      "desc_now": "DSH 管家（DSH Keeper）是一个 DSH 插件：集中管理工作区会话与对话搜索、归档/回收站、自动整理、统计与合并导出、插件更新、桌面通知与备份恢复。",
-      "desc_prev": "DSH 管家是一个带左侧栏入口的 DSH 插件。它把散落在 DSH 各处的事情收进一个管理页： 按工作区查看和清理会话、查看插件与侧栏入口、管理删除后的回收站，以及设置任务完成、 失败或等待操作时的横幅和提示音。"
-    },
-    {
-      "full_name": "CryingCamel/Pixel-Companion",
-      "previous": "conversation",
-      "current": "tool",
-      "desc_now": "Pixel companions living above the composer for Google Antigravity, Codex Desktop, DeepSeek Harness, and OpenCode Rune (GPL-3.0)",
-      "desc_prev": "Pixel companions living above the composer for Google Antigravity, Codex Desktop, and DeepSeek Harness (GPL-3.0)"
+      "current": "conversation",
+      "desc_now": "在 DSH 里直接开聊，不用先选工作区。Start a DSH chat without picking a workspace.",
+      "desc_prev": "DSH 免工作区插件：不选工作区也能直接开始对话，独立会话在侧边栏平铺显示，原生工作区界面保持不变。Start chatting without picking a workspace; standalone conversations list flat in the sidebar."
     }
   ]
 }
