@@ -67,7 +67,7 @@
 
 | 门 | 触发条件 | 前端选项 | 放行条件 | 拒绝后果 |
 |---|---|---|---|---|
-| `__confirm_cli__` | README 给出 CLI 安装命令且 target 过 `isCliInstallTarget` 白名单 | `continue` / `cancel` | `=== "continue"` | **不中止安装**——跳过 CLI 代执行，回退常规市场安装流程 |
+| `__confirm_cli__` | ① README 给出 CLI 安装命令且 target 过 `isCliInstallTarget` 白名单；② adaptor 里带 `npmPackage` 的条目（curated，如 OfficeSDK）——不克隆仓库，先从 `registry.npmjs.org/<pkg>/latest` 核实（固定 URL、`redirect: "error"`、包名/非 private/semver/bundle 声明/仓库身份全部相符），再以 `name@version` 过同一白名单 | `continue` / `cancel` | `=== "continue"` | ① **不中止安装**——跳过 CLI 代执行，回退常规市场安装流程；② `aborted`——curated 没有自带复制路径可回退，且核实失败一律不装（不回退 GitHub 根目录） |
 | `__confirm_secrets__` | 克隆仓库检出**硬编码 secrets**（`scanCacheSecrets`，命中文件/行号/类型） | `continue` / `cancel` | 非 `cancel` | `cancel` → 清理克隆缓存 + `aborted` |
 | `__confirm_vulns__` | 依赖审计检出漏洞（`scanCacheVulnerabilities`，展示前 10 条） | `continue` / `cancel` | 非 `cancel` | `cancel` → 清理克隆缓存 + `aborted` |
 | `__confirm_bundle__` | `type === "bundle"`（bundle 注册会写 profile dependencies 并执行 pnpm install，生命周期脚本是否运行不确定，故同级显式确认） | `allow` / `deny` | 非 `deny` | `deny` → 清理克隆缓存 + `aborted` |
