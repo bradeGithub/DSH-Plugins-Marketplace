@@ -367,6 +367,21 @@ globalThis.fetch = () => Promise.reject(new Error("integration test: real networ
   check("分类 缺少命令行程序 git", lib.classifyInstallFailure("spawn git ENOENT", "zh").includes("PATH"), true);
   check("分类 缺少命令行程序 pwsh en", lib.classifyInstallFailure("spawn pwsh ENOENT", "en").includes("PATH"), true);
   check("分类 key command-missing", lib.classifyInstallFailureKind("spawn git ENOENT"), "command-missing");
+  // 安装反馈 #392：cmd 的中文报错可能解码成乱码；仍应定位缺 pnpm，而非缺包。
+  const pnpmMissingReports = [
+    "spawn pnpm ENOENT",
+    "/bin/sh: 1: pnpm: not found",
+    "'pnpm' is not recognized as an internal or external command",
+    "'pnpm' 不是内部或外部命令，也不是可运行的程序",
+    "'pnpm' ��ǲ����ⲿ����"
+  ];
+  for (const report of pnpmMissingReports) {
+    const wrapped = "pnpm output:\n" + report;
+    check("分类缺 pnpm: " + report, lib.classifyInstallFailureKind(wrapped), "command-missing");
+    check("缺 pnpm 的中文提示区分桌面与 CLI", /插件 → 添加插件.*PATH/.test(lib.classifyInstallFailure(wrapped, "zh")), true);
+  }
+  check("缺 pnpm 的英文提示区分桌面与 CLI", /Plugins → Add plugin.*PATH/.test(lib.classifyInstallFailure("spawn pnpm ENOENT", "en")), true);
+  check("pnpm 的 registry 404 不归类为缺 pnpm", lib.classifyInstallFailureKind("ERR_PNPM_FETCH_404: 404 Not Found"), "version-missing");
   // issue #21：git clone 网络失败（`Command failed: git clone ... unable to access ... Couldn't connect`）
   // 必须命中网络类而非笼统的「构建/包管理命令失败」
   check("分类 git clone 网络", lib.classifyInstallFailure("Command failed: git clone --depth 1 https://github.com/a/b.git\nfatal: unable to access 'https://github.com/a/b.git/': Failed to connect to github.com port 443: Couldn't connect to server").includes("网络"), true);

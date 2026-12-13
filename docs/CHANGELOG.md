@@ -24,6 +24,10 @@
 
 ## 未发布 / Unreleased（安全加固批次 / Security hardening batch）
 
+- **区分缺少 pnpm 与 npm 缺包（#392 / #383）**：安装日志指出缺少 pnpm 时，桌面端引导使用宿主插件面板，独立 Web / CLI 引导检查 PATH。/ Distinguish a missing pnpm executable from a missing registry package; direct Desktop users to the host plugin panel and standalone Web/CLI users to their PATH.
+
+- **OfficeSDK 索引与安装修复（#385）**：市场只保留一张 OfficeSDK 卡片，旧仓库可用于搜索及识别同包安装记录。版本与安装都使用已核实的 npm 组合包，桌面端交给 DSH 内置插件管理器，不因宿主拒绝而改走复制路径。/ OfficeSDK now gets one marketplace card. The former repo remains searchable and recognized for existing installations of the same package. Version checks and installation use the verified npm bundle; on Desktop the host owns installation and a host rejection is never bypassed.
+
 - **release 信任根重建（2026-10-08，re-root）**：原两把发布 key（`release-lu` / `release-lu-backup`）的私钥丢失且无备份，无任何已信 key 可签署补发——正常规程（「新增 key 的生效点恒为已信 key 签名的 release」，见 RELEASE.md §2.1）此时不可自解，故由维护者**显式破例**直接新增 `release-wu` 到 `ALLOWED_SIGNERS`（附于 `lib/allowed-signers.js` 的说明注释中）。后果如实记录：已安装旧 bundle 的客户端内置的是旧信任根常量（不采信远端同名文件），因此不采信 `release-wu` 签署的 release，需一次手动更新（或 `DSH_MARKETPLACE_UPDATE_EXTRA_SIGNERS` 追加该公钥行）后才回到自动更新链 / the release trust root is re-rooted: both original release keys were lost without backup, so no already-trusted key could sign a delegated change and the maintainer deliberately made an explicit exception to the "a new key only takes effect from a release signed by a trusted key" rule by adding `release-wu` directly. Installs carrying the old compiled-in trust root will not accept releases signed by it until one manual update (or `DSH_MARKETPLACE_UPDATE_EXTRA_SIGNERS`)
 
 集中安全审计落地：安装管线注入面收口、consent 确认门补全、HTTP 边界加固、WebDAV SSRF 封堵、自更新完整性锚（签名 tag 验证）与发布侧硬门控。/ A concentrated security-audit batch: install-pipeline injection surfaces closed, consent gates completed, HTTP boundary hardening, WebDAV SSRF closed, a self-update integrity anchor (signed-tag verification), and release-side hard gates.

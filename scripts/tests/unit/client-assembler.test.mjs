@@ -38,7 +38,7 @@ assert.equal(checkClientBundle().ok, true);
 assert.match(bundle, /"dsh-plugin-marketplace: dictionaries"/);
 assert.match(bundle, /"dsh-plugin-marketplace: styles"/);
 assert.match(bundle, /"dsh-plugin-marketplace: locale subscription"/);
-assert.equal(sha256(assembled), "9ed5663b19393124a8eeffc49cc2ab7030a51bb09b289fb001c5daf506fde864");
+assert.equal(sha256(assembled), "23188ba3b88008a0cc1a6dba8ee7678c450a679a6d0aa5bb71ba674ad0d8ada6");
 assert.equal(sha256(assembleClient()), sha256(assembled));
 assert.equal(SOURCE_DIR, join(ROOT, "lib", "client-src"));
 

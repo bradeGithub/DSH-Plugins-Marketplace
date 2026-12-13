@@ -1,8 +1,8 @@
 // 冒烟测试：验证安全加固与纯函数修复（R1 Host 白名单 / R2 env 最小化 / n3 版本比较等）。
 // 运行：node scripts/smoke-tests.mjs（CI 的 syntax check 步骤同步执行）
 import { compareVersions, isTrustedRequest, isTrustedHost, isSensitiveEnvKey, buildMinimalEnv, buildFilteredEnv, looksLikeDshPlugin } from "../lib/index.js";
-import { classifyTree, shouldInheritProbe, applyMarketTags } from "./build-registry.mjs";
-import { inject as marketInject, name as marketName } from "../lib/index.js";
+import { classifyTree, shouldInheritProbe, applyMarketTags, enrichCuratedNpmRepos } from "./build-registry.mjs";
+import { inject as marketInject, name as marketName, applyAdaptorList } from "../lib/index.js";
 import { extractSubject, validateSubject, COMMIT_TYPES, SYNTAX_CHECK_FILES, hasEmoji, parseHookConfig, LEVELS, DEFAULT_HOOK_CONFIG, loadHookConfigFromText, detectSecret } from "./hooks/validate.mjs";
 import { extractHeadings, slugify, generateToc, applyToc, tocIsValid, normalizeEol, isMain, tocInsertIndex, discoverMarkdownFiles, DEFAULT_TOC_EXCLUDES } from "./toc.mjs";
 import { fileURLToPath } from "node:url";
@@ -313,6 +313,23 @@ check("market_tags 命中 verified-install", JSON.stringify(tagged[0].market_tag
 check("market_tags 大小写不敏感", JSON.stringify(tagged[1].market_tags), JSON.stringify(["prereq"]));
 check("market_tags 未命中清旧字段", tagged[2].market_tags, undefined);
 check("market_tags 未命中不加字段", tagged[3].market_tags, undefined);
+
+// ---- #385: repository identity differs from the published DSH bundle ----
+const officeEntry = {
+  to: "officesdk/officesdk-plugin",
+  from: "officesdk/officesdk-plugin-dsh",
+  npmPackage: "@officesdk/officesdk-plugin-dsh",
+  meta: { name: "OfficeSDK", html_url: "https://github.com/officesdk/officesdk-plugin" },
+};
+const officeRows = [
+  { full_name: officeEntry.to, version: "0.0.0", installable: "non-plugin" },
+  { full_name: officeEntry.from, version: "0.0.0", installable: "non-plugin" },
+];
+await enrichCuratedNpmRepos(officeRows, [officeEntry], async () => ({ name: officeEntry.npmPackage, version: "1.0.6" }));
+check("OfficeSDK 保留主条目，版本和包名来自 npm", applyAdaptorList(officeRows)
+  .filter((r) => r.full_name.startsWith("officesdk/"))
+  .map((r) => [r.full_name, r.version, r.npm_pkg_name, r.installable]),
+[[officeEntry.to, "1.0.6", officeEntry.npmPackage, undefined]]);
 
 console.log(`\n${pass} passed, ${fail} failed`);
 process.exit(fail === 0 ? 0 : 1);
