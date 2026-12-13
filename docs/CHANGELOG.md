@@ -24,6 +24,8 @@
 
 ## 未发布 / Unreleased（安全加固批次 / Security hardening batch）
 
+- **修复 CI 真实 DSH 宿主启动失败**：CI 在独立目录安装宿主工具，将旧版 DSH 测试宿主的 Cordis Include 依赖固定为 1.1.0，保留真实 HTTP 与安装端到端测试。/ Fix real DSH startup in CI by isolating the host tools and overriding Cordis Include to 1.1.0 for the legacy test host. Real HTTP and install E2E remain enabled.
+
 - **区分缺少 pnpm 与 npm 缺包（#392 / #383）**：安装日志指出缺少 pnpm 时，桌面端引导使用宿主插件面板，独立 Web / CLI 引导检查 PATH。/ Distinguish a missing pnpm executable from a missing registry package; direct Desktop users to the host plugin panel and standalone Web/CLI users to their PATH.
 
 - **OfficeSDK 索引与安装修复（#385）**：市场只保留一张 OfficeSDK 卡片，旧仓库可用于搜索及识别同包安装记录。版本与安装都使用已核实的 npm 组合包，桌面端交给 DSH 内置插件管理器，不因宿主拒绝而改走复制路径。/ OfficeSDK now gets one marketplace card. The former repo remains searchable and recognized for existing installations of the same package. Version checks and installation use the verified npm bundle; on Desktop the host owns installation and a host rejection is never bypassed.

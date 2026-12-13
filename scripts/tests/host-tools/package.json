@@ -1,0 +1,11 @@
+{
+  "name": "dsh-marketplace-ci-host-tools",
+  "private": true,
+  "dependencies": {
+    "@deepseek-ai/dsh": "0.1.2-rc.1",
+    "pnpm": "9.15.9"
+  },
+  "overrides": {
+    "@deepseek-ai/cordis-plugin-include": "1.1.0"
+  }
+}

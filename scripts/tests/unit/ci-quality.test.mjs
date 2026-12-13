@@ -5,6 +5,9 @@ import { fileURLToPath } from "node:url";
 const ROOT = join(fileURLToPath(new URL("../../..", import.meta.url)));
 const workflowPath = join(ROOT, ".github", "workflows", "quality.yml");
 const workflow = existsSync(workflowPath) ? readFileSync(workflowPath, "utf8") : "";
+const hostToolsPath = "scripts/tests/host-tools/package.json";
+const hostTools = JSON.parse(readFileSync(join(ROOT, hostToolsPath), "utf8"));
+const bootstrap = workflow.split("      - name: Bootstrap host tools\n")[1]?.split("\n      - ")[0] ?? "";
 
 let pass = 0;
 let fail = 0;
@@ -20,8 +23,11 @@ check("quality workflow 不声明 contents write", /contents:\s*write/.test(work
 check("checkout 使用 immutable SHA", /actions\/checkout@[0-9a-f]{40}/.test(workflow), true);
 check("setup-node 使用 immutable SHA", /actions\/setup-node@[0-9a-f]{40}/.test(workflow), true);
 check("upload-artifact 使用 immutable SHA", /actions\/upload-artifact@[0-9a-f]{40}/.test(workflow), true);
-check("CI bootstrap 固定 pnpm 版本", /pnpm@9\.15\.9/.test(workflow), true);
-check("CI bootstrap 固定 DSH 版本", /@deepseek-ai\/dsh@0\.1\.2-rc\.1/.test(workflow), true);
+check("CI bootstrap 使用宿主工具配置", bootstrap.includes(`cp ${hostToolsPath} "$tools_dir/package.json"`), true);
+check("CI bootstrap 在独立目录安装并使用宿主工具", bootstrap.includes('tools_dir="$RUNNER_TEMP/dsh-marketplace-host-tools"') && bootstrap.includes('npm install --prefix "$tools_dir"') && bootstrap.includes('echo "$tools_dir/node_modules/.bin" >> "$GITHUB_PATH"'), true);
+check("CI bootstrap 固定 pnpm 版本", hostTools.dependencies?.pnpm, "9.15.9");
+check("CI bootstrap 固定 DSH 版本", hostTools.dependencies?.["@deepseek-ai/dsh"], "0.1.2-rc.1");
+check("CI bootstrap 固定兼容的 Cordis Include", hostTools.overrides?.["@deepseek-ai/cordis-plugin-include"], "1.1.0");
 check("CI 执行严格 Node E2E", /--only=e2e/.test(workflow) && /DSH_REQUIRE_E2E: "1"/.test(workflow), true);
 check("CI 安装锁定 browser 依赖", /working-directory: scripts\/tests\/browser/.test(workflow) && /npm ci/.test(workflow), true);
 check("CI 安装 Playwright Chromium", /playwright install --with-deps chromium/.test(workflow), true);

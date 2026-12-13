@@ -26,7 +26,14 @@ jobs:
           node-version: 24
 
       - name: Bootstrap host tools
-        run: npm install --global pnpm@9.15.9 @deepseek-ai/dsh@0.1.2-rc.1
+        # 旧 DSH 的 agent-presets 依赖 entryListSchema；include 1.2.0 移除了该导出。
+        # 在独立项目安装，让 npm overrides 约束宿主的实际依赖树。
+        run: |
+          tools_dir="$RUNNER_TEMP/dsh-marketplace-host-tools"
+          mkdir -p "$tools_dir"
+          cp scripts/tests/host-tools/package.json "$tools_dir/package.json"
+          npm install --prefix "$tools_dir" --no-audit --no-fund
+          echo "$tools_dir/node_modules/.bin" >> "$GITHUB_PATH"
 
       - name: Syntax checks
         run: node scripts/hooks/check.mjs --only=syntax
