@@ -1,41 +1,34 @@
 {
-  "generated_at": "2026-12-13T21:27:19.984Z",
-  "count": 5,
+  "generated_at": "2026-12-14T06:51:50.302Z",
+  "count": 4,
   "items": [
     {
-      "full_name": "hulibuld/dsh-reading",
-      "previous": "other",
-      "current": "memory",
-      "desc_now": "在对话工具里读书：导入 EPUB / MOBI / AZW3 / TXT / PDF，分页阅读、目录、进度、五色划线、笔记与书签。",
-      "desc_prev": "由 DSH 上传：dsh-Reading"
+      "full_name": "deemo0666/pallas-phone-control",
+      "previous": "agent",
+      "current": "vision",
+      "desc_now": "手机操控 · Optional on-device phone control plugin for Pallas Agent (TestFlight) — operate signed-in iPhone & iPad apps with accessibility tree, OCR, and pre-tap pixel verification.",
+      "desc_prev": "Phone Control for Pallas Agent: lets the AI operate other apps on your iPhone or iPad, set up on the device itself with no computer. 手机操控插件。"
     },
     {
-      "full_name": "hulibuld/dsh-pet-cuteness-plugin",
-      "previous": "other",
-      "current": "web-ui",
-      "desc_now": "桌面宠物鲸鱼娘的附属插件：按模型套用二次元人格、思维链中文化、台词与日记。",
-      "desc_prev": "由 DSH 上传：AI娘化插件"
+      "full_name": "WhitePlusMS/dsh-git-graph",
+      "previous": "web-ui",
+      "current": "coding",
+      "desc_now": "Git Graph for DeepSeek Harness (DSH) Web — explore commit history, review diffs, manage branches, merge, cherry-pick, push, pull and stash. DSH 原生 Git 图形化客户端，支持提交图、分支管理、多仓库切换与代码审阅。",
+      "desc_prev": "Full-featured Git Graph sidebar for DeepSeek Harness Web: commit history, diffs, file review, multi-repo switching, and branch/stash/tag operations. 专为 DSH Web 打造的侧栏 Git 图谱与版本控制插件。"
     },
     {
-      "full_name": "DevTarlow/dsh-background-swapper",
-      "previous": "other",
-      "current": "web-ui",
-      "desc_now": "A DeepSeek Harness plugin that sets a photo as the harness background.",
-      "desc_prev": "A DeepSeek Harness plugin that sets a photo as the harness background."
+      "full_name": "wanghaoxin659/claude-desktop-pet",
+      "previous": "web-ui",
+      "current": "conversation",
+      "desc_now": "Claude-style desktop pet for macOS: 166 animations, click/idle/drag interactions, native app control, AI chat. Also a DeepSeek Harness plugin (dsh-claude-desktop-pet). 中文：Claude 风格桌宠 + DSH 插件。",
+      "desc_prev": "Claude 风格桌面宠物：自我意识、文件操作、应用启动、AI 对话（Electron）"
     },
     {
-      "full_name": "mymofo/dsh-ghd-freedownload",
-      "previous": "other",
-      "current": "tool",
-      "desc_now": "下载药丸：在 DSH 输入框上方显示 Ghost Downloader 的进度、速度与剩余时间，可换源、取消、打开文件。",
-      "desc_prev": null
-    },
-    {
-      "full_name": "mymofo/dsh-github-desk",
-      "previous": "model",
+      "full_name": "wzxyisme/dsh-ssh-broker",
+      "previous": "tool",
       "current": "resource",
-      "desc_now": "GitHub 药丸：一枚头像把本地目录通过 api.github.com 上传到仓库，不用装 Git；支持深色模式。",
-      "desc_prev": "GitHub pill for DeepSeek Harness: paste a token, pick a repo, push a local folder via api.github.com"
+      "desc_now": "DeepSeek Harness 的 SSH 设备插件，只需设置里添加一次 SSH 设备，即可在会话侧栏按需授权 AI 远程执行 SSH 命令、传输 SFTP 文件。凭据保存在本地加密凭据库，添加设备时核验主机指纹；授权只对当前会话生效，可限时、可随时撤销；文件传输默认关闭，开启后可限定远端目录，需审批并带 SHA-256 校验。",
+      "desc_prev": "DeepSeek Harness 的 SSH 设备插件，支持加密凭据库、会话级授权和可选的 SFTP 文件传输。"
     }
   ]
 }
