@@ -1,139 +1,41 @@
 {
-  "generated_at": "2026-12-14T23:00:59.306Z",
-  "count": 19,
+  "generated_at": "2026-12-15T05:35:57.964Z",
+  "count": 5,
   "items": [
     {
-      "full_name": "better-er/dsh-pause",
+      "full_name": "better-er/dsh-remote-file-system",
       "previous": "tool",
-      "current": "coding",
-      "desc_now": "「DSH·暂停」：agent 完成一轮工具交互、正要发出下一次模型请求之前暂停，保持 composer 输入框可用，人类以回车/发送放行并可携带补充文字；此暂停不打断任何在途 API 调用，模型上下文始终完整、无感知。纯插件自包含，不改 DSH 源码。",
-      "desc_prev": "「DSH·暂停」：agent 完成一轮工具交互、正要发出下一次模型请求之前暂停，保持输入框可用，人类按回车放行并可携带补充文字；不打断任何在途 API 调用。"
+      "current": "web-ui",
+      "desc_now": "「DSH·远程文件系统」：提供模型可见的远程文件工具 read_remote、write_remote、edit_remote，经 ssh 读写远程主机文件；并在 Web 右侧栏以 remote tab 预览远程文本，补上内置查看器只认本地文件的缺口。write_remote 只允许新建，绝无覆写分支；文件后端 RemoteFileSystem 不继承 FileSystem，仅借用 @deepseek-ai/dsh-fs 的类型词表与 FsError。标准可安装的 dsh host 与 client 插件。",
+      "desc_prev": "「DSH·远程文件系统」：给模型提供 read_remote、write_remote、edit_remote 三个工具，经 ssh 读写远程主机文件；write_remote 只允许新建。"
     },
     {
-      "full_name": "better-er/dsh-live-token-stats",
-      "previous": "tool",
-      "current": "coding",
-      "desc_now": "「DSH·实时 Token 统计·溺水检测」：基于 DeepSeek 官方 BPE 分词表，在 composer 下方实时渲染 token 状态带，显示流式 TPS、输出 token 与首字延迟，并对比上次 step 的估算与实际偏差；纯插件自包含，不改 DSH 源码",
-      "desc_prev": "「DSH·实时 token 统计」：基于 DeepSeek 官方 BPE 分词表，在输入框下方实时渲染 token 状态带，显示流式 TPS、输出 token 与首字延迟。"
-    },
-    {
-      "full_name": "JERRY-hub26/dsh-claude-pet",
-      "previous": "web-ui",
-      "current": "tool",
-      "desc_now": "Assign a different Claude form to each reasoning effort level - raise the effort and she grows up. Three forms (chibi, youth, adult), each with a full pose set: blink, magnifier, quill. Stays on your desktop after the window is minimised; the right-click menu holds chatter and a balance check. Graphical, touch-friendly settings.",
-      "desc_prev": "Three Claude forms (chibi, youth, adult) for the DSH web UI — each with its own blink, magnifier and quill poses, a reasoning level that can pick the form, and a desktop window that survives minimising."
-    },
-    {
-      "full_name": "TaoruiLiu19/dsh-gsv",
+      "full_name": "pengtang1024/dsh-smart-provider",
       "previous": "resource",
-      "current": "conversation",
-      "desc_now": "DeepSeek Harness（DSH）的语音插件与有声书插件：朗读回复，或把文本、Markdown、EPUB 制作成多角色有声书。支持 Edge、本地 GSV-TTS-Lite、DeepSeek 与 OpenAI 兼容语音。",
-      "desc_prev": "DSH（DeepSeek Harness）语音朗读插件：一个插件三种选择——Microsoft Edge 在线音色（20+免费音色）、DeepSeek 官方语音（海星/暗潮）、本地 GSV-TTS-Lite 克隆音色（本地离线）。支持音色市场、多说话人融合、发音词典、流式播放与自动朗读。"
-    },
-    {
-      "full_name": "better-er/dsh-peak-block",
-      "previous": "other",
       "current": "tool",
-      "desc_now": "「DSH·禁止梁文峰」：拦截官方 DeepSeek API 请求：北京时间工作日高峰时段 09:00-12:00、14:00-18:00，中国法定节假日全天谷价不拦截，自动拦截发往官方 provider `deepseek-official` 与 `deepseek-account` 的模型请求，可切换到第三方中转或预留的本机转 API 端口，未配置则阻止并把未发出的消息放回输入框；非高峰不拦、正常走官方，避开高峰双倍计价。标准可安装 dsh 插件，host 与浏览器双半身，设置经 cordis 配置文件注入。",
-      "desc_prev": "「DSH·禁止梁文峰」：北京时间工作日高峰时段拦截发往官方 DeepSeek 的模型请求，避开高峰双倍计价，法定节假日全天谷价不拦。"
+      "desc_now": "DSH 智能元提供商：在已配置模型与账号间动态路由，支持故障转移、账号池、成本统计与三层健康管理；仅暴露 smart 虚拟模型。",
+      "desc_prev": "DSH 智能模型路由：在已配置的供应商路由间按序故障转移，提供多账号池、账号择优、三层健康自管理与离线成本统计。虚拟目录只暴露一个 smart 模型。"
     },
     {
-      "full_name": "runfali/dsh-skill-curator",
-      "previous": "coding",
-      "current": "agent",
-      "desc_now": "Auto skill curation plugin for dsh: every N real turns, a background reviewer sub-agent reads the session summary and distills worthwhile experience into ~/.dsh/skills/<name>/SKILL.md—porting Hermes’s background-review self-improvement loop to DSH as a zero-intrusion bundle plugin, no dsh source changes.",
-      "desc_prev": "为 dsh 打造的自动技能策展插件：每 N 轮真实对话，后台起一个评审子代理阅读会话摘要，主动把值得沉淀的经验提炼为 ~/.dsh/skills/<name>/SKILL.md - 把 Hermes 的「后台评审自我改进」闭环移植到 DSH，零侵入 bundle 插件，不改 dsh 源码。"
-    },
-    {
-      "full_name": "minggemofashi/dsh-pdf-workbench",
-      "previous": "document",
-      "current": "memory",
-      "desc_now": "在 DeepSeek Harness（DSH）里精读 PDF 数学与专业教材：边读边问，把章节整理成带原文、例证、情景与自测的复习笔记；答疑和习题解答也能收进笔记。",
-      "desc_prev": null
-    },
-    {
-      "full_name": "W5U7/dsh-pet-eye",
-      "previous": "other",
-      "current": "vision",
-      "desc_now": "给 DeepSeek Harness 的 dsh-pet 加上屏幕观察。",
-      "desc_prev": "给 DeepSeek Harness 的 dsh-pet 加上屏幕观察。"
-    },
-    {
-      "full_name": "Liyuk/dsh-quota-router",
-      "previous": "tool",
-      "current": "model",
-      "desc_now": "Policy-only multi-source quota router for DeepSeek Harness (DSH v0.3): peak-hour avoidance, prompt cache affinity, daily token budgets, vertical escalation & bundled setup skill",
-      "desc_prev": "Policy-only multi-source quota router for DeepSeek Harness: deterministic task profiles, ordered candidate chains, health-aware fallback, subtask model leases, and observable decisions / DSH 多源配额路由插件"
-    },
-    {
-      "full_name": "dongsheng123132/dsh-access-review-proof",
-      "previous": "other",
-      "current": "tool",
-      "desc_now": "Offline, deterministic evidence for one narrow question: does the supplied access-review campaign cover every declared entitlement, satisfy its risk-based review stages and close each keeper. Headless core ships as a DSH bundle, MCP stdio server, JS API and CLI. ｜ 访问复核覆盖核验。",
-      "desc_prev": null
-    },
-    {
-      "full_name": "dongsheng123132/dsh-support-lifecycle-proof",
-      "previous": "other",
-      "current": "tool",
-      "desc_now": "Offline deterministic verifier for a supplied release support-window and retirement manifest: it checks hashes, release bindings, support/retirement chronology and reviewer diversity, and says what it cannot prove. ｜ 支持周期与退役清单核验。",
-      "desc_prev": null
-    },
-    {
-      "full_name": "feiyuwsg/dsh-shiguang-handover",
-      "previous": "tool",
-      "current": "other",
-      "desc_now": "给 AI 一副不会忘的骨架：交接、清单与白名单、体检、情绪账、人格锚。DeepSeek Harness 插件（0.2.0-rc.1 ~ 0.3.x），不联网，只读写工作区里的纯文本。",
-      "desc_prev": "给 AI 一副不会忘的骨架：交接三行、清单与白名单、一次体检。DeepSeek Harness plugin with three tools: init / handover / check."
-    },
-    {
-      "full_name": "rezing65/dsh-tempo",
-      "previous": "tool",
-      "current": "conversation",
-      "desc_now": "支持灵活设定任务交付时限，并用谨慎的Prompt工程兼顾输出质量；另提供多档位WebFetch与子任务委派模式选择",
-      "desc_prev": "一款用于自定义控制DSH模型任务执行时长并平衡任务效果，以及实现搜索与子Agent调用控制的Deepseek Harness插件"
-    },
-    {
-      "full_name": "facadefish/dsh-skill-review",
-      "previous": "other",
-      "current": "tool",
-      "desc_now": "Local-first skill telemetry for DeepSeek Harness (DSH): which skills load, fail or duplicate, drillable to a single usage instance, plus a standalone CLI.",
-      "desc_prev": "Local, drill-down facts about DSH skill usage: overview → skill → session → instance."
-    },
-    {
-      "full_name": "MegaPandas/dsh-freehand",
-      "previous": "other",
-      "current": "coding",
-      "desc_now": "A minimalist agent preset for DeepSeek Harness that lets the model choose its own steps, work primarily in a shell, and track resource usage after each step.",
-      "desc_prev": null
-    },
-    {
-      "full_name": "MegaPandas/dsh-advisor",
-      "previous": "other",
-      "current": "coding",
-      "desc_now": "A read-only advisor for DeepSeek Harness that lets the main agent ask a second model to review design decisions, debugging hypotheses, and risky changes.",
-      "desc_prev": null
-    },
-    {
-      "full_name": "mixyoung/fundev",
-      "previous": "coding",
-      "current": "vision",
-      "desc_now": "驾驭 AI 开发，让结果如你所愿｜AI 开发驾驭工具 · AI Coding Harness｜Steer AI development. Build what you envisioned.",
-      "desc_prev": "AI Coding Harness · 驾驭 AI 开发，让结果如你所愿。 | A nine-stage engineering workflow with human approvals and quality checks for DeepSeek Harness, Claude Code, Codex and more."
-    },
-    {
-      "full_name": "liudengxing/dsh-deveco-connect",
-      "previous": "other",
-      "current": "tool",
-      "desc_now": "DSH 插件：将 DevEco Code 模型通过本地代理接入 DSH，支持浏览器登录或通过 JWT 手动导入。",
-      "desc_prev": "DSH 插件：将本机登录的 DevEco Code 模型通过本地代理接入 DSH。"
-    },
-    {
-      "full_name": "liuziddd/dsh-clean-sessions",
+      "full_name": "Liyuk/dsh-skin-chatlab",
       "previous": "web-ui",
-      "current": "conversation",
-      "desc_now": "DeepSeek Harness 会话归档与彻底删除插件：设置页管理归档会话，删除时一并清理子代理、回溯快照、附件与已读记录。",
-      "desc_prev": "DSH 0.3.x compatibility fork of dsh-clean-sessions 1.5.3 (session archive & purge plugin for DeepSeek Harness)"
+      "current": "notify",
+      "desc_now": "DSH 上班伪装 / 办公 IM 聊天皮肤套件：一键把 DeepSeek Harness 变成飞书、企业微信、钉钉、Slack、Telegram、WhatsApp 外观 | Office IM skin suite for DeepSeek Harness",
+      "desc_prev": "Extensible chat-skin monorepo for the DeepSeek Harness Web GUI: a base registry + plug-in skin packages (Feishu-style chat bubbles), plug-and-play without touching chat logic."
+    },
+    {
+      "full_name": "silentlamb05147/dsh-pure-search",
+      "previous": "document",
+      "current": "tool",
+      "desc_now": "Local document search for DeepSeek Harness: quickly find files and passages in your personal document library, with citations. Offline by default, tiny footprint, optional semantic search.",
+      "desc_prev": "给 DeepSeek Harness 的纯本地检索：Markdown/TXT/PDF/Word/HTML/JSON 入库，按工作区/会话分层，命中段落带 path、标题、行号出处；零依赖、2.7ms 查询、支持按章节直读。"
+    },
+    {
+      "full_name": "laraveladmin-cn/dsh-stay-awake",
+      "previous": "agent",
+      "current": "web-ui",
+      "desc_now": "DeepSeek Harness plugin: keeps the machine awake only while unattended work runs, plays completion/failure/question cues, retries failed turns after the network returns, and itemizes per-turn/session model cost from daily-updated public prices in 18 display currencies. 19 UI languages.",
+      "desc_prev": "DeepSeek Harness plugin that keeps your machine awake only while unattended work is still running — agent turns, background jobs, manual compaction — then releases automatically and plays a completion sound. macOS, Windows, Linux. Zero runtime dependencies, MIT."
     }
   ]
 }
