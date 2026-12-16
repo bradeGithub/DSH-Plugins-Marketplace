@@ -1,41 +1,90 @@
 {
-  "generated_at": "2026-12-15T05:35:57.964Z",
-  "count": 5,
+  "generated_at": "2026-12-16T02:48:33.851Z",
+  "count": 12,
   "items": [
     {
-      "full_name": "better-er/dsh-remote-file-system",
+      "full_name": "lijiaqi-AI-Product-Manager/dsh-agent-compare",
       "previous": "tool",
       "current": "web-ui",
-      "desc_now": "「DSH·远程文件系统」：提供模型可见的远程文件工具 read_remote、write_remote、edit_remote，经 ssh 读写远程主机文件；并在 Web 右侧栏以 remote tab 预览远程文本，补上内置查看器只认本地文件的缺口。write_remote 只允许新建，绝无覆写分支；文件后端 RemoteFileSystem 不继承 FileSystem，仅借用 @deepseek-ai/dsh-fs 的类型词表与 FsError。标准可安装的 dsh host 与 client 插件。",
-      "desc_prev": "「DSH·远程文件系统」：给模型提供 read_remote、write_remote、edit_remote 三个工具，经 ssh 读写远程主机文件；write_remote 只允许新建。"
+      "desc_now": "让同一想法，长出更多实现方案！鲸挑细选 AgentCompare 在 DSH 桌面端和 Web 主对话里比较 2–6 版回答、文件或网页。支持 11 种界面语言，可盲选或公开对比，采用前审阅改动。Compare 2–6 answers, files or live pages in DeepSeek Harness Desktop and Web. Choose blind or openly, then review changes before applying them.",
+      "desc_prev": "让同一想法，长出更多实现方案！鲸挑细选 AgentCompare：在 DSH Desktop/Web 主对话中比较 2–4 版回答、文件与网页；中英双语，同步上下文，保留选择理由并审查采用。Compare 2–4 answers, files or live pages in DSH."
     },
     {
-      "full_name": "pengtang1024/dsh-smart-provider",
-      "previous": "resource",
-      "current": "tool",
-      "desc_now": "DSH 智能元提供商：在已配置模型与账号间动态路由，支持故障转移、账号池、成本统计与三层健康管理；仅暴露 smart 虚拟模型。",
-      "desc_prev": "DSH 智能模型路由：在已配置的供应商路由间按序故障转移，提供多账号池、账号择优、三层健康自管理与离线成本统计。虚拟目录只暴露一个 smart 模型。"
-    },
-    {
-      "full_name": "Liyuk/dsh-skin-chatlab",
+      "full_name": "Bytedesk/bytedesk",
       "previous": "web-ui",
-      "current": "notify",
-      "desc_now": "DSH 上班伪装 / 办公 IM 聊天皮肤套件：一键把 DeepSeek Harness 变成飞书、企业微信、钉钉、Slack、Telegram、WhatsApp 外观 | Office IM skin suite for DeepSeek Harness",
-      "desc_prev": "Extensible chat-skin monorepo for the DeepSeek Harness Web GUI: a base registry + plug-in skin packages (Feishu-style chat bubbles), plug-and-play without touching chat logic."
+      "current": "memory",
+      "desc_now": "Open Souce IM + Knowledgebase + Customer Service  + AI Agent，alternative to Slack + Zendesk + Sierra",
+      "desc_prev": "Open Souce customer service Agent，alternative to sierra"
     },
     {
-      "full_name": "silentlamb05147/dsh-pure-search",
-      "previous": "document",
+      "full_name": "NamesMT/dsh-home-hosted",
+      "previous": "web-ui",
       "current": "tool",
-      "desc_now": "Local document search for DeepSeek Harness: quickly find files and passages in your personal document library, with citations. Offline by default, tiny footprint, optional semantic search.",
-      "desc_prev": "给 DeepSeek Harness 的纯本地检索：Markdown/TXT/PDF/Word/HTML/JSON 入库，按工作区/会话分层，命中段落带 path、标题、行号出处；零依赖、2.7ms 查询、支持按章节直读。"
+      "desc_now": "DeepSeek Harness (dsh) plugin for home-hosted: your agents create, start and repair this machine's servers, and a fresh session from any agent finds the same ones running.",
+      "desc_prev": "DeepSeek Harness (dsh) plugin: start your dsh web server automatically at boot, and manage home-hosted's panel and servers from inside dsh."
     },
     {
-      "full_name": "laraveladmin-cn/dsh-stay-awake",
-      "previous": "agent",
-      "current": "web-ui",
-      "desc_now": "DeepSeek Harness plugin: keeps the machine awake only while unattended work runs, plays completion/failure/question cues, retries failed turns after the network returns, and itemizes per-turn/session model cost from daily-updated public prices in 18 display currencies. 19 UI languages.",
-      "desc_prev": "DeepSeek Harness plugin that keeps your machine awake only while unattended work is still running — agent turns, background jobs, manual compaction — then releases automatically and plays a completion sound. macOS, Windows, Linux. Zero runtime dependencies, MIT."
+      "full_name": "loyalchiiina/dsh-todo-float-ball",
+      "previous": "web-ui",
+      "current": "vision",
+      "desc_now": "DSH todo progress companion: draggable ball + native right-sidebar Todo tab, live progress/history, pinned sessions, 130 skins, update check. Fixes search-tool deadlocks with a 3-denial escape valve. 适配 DSH 0.3.0-rc.2。DSH 待办悬浮球；本插件不含截图功能或截图快捷键。",
+      "desc_prev": "Floating todo progress ball for DSH: live done/total + active task, status colours, draggable, Shadow-DOM isolated, dual-channel sync, history archive (cleanup/restore/copy), pinned sessions, layout switch, discipline injection + first-call gate, 128 shared skins, web + desktop. 常驻 todo 进度悬浮球：实时进度/状态色/历史归档/固定会话/布局切换/纪律注入+首调用硬门/128 皮肤统一，双端可用。"
+    },
+    {
+      "full_name": "SpellingDragon/dsh-better-quotes",
+      "previous": "web-ui",
+      "current": "other",
+      "desc_now": "One-click message quoting, multi-select, and cross-session forwarding for DeepSeek Harness Web",
+      "desc_prev": "Quote or forward whole messages in DeepSeek Harness Web — one-action quoting, right-Sidebar multi-select, durable message metadata, and cross-session forwarding"
+    },
+    {
+      "full_name": "qt9494/dsh-seeyon-workbench",
+      "previous": "other",
+      "current": "agent",
+      "desc_now": null,
+      "desc_prev": null
+    },
+    {
+      "full_name": "xua123/dsh-server-monitor",
+      "previous": "memory",
+      "current": "coding",
+      "desc_now": "DeepSeek Harness server monitor with SSH resource metrics, workspace-bound terminals/files, Docker controls, and container folder/terminal access.",
+      "desc_prev": "Server resource monitor for DeepSeek Harness: CPU, memory, disk, GPU/NPU/DCU, processes and Docker."
+    },
+    {
+      "full_name": "SMPcosy/dsh-easy2restart",
+      "previous": "web-ui",
+      "current": "tool",
+      "desc_now": "DeepSeek Harness 安全重启与归档备份插件：活动时拒绝重启/归档，空闲时双击重启；Windows + macOS，验证目标 DSH 0.3.0-rc.2。",
+      "desc_prev": "DSH 插件：双击侧边栏按钮重启 DeepSeek Harness；内置安全归档确认、归档即备份与「已归档会话」右侧栏。Renamed from dsh-plugin-easy2restart."
+    },
+    {
+      "full_name": "mjyoke1111/dsh-workbuddy-pro",
+      "previous": "tool",
+      "current": "coding",
+      "desc_now": "Smart multi-account WorkBuddy/CodeBuddy provider for DeepSeek Harness with credit-expiry routing, lock-hardened cooldowns, Rust N-API v3 engine (5.03x SSE, 2.75x scoring), and 382 dual-mode tests.",
+      "desc_prev": "Smart multi-account WorkBuddy and CodeBuddy provider for DeepSeek Harness (Desktop, Web, CLI, DSH-Go): credit-expiry routing, scoped cooldowns, telemetry, and mobile console."
+    },
+    {
+      "full_name": "Laniakea5C/dsh-comfyui-canvas-control",
+      "previous": "tool",
+      "current": "resource",
+      "desc_now": "需分开安装：DSH 装插件，ComfyUI 的 custom_nodes 目录装节点 ZIP。Two installs for DSH: the plugin and the ComfyUI node. Edit and run the live canvas in split view, or use the node alone for local HTTP MCP.",
+      "desc_prev": "Give an agent your real ComfyUI canvas — the graph on screen, not the /prompt API. It wires, renames, tidies, batch-runs and hands the results back while you keep working in the same graph. 41 DSH tools · 36-tool MCP server · bundled agent skill."
+    },
+    {
+      "full_name": "higreter/dsh-weekly-goal",
+      "previous": "other",
+      "current": "conversation",
+      "desc_now": "记录工作与学习，整理对话和图片，按模板生成周报、月报，复盘目标进展。",
+      "desc_prev": "Workspace journal, weekly and monthly reports, and AI-assisted goal reviews for DeepSeek Harness."
+    },
+    {
+      "full_name": "LinXueyuanStdio/dsh-invest",
+      "previous": "tool",
+      "current": "other",
+      "desc_now": "让 DeepSeek Harness 创造财富",
+      "desc_prev": "一句话，让 DeepSeek Harness 创造财富。DSH 投资插件：图表、自选、资产、策略执行，50+ 数据源，数据留在本地。"
     }
   ]
 }
