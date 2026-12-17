@@ -1,90 +1,62 @@
 {
-  "generated_at": "2026-12-17T00:01:24.482Z",
-  "count": 12,
+  "generated_at": "2026-12-17T06:14:21.379Z",
+  "count": 8,
   "items": [
     {
-      "full_name": "pscly/dsh-api",
-      "previous": "web-ui",
-      "current": "resource",
-      "desc_now": "dsh-apis · 在 DeepSeek Harness (DSH) 接入 New API 中转站。可选 SVP AI 或自建站，管理模型、分组价格、用量明细与充值。同步目录和诊断不发起模型推理。",
-      "desc_prev": "DSH 接入 New API 中转站：站点账号密码登录即自动建令牌、同步模型与价格，额度/用量/充值/诊断集中在一个面板（面向 New API v1.0.0+）"
-    },
-    {
-      "full_name": "WaterDJiang/wtt-dsh-plugin",
-      "previous": "tool",
+      "full_name": "lemonmmice/dsh-agent-toolchain",
+      "previous": "coding",
       "current": "memory",
-      "desc_now": "DeepSeek Harness 的 WTT 插件合集。用 WTT Bot 和小瓦对话，按需展开创作画布、股票分析、题库与记忆知识库。可制作可编辑课件、追溯原文并按版本出题。",
-      "desc_prev": "DeepSeek Harness 的开源创作画布。把 PPT、图片、视频和项目文件放进可编辑的工作流，由 WTT 项目助手跨画布协作。"
+      "desc_now": "Local-first memory for coding agents and Windows desktop tools for DeepSeek Harness & MCP. Save verified fixes with evidence, search across sessions, and debug WPF apps. Standalone dsh-memory plugin available.",
+      "desc_prev": "Evidence tools for coding agents on Windows desktop (WPF) apps: 68 DSH/MCP tools (25 read-only) to build, drive the UI, capture, mock and replay API traffic and diagnose perf/hangs in a live client, plus an optional Harness² improvement loop."
     },
     {
-      "full_name": "chelly4/dsh-plugin-cyrene-live2d",
-      "previous": "tool",
-      "current": "memory",
-      "desc_now": "A pink-white Cyrene (HSR) Live2D desktop pet for DeepSeek Harness: full-page theme, persona and worldbook injection, relationship memory, plus reminder and notes subplugins. Code MIT; character assets belong to miHoYo.",
-      "desc_prev": "A pink-white Cyrene (HSR) Live2D desktop pet for DeepSeek Harness: full-page theme, persona and worldbook injection, relationship memory, plus reminder and notes subplugins. Code MIT; character assets belong to miHoYo."
-    },
-    {
-      "full_name": "zojow123/dsh-solidworks-plus",
-      "previous": "tool",
-      "current": "other",
-      "desc_now": "SOLIDWORKS for DeepSeek Harness (dsh) — plus fork with sheet metal, surfaces, threads, face_fillet and Blender-readable coloured PLY, verified on SOLIDWORKS 2026 SP4.1.",
-      "desc_prev": "SOLIDWORKS for DeepSeek Harness (dsh) — plus fork with sheet metal, surfaces, threads, face_fillet and Blender-readable coloured PLY, verified on SOLIDWORKS 2026 SP4.1."
-    },
-    {
-      "full_name": "Rheasilvia/dsh-swarmbeat",
-      "previous": "agent",
+      "full_name": "modelgo/dsh-modelgo-provider",
+      "previous": "other",
       "current": "conversation",
-      "desc_now": "Run /swarmit to split work across agents in DeepSeek Harness on a shared board · DSH 多智能体协作插件，输入 /swarmit 在共享消息板上分工，用 @mention 唤醒成员并回放交接关系图",
-      "desc_prev": "Coordinate multiple agents in DeepSeek Harness with /beat · DSH 多智能体协作插件，支持共享看板、定向唤醒与交接回放"
+      "desc_now": "ModelGo provider for DeepSeek Harness (dsh): ModelGo chat models in the dsh model picker with one key.",
+      "desc_prev": "ModelGo model provider for DeepSeek Harness (dsh): ModelGo models in the model picker."
     },
     {
-      "full_name": "wangkang183/dsh-detective-rpg",
+      "full_name": "observer130/dsh-multihost",
+      "previous": "resource",
+      "current": "tool",
+      "desc_now": "把本机与多台远端 DeepSeek Harness 的工作区、会话集中到官方侧栏，统一浏览、点开即用。",
+      "desc_prev": "一个侧栏聚合本机与多台远端 dsh 的工作区；只做前端聚合，不启动也不管理远端后端。"
+    },
+    {
+      "full_name": "jonah791/dsh-anima-tags",
+      "previous": "tool",
+      "current": "vision",
+      "desc_now": "封装 danbooru-tags.exe 为 DSH 工具面（硬锚点校验/随机抽卡/批量），支撑 Anima 生图 prompt 组装",
+      "desc_prev": "封装 danbooru-tags.exe 为 DSH 工具面（硬锚点校验/随机抽卡/批量），支撑 Anima 生图 prompt 组装"
+    },
+    {
+      "full_name": "jonah791/dsh-prompt-defense",
       "previous": "conversation",
-      "current": "other",
-      "desc_now": null,
+      "current": "tool",
+      "desc_now": "DSH 提示词注入防御：外部内容标记 + 注入特征检测 + 危险动作人审门控 + 审计侧车",
+      "desc_prev": "DSH 提示词注入防御：外部内容标记 + 注入特征检测 + 危险动作人审门控 + 审计侧车"
+    },
+    {
+      "full_name": "PotatoTed/dsh-login-qr",
+      "previous": "other",
+      "current": "tool",
+      "desc_now": "Deprecated: superseded by the built-in Remote Connection in DSH 0.3.0-rc.2+ (Settings -> Remote Connection)",
       "desc_prev": null
     },
     {
-      "full_name": "weikangzeng07-ops/dsh-hmos-skills",
-      "previous": "model",
-      "current": "coding",
-      "desc_now": "HarmonyOS (鸿蒙) development skills for DeepSeek Harness — 39 official hmos-* skill bundles ported to the DSH skill registry: ArkTS/ArkUI, multi-device adaptation, Kit integration, and DFX crash/leak analysis.",
-      "desc_prev": "HarmonyOS (鸿蒙) development skills for DeepSeek Harness — 39 official hmos-* skill bundles ported to the DSH skill registry: ArkTS/ArkUI, multi-device adaptation, Kit integration, and DFX crash/leak analysis."
+      "full_name": "jonah791/dsh-evolution-core",
+      "previous": "memory",
+      "current": "resource",
+      "desc_now": "进化核心：聚合各进化器官的实时状态，诊断五环完整性与断点并给出下一步建议；只读，不代替决策。",
+      "desc_prev": "进化核心插件（心脏）：聚合全量进化器官（self-test/emotion/reflection/life-core/evolve/memory/checkpoint/skill-forge）实时状态 → 五环完整性诊断（猜想→采证→fin"
     },
     {
-      "full_name": "FISH17254/dsh-chat-cleaner",
-      "previous": "coding",
-      "current": "conversation",
-      "desc_now": "DeepSeek Harness (DSH) modern master-detail chat & workspace cleaner plugin",
-      "desc_prev": "DeepSeek Harness (DSH) modern master-detail chat & workspace cleaner plugin"
-    },
-    {
-      "full_name": "wcf0712/dsh-update-confirm",
-      "previous": "web-ui",
-      "current": "other",
-      "desc_now": "A safer update experience for DeepSeek Harness Desktop: show the target version on the update badge and require confirmation before downloading. 非官方 DSH Desktop 插件。",
-      "desc_prev": "面向 DSH Desktop 的轻量更新提示插件：显示目标版本，下载前二次确认；支持中文“新版本”和英文“Update”界面。非官方插件。"
-    },
-    {
-      "full_name": "bslab-cn/dsh-image-video-canvas-bslab",
-      "previous": "web-ui",
-      "current": "vision",
-      "desc_now": "Multi-Engine AI Image & Video Infinite Canvas for DeepSeek Harness (DSH) & DSH Go: Nano Banana 3 (Google Flow), Veo image-to-video, Gemini/ChatGPT Web, GPT Image, FLUX & LocalAI auto-fallback, BiRefNet cutout & layered SVG.",
-      "desc_prev": "Multi-Engine AI Image & Video Infinite Canvas for DeepSeek Harness (DSH) & DSH Go: Nano Banana 3 (Google Flow), Veo image-to-video, Gemini/ChatGPT Web, GPT Image, FLUX & LocalAI auto-fallback, BiRefNet cutout & layered SVG."
-    },
-    {
-      "full_name": "xingzhen199186/dsh-everywhere",
-      "previous": "resource",
+      "full_name": "jonah791/dsh-agent-ask-timeout",
+      "previous": "agent",
       "current": "tool",
-      "desc_now": "将dsh能力从核心PC设备延伸到移动端、其他电脑等多场景，并匹配远程操控、跨机协作等功能。",
-      "desc_prev": "将dsh能力从核心PC设备延伸到移动端、其他电脑等多场景，并匹配远程操控、跨机协作等功能。"
-    },
-    {
-      "full_name": "Uiochj/dsh-video-essayoffline",
-      "previous": "other",
-      "current": "tool",
-      "desc_now": "A DeepSeek harness plugin can be deployed locally offline to generate text-based summaries of local video files.",
-      "desc_prev": "A DeepSeek harness plugin can be deployed locally offline to generate text-based summaries of local video files."
+      "desc_now": "给宿主的 ask_user_question 补「长时间无回答即跳过」：挂在 user-questions/request 公开 waterfall 上，race(人类回答, 超时)，超时抛出语义清晰的错误让 agent 继续——不改宿主 packages/ 一个字节",
+      "desc_prev": null
     }
   ]
 }
