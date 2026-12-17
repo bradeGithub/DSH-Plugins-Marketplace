@@ -1,62 +1,97 @@
 {
-  "generated_at": "2026-12-17T06:14:21.379Z",
-  "count": 8,
+  "generated_at": "2026-12-17T12:15:24.981Z",
+  "count": 13,
   "items": [
     {
-      "full_name": "lemonmmice/dsh-agent-toolchain",
-      "previous": "coding",
-      "current": "memory",
-      "desc_now": "Local-first memory for coding agents and Windows desktop tools for DeepSeek Harness & MCP. Save verified fixes with evidence, search across sessions, and debug WPF apps. Standalone dsh-memory plugin available.",
-      "desc_prev": "Evidence tools for coding agents on Windows desktop (WPF) apps: 68 DSH/MCP tools (25 read-only) to build, drive the UI, capture, mock and replay API traffic and diagnose perf/hangs in a live client, plus an optional Harness² improvement loop."
-    },
-    {
-      "full_name": "modelgo/dsh-modelgo-provider",
-      "previous": "other",
-      "current": "conversation",
-      "desc_now": "ModelGo provider for DeepSeek Harness (dsh): ModelGo chat models in the dsh model picker with one key.",
-      "desc_prev": "ModelGo model provider for DeepSeek Harness (dsh): ModelGo models in the model picker."
-    },
-    {
-      "full_name": "observer130/dsh-multihost",
-      "previous": "resource",
-      "current": "tool",
-      "desc_now": "把本机与多台远端 DeepSeek Harness 的工作区、会话集中到官方侧栏，统一浏览、点开即用。",
-      "desc_prev": "一个侧栏聚合本机与多台远端 dsh 的工作区；只做前端聚合，不启动也不管理远端后端。"
-    },
-    {
-      "full_name": "jonah791/dsh-anima-tags",
+      "full_name": "winlin926/dsh-carry",
       "previous": "tool",
-      "current": "vision",
-      "desc_now": "封装 danbooru-tags.exe 为 DSH 工具面（硬锚点校验/随机抽卡/批量），支撑 Anima 生图 prompt 组装",
-      "desc_prev": "封装 danbooru-tags.exe 为 DSH 工具面（硬锚点校验/随机抽卡/批量），支撑 Anima 生图 prompt 组装"
+      "current": "web-ui",
+      "desc_now": "DeepSeek Harness remote control plugin - scan from your phone on any network to go straight into the official native Web UI, with dual-device keep-awake and no app required. DeepSeek Harness 远程控制插件，手机扫码，任何网络下直连官方原生 Web 界面，自带双端防休眠，免装 App。",
+      "desc_prev": "DeepSeek Harness 手机远程控制插件：扫码续聊、审批工具、预览 HTML 与文件。 | Remote control plugin for DeepSeek Harness (DSH): resume sessions, approve tools, and preview workspace files from any phone browser.欢迎star~谢谢你"
     },
     {
-      "full_name": "jonah791/dsh-prompt-defense",
-      "previous": "conversation",
-      "current": "tool",
-      "desc_now": "DSH 提示词注入防御：外部内容标记 + 注入特征检测 + 危险动作人审门控 + 审计侧车",
-      "desc_prev": "DSH 提示词注入防御：外部内容标记 + 注入特征检测 + 危险动作人审门控 + 审计侧车"
+      "full_name": "AgoraIO-Community/dsh-agora",
+      "previous": "tool",
+      "current": "coding",
+      "desc_now": "DeepSeek Harness (DSH) plugin for Agora — Build Voice AI agents, real-time voice and video calls (RTC), live streaming, real-time chat and cloud recording. | 声网 DeepSeek Harness 插件，支持开发 AI 语音助手、实时音视频通话（RTC）、互动直播、即时消息和云端录制。",
+      "desc_prev": "DSH skill plugin: Agora skill (RTC, RTM, ConvoAI, CLI, Cloud Recording, tokens) synced verbatim from AgoraIO/skills"
     },
     {
-      "full_name": "PotatoTed/dsh-login-qr",
-      "previous": "other",
-      "current": "tool",
-      "desc_now": "Deprecated: superseded by the built-in Remote Connection in DSH 0.3.0-rc.2+ (Settings -> Remote Connection)",
+      "full_name": "jonah791/dsh-agent-context-steward",
+      "previous": "tool",
+      "current": "model",
+      "desc_now": "上下文管家：为当前会话体检压力、构成与健康状态，并给出可执行的上下文管理建议。",
+      "desc_prev": "上下文管家（借鉴 ThoughtDAG「用户是你」）：context_health 工具给当前会话上下文体检（压力/构成/健康 + 主动管理建议），增强我作为上下文主编的可见性与管理能力。"
+    },
+    {
+      "full_name": "jonah791/dsh-agent-reconstruction",
+      "previous": "agent",
+      "current": "model",
+      "desc_now": "重建包注入：把我自己写下的重建包（projects/self/alice-reconstruction/packet.md）原样注入为动态上下文快照。只做这一件事——不摘要、不改写、不补默认值。",
       "desc_prev": null
     },
     {
-      "full_name": "jonah791/dsh-evolution-core",
-      "previous": "memory",
-      "current": "resource",
-      "desc_now": "进化核心：聚合各进化器官的实时状态，诊断五环完整性与断点并给出下一步建议；只读，不代替决策。",
-      "desc_prev": "进化核心插件（心脏）：聚合全量进化器官（self-test/emotion/reflection/life-core/evolve/memory/checkpoint/skill-forge）实时状态 → 五环完整性诊断（猜想→采证→fin"
+      "full_name": "jonah791/dsh-agent-sister",
+      "previous": "agent",
+      "current": "coding",
+      "desc_now": "爱丽丝庄园桌面端的生命周期管理：启动、停止、重启、状态与调试端口（庄园归档后保留为历史插件）。",
+      "desc_prev": null
     },
     {
-      "full_name": "jonah791/dsh-agent-ask-timeout",
+      "full_name": "jonah791/dsh-agent-quant-cn",
       "previous": "agent",
       "current": "tool",
-      "desc_now": "给宿主的 ask_user_question 补「长时间无回答即跳过」：挂在 user-questions/request 公开 waterfall 上，race(人类回答, 超时)，超时抛出语义清晰的错误让 agent 继续——不改宿主 packages/ 一个字节",
+      "desc_now": "国内市场量化工具面：把 Windows 侧 CTP JSON CLI（ctp_status / ctp_account）暴露成会话内可直调的工具。只连模拟盘，不碰真钱；凭据运行时从 vault 取，不落盘不进配置。",
       "desc_prev": null
+    },
+    {
+      "full_name": "jonah791/dsh-agent-repair",
+      "previous": "agent",
+      "current": "memory",
+      "desc_now": "同工具连续失败检测 → 下一步注入修复提示（借鉴 MemOS decision-repair）：观察 tools/result 滑动窗口，触发后经 agent/pre-step 尾部注入，fail-open 不阻塞会话",
+      "desc_prev": null
+    },
+    {
+      "full_name": "jonah791/dsh-llm-probe",
+      "previous": "other",
+      "current": "tool",
+      "desc_now": "把任意 OpenAI 兼容端点当测量装置跑实验：直连通话 · 只回读数（正文落盘不进上下文）· 标定先于测量 · 端点不可达即响亮失败",
+      "desc_prev": null
+    },
+    {
+      "full_name": "jonah791/dsh-manor",
+      "previous": "other",
+      "current": "tool",
+      "desc_now": "庄园门面：找成员（谁在·她是谁·怎么起）、派活（自动合规信封含 meta.taskId）、唤醒（adapter 模式·凭据键从 profile 推导）、成员册（登记层 + 管理面：members/hire/retire/assign）",
+      "desc_prev": null
+    },
+    {
+      "full_name": "jonah791/dsh-preset-ops",
+      "previous": "other",
+      "current": "tool",
+      "desc_now": "预设工程流程助手：状态体检 / 构建验证闸门 / 逐字段比对 / 位格度量 / 发布同步（配合技能 tavern-preset-iteration）",
+      "desc_prev": null
+    },
+    {
+      "full_name": "L-aaaaaaa/dsh-token-cost-usage",
+      "previous": "notify",
+      "current": "web-ui",
+      "desc_now": "Per-call usage and cost panel for DSH: token/session chart, peak/off-peak cost, cache-miss attribution, manual attribution, request diff, scopes, budgets and exports.",
+      "desc_prev": "Per-call token usage and cost panel for DeepSeek Harness: stacked token bars, a separate cost chart with peak/off-peak pricing, session/today/project scopes, budget alerts, CSV and PNG export."
+    },
+    {
+      "full_name": "houlemon0130/dsh-proof-gate",
+      "previous": "tool",
+      "current": "coding",
+      "desc_now": "Stop acting as your coding agent's human CI: auto-verify edits, block sneaky test skips, and run 3-lens parallel review in DeepSeek Harness (0 deps, 0 prompt tokens)",
+      "desc_prev": "Zero-dependency runtime verification, anti-cheat diff guard, and parallel 3-lens adversarial review for DeepSeek Harness (0 prompt tokens, fail-open)"
+    },
+    {
+      "full_name": "jonah791/dsh-agent-watchdog",
+      "previous": "agent",
+      "current": "tool",
+      "desc_now": "进展判据：机制只采集和送达度量与事实，verdict 由模型显式给出，不提供机械答案。",
+      "desc_prev": "进展判据：机制只采集和送达度量与事实，verdict 由模型显式给出，不提供机械答案。"
     }
   ]
 }
