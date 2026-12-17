@@ -1,97 +1,83 @@
 {
-  "generated_at": "2026-12-17T12:15:24.981Z",
-  "count": 13,
+  "generated_at": "2026-12-17T19:54:00.612Z",
+  "count": 11,
   "items": [
     {
-      "full_name": "winlin926/dsh-carry",
+      "full_name": "omagents/omagents",
+      "previous": "tool",
+      "current": "coding",
+      "desc_now": "Agent toolkit for OpenCode, Codex, Pi, and DeepSeek Harness: 34 skills, MCP, durable background subagents",
+      "desc_prev": "Agent toolkit for OpenCode, Codex, Pi Agent, and DeepSeek Harness: skills, MCP, background agents, and durable job tracking"
+    },
+    {
+      "full_name": "LittleChenLiya/dsh-superagent",
+      "previous": "other",
+      "current": "conversation",
+      "desc_now": "DeepSeek Harness plugin: one goal becomes parallel task lines across sessions. Progress, artifacts and the merged report stay in one conversation, and a run resumes after the host restarts. 给一句目标，拆成并行的任务线，最后汇总成一份结果。",
+      "desc_prev": "DeepSeek Harness plugin: one goal becomes parallel task lines across sessions. Progress, artifacts and the merged report stay in one conversation, and a run resumes after the host restarts. 给一句目标，拆成并行的任务线，最后汇总成一份结果。"
+    },
+    {
+      "full_name": "AIcivilization/dsh-checkin-all",
+      "previous": "tool",
+      "current": "notify",
+      "desc_now": "每日自动签到领积分 + Epic 每周免费游戏提醒与领取：内置 MiniMax Code、WPS 灵犀、百度 DuMate、AStudio、Qoder、Trae、豆包、华为 CodeArts、腾讯 WorkBuddy（国内版 / 国际版）、商汤小浣熊、天翼 AI、OfficeAce 等服务，多账号、多地区（国区 / 美区）各领各的，自动查游戏库、假日神秘游戏提醒、DIY 自定义签到。DeepSeek Harness (dsh) 插件。",
+      "desc_prev": "每日自动签到领积分：内置 MiniMax Code、WPS 灵犀、百度 DuMate、AStudio、Qoder、Trae、豆包、华为 CodeArts、腾讯 WorkBuddy 九个服务，凭据从本机 App 自动读，零配置。支持多账号、DIY 自定义签到服务、连续签到记账。DeepSeek Harness (dsh) 插件。"
+    },
+    {
+      "full_name": "JERRY-hub26/dsh-claude-pet",
+      "previous": "tool",
+      "current": "other",
+      "desc_now": "Desktop pet for DeepSeek Harness: map each reasoning effort to a Claude form (Q版 chibi / 青年版 youth / 成年版 adult), full pose sets, stays on your desktop when minimised, two-item right-click menu — no model, no API key.",
+      "desc_prev": "Assign a different Claude form to each reasoning effort level - raise the effort and she grows up. Three forms (chibi, youth, adult), each with a full pose set: blink, magnifier, quill. Stays on your desktop after the window is minimised; the right-click menu holds chatter and a balance check. Graphical, touch-friendly settings."
+    },
+    {
+      "full_name": "taoziliyouchong/dsh-plc-decode",
+      "previous": "tool",
+      "current": "coding",
+      "desc_now": "在 DSH 里读并受控修改工控工程：把 CoDeSys、台达、西门子 S7-200 SMART 的 PLC 工程与常见触摸屏工程解成可读报告、语义导航与结构化表，程序还能在侧栏按块速览；三个解码程序现在都能部分改——CoDeSys .project 可改文本、声明、记录与变量，新增 Action 对象并做地址比较体检；台达 .dvp 可改设备批注、等长替换程序格；西门子 .smart 可写段落批注、给未命名 VW 新增变量标签、改 LAD 串联触点与整数常量、克隆或按原生模板新增单行 rung 程序段；另可直改 .dpa 已有控件变量地址。规范、参考实现、专用工具与改后体检随包，全部只写新文件、原件保留，能否被软件打开或编译由人确认。",
+      "desc_prev": "在 DSH 里读工控工程文件：PLC（CoDeSys、台达、西门子 SMART）与触摸屏（西门子 WinCC flexible SMART、繁易 FStudio、欧姆龙 NB、昆仑通态 MCGS、威纶通 EasyBuilder Pro、台达 DIAScreen）里的程序、画面、控件、变量与地址，读成能查的报告与表；解出来的程序还能在侧栏按块速览；改 CoDeSys `.project`、台达 `.dvp` 的设备批注与等长记录、`.dpa` 已有控件地址，也给规范、参考实现、专用工具与改后体检，并能只读验证本机 LeadSys Studio 能否打开工程。"
+    },
+    {
+      "full_name": "Sunset-Bound/dsh-workbuddy-trae-hub",
+      "previous": "agent",
+      "current": "tool",
+      "desc_now": "DeepSeek Harness 渠道中心 · WorkBuddy + Trae 多账号管理、流式性能监控与会话调度",
+      "desc_prev": "DeepSeek Harness 渠道中心 · WorkBuddy + Trae 多账号管理、流式性能监控与会话调度"
+    },
+    {
+      "full_name": "awaYFawa/dsh-plugins-folders",
       "previous": "tool",
       "current": "web-ui",
-      "desc_now": "DeepSeek Harness remote control plugin - scan from your phone on any network to go straight into the official native Web UI, with dual-device keep-awake and no app required. DeepSeek Harness 远程控制插件，手机扫码，任何网络下直连官方原生 Web 界面，自带双端防休眠，免装 App。",
-      "desc_prev": "DeepSeek Harness 手机远程控制插件：扫码续聊、审批工具、预览 HTML 与文件。 | Remote control plugin for DeepSeek Harness (DSH): resume sessions, approve tools, and preview workspace files from any phone browser.欢迎star~谢谢你"
+      "desc_now": "在 DSH 插件页用文件夹给已安装插件分类（分组/组开关/批量撤销/搜索/拖动排序/卸载重装/一键重启 Harness）· Folders for the DSH Plugins page: grouping, group toggles, batch with undo, search, drag reorder, reinstall, one-click Harness restart.",
+      "desc_prev": "在 DSH 插件页用文件夹给已安装插件分类（分组/组开关/批量撤销/搜索/拖动排序/卸载重装/一键重启 Harness）· Folders for the DSH Plugins page: grouping, group toggles, batch with undo, search, drag reorder, reinstall, one-click Harness restart."
     },
     {
-      "full_name": "AgoraIO-Community/dsh-agora",
+      "full_name": "GongYuanCaiJi/dsh-claude-octopus",
+      "previous": "agent",
+      "current": "tool",
+      "desc_now": "multi-agent 编排（移植自 claude-octopus）",
+      "desc_prev": "multi-agent 编排（移植自 claude-octopus）"
+    },
+    {
+      "full_name": "gjunyoung/dsh-tela",
       "previous": "tool",
-      "current": "coding",
-      "desc_now": "DeepSeek Harness (DSH) plugin for Agora — Build Voice AI agents, real-time voice and video calls (RTC), live streaming, real-time chat and cloud recording. | 声网 DeepSeek Harness 插件，支持开发 AI 语音助手、实时音视频通话（RTC）、互动直播、即时消息和云端录制。",
-      "desc_prev": "DSH skill plugin: Agora skill (RTC, RTM, ConvoAI, CLI, Cloud Recording, tokens) synced verbatim from AgoraIO/skills"
+      "current": "vision",
+      "desc_now": "Unofficial Windows DSH plugin for the local tela (MiniMax-H3 / H3-Image) engine: install and configure it, generate video and images, upscale with RelayVSR, and manage clips and images.",
+      "desc_prev": "Unofficial Windows DSH plugin for the local tela (MiniMax-H3) engine: install and configure it, generate video, upscale with RelayVSR, and manage clips."
     },
     {
-      "full_name": "jonah791/dsh-agent-context-steward",
-      "previous": "tool",
-      "current": "model",
-      "desc_now": "上下文管家：为当前会话体检压力、构成与健康状态，并给出可执行的上下文管理建议。",
-      "desc_prev": "上下文管家（借鉴 ThoughtDAG「用户是你」）：context_health 工具给当前会话上下文体检（压力/构成/健康 + 主动管理建议），增强我作为上下文主编的可见性与管理能力。"
+      "full_name": "gifts1912/wechat-markdown-article-format-welayout",
+      "previous": "memory",
+      "current": "notify",
+      "desc_now": "WeChat article format & Markdown plugin for DeepSeek Harness, VS Code, Cursor & Claude Code. DeepSeek Harness 公众号排版与Markdown转公众号插件：turn Markdown or Word into WeChat Official Account HTML with inline styles, preview, then copy in one click.",
+      "desc_prev": "WeChat markdown and article format: turn Markdown or Word into WeChat Official Account HTML with inline styles, lists and code the editor keeps, links as notes and a check for stripped markup. Preview, then copy in one click."
     },
     {
-      "full_name": "jonah791/dsh-agent-reconstruction",
-      "previous": "agent",
-      "current": "model",
-      "desc_now": "重建包注入：把我自己写下的重建包（projects/self/alice-reconstruction/packet.md）原样注入为动态上下文快照。只做这一件事——不摘要、不改写、不补默认值。",
-      "desc_prev": null
-    },
-    {
-      "full_name": "jonah791/dsh-agent-sister",
-      "previous": "agent",
-      "current": "coding",
-      "desc_now": "爱丽丝庄园桌面端的生命周期管理：启动、停止、重启、状态与调试端口（庄园归档后保留为历史插件）。",
-      "desc_prev": null
-    },
-    {
-      "full_name": "jonah791/dsh-agent-quant-cn",
-      "previous": "agent",
-      "current": "tool",
-      "desc_now": "国内市场量化工具面：把 Windows 侧 CTP JSON CLI（ctp_status / ctp_account）暴露成会话内可直调的工具。只连模拟盘，不碰真钱；凭据运行时从 vault 取，不落盘不进配置。",
-      "desc_prev": null
-    },
-    {
-      "full_name": "jonah791/dsh-agent-repair",
-      "previous": "agent",
-      "current": "memory",
-      "desc_now": "同工具连续失败检测 → 下一步注入修复提示（借鉴 MemOS decision-repair）：观察 tools/result 滑动窗口，触发后经 agent/pre-step 尾部注入，fail-open 不阻塞会话",
-      "desc_prev": null
-    },
-    {
-      "full_name": "jonah791/dsh-llm-probe",
-      "previous": "other",
-      "current": "tool",
-      "desc_now": "把任意 OpenAI 兼容端点当测量装置跑实验：直连通话 · 只回读数（正文落盘不进上下文）· 标定先于测量 · 端点不可达即响亮失败",
-      "desc_prev": null
-    },
-    {
-      "full_name": "jonah791/dsh-manor",
-      "previous": "other",
-      "current": "tool",
-      "desc_now": "庄园门面：找成员（谁在·她是谁·怎么起）、派活（自动合规信封含 meta.taskId）、唤醒（adapter 模式·凭据键从 profile 推导）、成员册（登记层 + 管理面：members/hire/retire/assign）",
-      "desc_prev": null
-    },
-    {
-      "full_name": "jonah791/dsh-preset-ops",
-      "previous": "other",
-      "current": "tool",
-      "desc_now": "预设工程流程助手：状态体检 / 构建验证闸门 / 逐字段比对 / 位格度量 / 发布同步（配合技能 tavern-preset-iteration）",
-      "desc_prev": null
-    },
-    {
-      "full_name": "L-aaaaaaa/dsh-token-cost-usage",
-      "previous": "notify",
+      "full_name": "kw-96/dsh-mission-tower",
+      "previous": "coding",
       "current": "web-ui",
-      "desc_now": "Per-call usage and cost panel for DSH: token/session chart, peak/off-peak cost, cache-miss attribution, manual attribution, request diff, scopes, budgets and exports.",
-      "desc_prev": "Per-call token usage and cost panel for DeepSeek Harness: stacked token bars, a separate cost chart with peak/off-peak pricing, session/today/project scopes, budget alerts, CSV and PNG export."
-    },
-    {
-      "full_name": "houlemon0130/dsh-proof-gate",
-      "previous": "tool",
-      "current": "coding",
-      "desc_now": "Stop acting as your coding agent's human CI: auto-verify edits, block sneaky test skips, and run 3-lens parallel review in DeepSeek Harness (0 deps, 0 prompt tokens)",
-      "desc_prev": "Zero-dependency runtime verification, anti-cheat diff guard, and parallel 3-lens adversarial review for DeepSeek Harness (0 prompt tokens, fail-open)"
-    },
-    {
-      "full_name": "jonah791/dsh-agent-watchdog",
-      "previous": "agent",
-      "current": "tool",
-      "desc_now": "进展判据：机制只采集和送达度量与事实，verdict 由模型显式给出，不提供机械答案。",
-      "desc_prev": "进展判据：机制只采集和送达度量与事实，verdict 由模型显式给出，不提供机械答案。"
+      "desc_now": "任务塔：面向 DeepSeek Harness 的自动迭代插件——一句话驱动已有 GitHub 仓库、DSH 工作区或本地项目完成实现、独立验证、合并与同步，并为静态体验提供真实反馈闭环与护栏回滚。",
+      "desc_prev": "任务塔：面向 DeepSeek Harness（DSH）的 7×24 自驱产品交付插件设计——人类只负责立项与实际使用体验，系统自主完成发现、规划、实现、独立验证、合并、发布与迭代（设计阶段，尚无实现代码）"
     }
   ]
 }
