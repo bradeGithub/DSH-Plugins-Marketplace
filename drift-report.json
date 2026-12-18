@@ -1,0 +1,69 @@
+{
+  "generated_at": "2026-12-18T05:07:20.851Z",
+  "count": 9,
+  "items": [
+    {
+      "full_name": "xiaoshenming/dsh-session-surgeon",
+      "previous": "tool",
+      "current": "web-ui",
+      "desc_now": "Unofficial DeepSeek Harness plugin: repair session.jsonl.zstd logs that refuse to load (seq gap, torn zstd, single-frame, PTC ids, prune, title refs, message id/role), plus a sidebar session doctor and copy-session-ID. 独立维护，非官方。",
+      "desc_prev": "Repair DeepSeek Harness sessions that refuse to load. 修好打不开的 DSH 会话文件。"
+    },
+    {
+      "full_name": "RabbitWaKuWaKu/dsh-session-actively",
+      "previous": "other",
+      "current": "tool",
+      "desc_now": "会话活跃度：DSH 左侧栏页面，先列运行中的会话，其余按最近活跃排序；支持标题/内容搜索、按时间或按工作区分组视图、工作区与时间范围筛选、可选的重点色与炫彩描边、待审批标记。 · Session activity page for DeepSeek Harness: running sessions first, others by last activity, with search, by-time/by-workspace views, workspace/time filters, optional accent and rainbow outline, approval badges.",
+      "desc_prev": "Session activity page for DeepSeek Harness: running sessions on top, other sessions by last activity below"
+    },
+    {
+      "full_name": "qiuYliangM/dsh-codex-bridge",
+      "previous": "model",
+      "current": "agent",
+      "desc_now": "PeerBridge — DeepSeek & Codex 双向协作桥 | Two-way messaging, project and session management, and per-session model and reasoning controls in both directions.",
+      "desc_prev": "PeerBridge — DeepSeek & Codex 双向协作桥 | Bidirectional messaging, project and session management, and per-session Codex model selection for DeepSeek Harness."
+    },
+    {
+      "full_name": "zhounan36/dsh-microsoft-project",
+      "previous": "other",
+      "current": "tool",
+      "desc_now": "DSH plugin: AI-friendly Microsoft Project - read .mpp with MPXJ (no Project needed), plan health check, append-only weekly reports, advance tasks from weekly/daily reports; write back via Project COM with dry-run and backups",
+      "desc_prev": "DSH plugin: read Microsoft Project plans (.mpp) with MPXJ, write progress/tasks/links/resources back through Project COM/Interop"
+    },
+    {
+      "full_name": "wzvx/dsh-market-dog",
+      "previous": "tool",
+      "current": "other",
+      "desc_now": "One sentence, your Plugins.",
+      "desc_prev": "DSH 插件市场搜索插件：一句话描述需求，中英双语语义匹配 + 类别/时间/Star 筛选。"
+    },
+    {
+      "full_name": "YUANHONGSHENG/dsh-settle-ledger",
+      "previous": "other",
+      "current": "tool",
+      "desc_now": "DSH 会话过程文件无感自动清理插件（记账不靠猜、区分作业与迭代、归档即清、反悔自动回滚）· Session-lifecycle-aware AI workspace cleanup for DeepSeek Harness.",
+      "desc_prev": "Session-lifecycle-aware AI workspace residue cleanup plugin for DeepSeek Harness (DSH): ledger-driven, zero-interaction, archive-to-clean, auto-rollback."
+    },
+    {
+      "full_name": "onefeedapi/dsh-onefeedapi",
+      "previous": "other",
+      "current": "tool",
+      "desc_now": "DeepSeek Harness 连接器，查询社媒数据 | Social research with MCP · OneFeedAPI",
+      "desc_prev": "DeepSeek Harness connector for OneFeedAPI public social data with per-call USD caps"
+    },
+    {
+      "full_name": "ye-zi-ming/dsh-backstitch",
+      "previous": "other",
+      "current": "notify",
+      "desc_now": "回形针 · DeepSeek Harness 的 AI 协作教练。改写提示词，提醒你何时补充、纠偏或等待。 A coach for clearer prompts, timely feedback and fewer retries in DSH. macOS · Windows",
+      "desc_prev": "dsh-backstitch（回形针）· Review how you work with AI, try one change and compare results in DeepSeek Harness."
+    },
+    {
+      "full_name": "Xunflash/dsh-workflow-canvas",
+      "previous": "agent",
+      "current": "coding",
+      "desc_now": "Minimal extensible infinite canvas kernel for DeepSeek Harness (DSH) visual multi-agent workflows and skill packs.",
+      "desc_prev": "Minimal extensible infinite canvas kernel for DeepSeek Harness (DSH) visual multi-agent workflows and skill packs."
+    }
+  ]
+}
