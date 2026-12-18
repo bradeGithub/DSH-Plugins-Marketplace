@@ -1,69 +1,118 @@
 {
-  "generated_at": "2026-12-18T05:07:20.851Z",
-  "count": 9,
+  "generated_at": "2026-12-18T13:02:22.386Z",
+  "count": 16,
   "items": [
     {
-      "full_name": "xiaoshenming/dsh-session-surgeon",
+      "full_name": "Ansellwan/DeepSeekHarness-Session-Delete",
+      "previous": "web-ui",
+      "current": "resource",
+      "desc_now": "为 DeepSeek Harness 侧栏补上官方缺失的「删除会话」，并在底部提供「清理分组」批量面板：运行中置灰、二次确认、注册表与磁盘真删除。 Delete-session action + workspace cleanup panel for the DeepSeek Harness sidebar.",
+      "desc_prev": "为 DeepSeek Harness 侧栏补上官方缺失的「删除会话」，并在底部提供「清理分组」批量面板：运行中置灰、二次确认、注册表与磁盘真删除。 Delete-session action + workspace cleanup panel for the DeepSeek Harness sidebar."
+    },
+    {
+      "full_name": "GongYuanCaiJi/dsh-understand-anything",
+      "previous": "other",
+      "current": "tool",
+      "desc_now": "理解任何东西技能包（移植自 Understand-Anything）",
+      "desc_prev": "理解任何东西技能包（移植自 Understand-Anything）"
+    },
+    {
+      "full_name": "GongYuanCaiJi/dsh-copilot-sdk",
+      "previous": "other",
+      "current": "tool",
+      "desc_now": "桥接 GitHub Copilot 订阅到 DeepSeek Harness（移植自 github/copilot-sdk）",
+      "desc_prev": "桥接 GitHub Copilot 订阅到 DeepSeek Harness（移植自 github/copilot-sdk）"
+    },
+    {
+      "full_name": "GongYuanCaiJi/dsh-i-have-adhd",
+      "previous": "other",
+      "current": "tool",
+      "desc_now": "ADHD 友好输出风格（移植自 i-have-adhd）",
+      "desc_prev": "ADHD 友好输出风格（移植自 i-have-adhd）"
+    },
+    {
+      "full_name": "GongYuanCaiJi/dsh-mattpocock-skills",
+      "previous": "other",
+      "current": "tool",
+      "desc_now": "DeepSeek Harness 插件：Matt Pocock 工程技能包——grilling、spec/ticket 流程、TDD、code review、domain modeling 等工程技能（移植自 mattpocock/skills）",
+      "desc_prev": "DeepSeek Harness 插件：Matt Pocock 工程技能包——grilling、spec/ticket 流程、TDD、code review、domain modeling 等工程技能（移植自 mattpocock/skills）"
+    },
+    {
+      "full_name": "GongYuanCaiJi/dsh-chinese-thinking",
+      "previous": "conversation",
+      "current": "tool",
+      "desc_now": "DeepSeek Harness 插件：让 agent 默认用中文思考与回复（移植自 superpowers-zh）",
+      "desc_prev": "DeepSeek Harness 插件：让 agent 默认用中文思考与回复（移植自 superpowers-zh）"
+    },
+    {
+      "full_name": "GongYuanCaiJi/dsh-obsidian-second-brain",
+      "previous": "other",
+      "current": "tool",
+      "desc_now": "Obsidian 第二大脑（移植自 obsidian-second-brain）",
+      "desc_prev": "Obsidian 第二大脑（移植自 obsidian-second-brain）"
+    },
+    {
+      "full_name": "SpellingDragon/dsh-better-quotes",
+      "previous": "other",
+      "current": "web-ui",
+      "desc_now": "Quote or forward whole messages in DeepSeek Harness Web — one-action quoting, right-Sidebar multi-select, durable message metadata, and cross-session forwarding",
+      "desc_prev": "One-click message quoting, multi-select, and cross-session forwarding for DeepSeek Harness Web"
+    },
+    {
+      "full_name": "Casval-Law/dsh-git-branch-spec",
+      "previous": "web-ui",
+      "current": "agent",
+      "desc_now": null,
+      "desc_prev": null
+    },
+    {
+      "full_name": "GongYuanCaiJi/dsh-changelog",
+      "previous": "other",
+      "current": "tool",
+      "desc_now": "自动生成发布说明（移植自 @noice-tech/pi-changelog）",
+      "desc_prev": "自动生成发布说明（移植自 @noice-tech/pi-changelog）"
+    },
+    {
+      "full_name": "GongYuanCaiJi/dsh-claude-code-templates",
+      "previous": "other",
+      "current": "tool",
+      "desc_now": "Claude Code 技能模板库（claude-code-templates 移植，897 个 SKILL.md）",
+      "desc_prev": "Claude Code 技能模板库（claude-code-templates 移植，897 个 SKILL.md）"
+    },
+    {
+      "full_name": "GongYuanCaiJi/dsh-claude-skills",
+      "previous": "other",
+      "current": "tool",
+      "desc_now": "362 个技能库（移植自 alirezarezvani/claude-skills）",
+      "desc_prev": "362 个技能库（移植自 alirezarezvani/claude-skills）"
+    },
+    {
+      "full_name": "GongYuanCaiJi/dsh-presets-zh",
+      "previous": "conversation",
+      "current": "tool",
+      "desc_now": "dsh（deepseek-harness）出厂 agent 预设提示词中文版（standard / cordis / code / minimal，按 locale 加载）",
+      "desc_prev": "dsh（deepseek-harness）出厂 agent 预设提示词中文版（standard / cordis / code / minimal，按 locale 加载）"
+    },
+    {
+      "full_name": "realpkuasule/dsh-side-notify",
+      "previous": "agent",
+      "current": "conversation",
+      "desc_now": "把侧边对话选定的消息直接发送给主会话中的助手。",
+      "desc_prev": "dsh-sidechat companion: push messages straight to the main agent (floating pill + /notify and /to-main commands)."
+    },
+    {
+      "full_name": "LukeYzb/dsh-search-switch-dyb",
+      "previous": "web-ui",
+      "current": "document",
+      "desc_now": "Switchable conversation UI tweaks for DeepSeek Harness: in-chat and cross-chat search (title/content scope, case, whole word, regex, recent searches), fuzzy @ candidates, draggable composer height, pinned plugin switches, and left-aligned decision buttons.",
+      "desc_prev": "Four switchable conversation UI tweaks for DeepSeek Harness: find in the current session, fuzzy @ candidates, drag the composer height, and left-aligned decision buttons."
+    },
+    {
+      "full_name": "suifeng3051/dsh-baidu-library",
       "previous": "tool",
       "current": "web-ui",
-      "desc_now": "Unofficial DeepSeek Harness plugin: repair session.jsonl.zstd logs that refuse to load (seq gap, torn zstd, single-frame, PTC ids, prune, title refs, message id/role), plus a sidebar session doctor and copy-session-ID. 独立维护，非官方。",
-      "desc_prev": "Repair DeepSeek Harness sessions that refuse to load. 修好打不开的 DSH 会话文件。"
-    },
-    {
-      "full_name": "RabbitWaKuWaKu/dsh-session-actively",
-      "previous": "other",
-      "current": "tool",
-      "desc_now": "会话活跃度：DSH 左侧栏页面，先列运行中的会话，其余按最近活跃排序；支持标题/内容搜索、按时间或按工作区分组视图、工作区与时间范围筛选、可选的重点色与炫彩描边、待审批标记。 · Session activity page for DeepSeek Harness: running sessions first, others by last activity, with search, by-time/by-workspace views, workspace/time filters, optional accent and rainbow outline, approval badges.",
-      "desc_prev": "Session activity page for DeepSeek Harness: running sessions on top, other sessions by last activity below"
-    },
-    {
-      "full_name": "qiuYliangM/dsh-codex-bridge",
-      "previous": "model",
-      "current": "agent",
-      "desc_now": "PeerBridge — DeepSeek & Codex 双向协作桥 | Two-way messaging, project and session management, and per-session model and reasoning controls in both directions.",
-      "desc_prev": "PeerBridge — DeepSeek & Codex 双向协作桥 | Bidirectional messaging, project and session management, and per-session Codex model selection for DeepSeek Harness."
-    },
-    {
-      "full_name": "zhounan36/dsh-microsoft-project",
-      "previous": "other",
-      "current": "tool",
-      "desc_now": "DSH plugin: AI-friendly Microsoft Project - read .mpp with MPXJ (no Project needed), plan health check, append-only weekly reports, advance tasks from weekly/daily reports; write back via Project COM with dry-run and backups",
-      "desc_prev": "DSH plugin: read Microsoft Project plans (.mpp) with MPXJ, write progress/tasks/links/resources back through Project COM/Interop"
-    },
-    {
-      "full_name": "wzvx/dsh-market-dog",
-      "previous": "tool",
-      "current": "other",
-      "desc_now": "One sentence, your Plugins.",
-      "desc_prev": "DSH 插件市场搜索插件：一句话描述需求，中英双语语义匹配 + 类别/时间/Star 筛选。"
-    },
-    {
-      "full_name": "YUANHONGSHENG/dsh-settle-ledger",
-      "previous": "other",
-      "current": "tool",
-      "desc_now": "DSH 会话过程文件无感自动清理插件（记账不靠猜、区分作业与迭代、归档即清、反悔自动回滚）· Session-lifecycle-aware AI workspace cleanup for DeepSeek Harness.",
-      "desc_prev": "Session-lifecycle-aware AI workspace residue cleanup plugin for DeepSeek Harness (DSH): ledger-driven, zero-interaction, archive-to-clean, auto-rollback."
-    },
-    {
-      "full_name": "onefeedapi/dsh-onefeedapi",
-      "previous": "other",
-      "current": "tool",
-      "desc_now": "DeepSeek Harness 连接器，查询社媒数据 | Social research with MCP · OneFeedAPI",
-      "desc_prev": "DeepSeek Harness connector for OneFeedAPI public social data with per-call USD caps"
-    },
-    {
-      "full_name": "ye-zi-ming/dsh-backstitch",
-      "previous": "other",
-      "current": "notify",
-      "desc_now": "回形针 · DeepSeek Harness 的 AI 协作教练。改写提示词，提醒你何时补充、纠偏或等待。 A coach for clearer prompts, timely feedback and fewer retries in DSH. macOS · Windows",
-      "desc_prev": "dsh-backstitch（回形针）· Review how you work with AI, try one change and compare results in DeepSeek Harness."
-    },
-    {
-      "full_name": "Xunflash/dsh-workflow-canvas",
-      "previous": "agent",
-      "current": "coding",
-      "desc_now": "Minimal extensible infinite canvas kernel for DeepSeek Harness (DSH) visual multi-agent workflows and skill packs.",
-      "desc_prev": "Minimal extensible infinite canvas kernel for DeepSeek Harness (DSH) visual multi-agent workflows and skill packs."
+      "desc_now": "在 DeepSeek Harness 左侧栏直接管理百度网盘文档：Markdown 编辑与实时预览、Office 文件预览、上传、整理，一份面板全部完成。",
+      "desc_prev": "你的专属资料库，支持markdown文件编辑，并且同步到百度网盘"
     }
   ]
 }
