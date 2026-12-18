@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-18T15:40:56.943Z",
+  "generated_at": "2026-12-18T20:23:12.910Z",
   "counts": {
-    "bundle-plugin": 32870,
-    "multi-plugin": 1182,
-    "gone": 557,
-    "cordis-plugin": 2352,
-    "manual": 1314,
-    "pkg-plain": 2100,
+    "bundle-plugin": 32975,
+    "multi-plugin": 1183,
+    "gone": 558,
+    "cordis-plugin": 2351,
+    "manual": 1316,
+    "pkg-plain": 2103,
     "script": 351,
-    "empty": 34,
+    "empty": 35,
     "skill": 444,
     "agent-preset": 63,
     "unknown": 4
@@ -517,7 +517,7 @@
     {
       "full_name": "0xsline/awesome-deepseek-harness",
       "verdict": "manual",
-      "checked_updated_at": "2026-12-18T06:59:06Z"
+      "checked_updated_at": "2026-12-18T17:48:36Z"
     },
     {
       "full_name": "0xsline/dsh-spotlight",
@@ -1538,7 +1538,7 @@
     {
       "full_name": "1521036689/dsh-acp-outbound",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T10:19:46Z"
+      "checked_updated_at": "2026-12-18T12:59:58Z"
     },
     {
       "full_name": "1521036689/dsh-longflow",
@@ -2232,7 +2232,7 @@
     {
       "full_name": "1807763192ni/dsh-kugou-decrypt",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T10:58:37Z"
+      "checked_updated_at": "2026-12-18T16:45:30Z"
     },
     {
       "full_name": "180lisilence/dsh-floating-ball",
@@ -5519,7 +5519,7 @@
     {
       "full_name": "7tkt9zvyv7-cyber/lime-signal-theme",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T10:18:37Z"
+      "checked_updated_at": "2026-12-18T12:27:56Z"
     },
     {
       "full_name": "7ygys/dsh-fishchat",
@@ -5848,6 +5848,11 @@
       "full_name": "9087/dsh-shell-progress",
       "verdict": "bundle-plugin",
       "checked_updated_at": "2026-10-28T15:32:03Z"
+    },
+    {
+      "full_name": "90dzdbm/dsh-bm-connect-raccoon",
+      "verdict": "bundle-plugin",
+      "checked_updated_at": "2026-12-18T18:07:42Z"
     },
     {
       "full_name": "90le/dsh-channel-octo",
@@ -7117,7 +7122,7 @@
     {
       "full_name": "abc1317679842-ui/context-window-control",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-17T00:35:31Z"
+      "checked_updated_at": "2026-12-18T18:22:09Z"
     },
     {
       "full_name": "ABC144321/dsh-bot-groups",
@@ -7721,7 +7726,7 @@
     {
       "full_name": "acryldev/acryl",
       "verdict": "pkg-plain",
-      "checked_updated_at": "2026-12-18T15:41:37Z"
+      "checked_updated_at": "2026-12-18T18:40:53Z"
     },
     {
       "full_name": "acryldev/acryl-dsh-editor-plugin-cli",
@@ -8233,9 +8238,14 @@
       "checked_updated_at": "2026-12-09T02:44:31Z"
     },
     {
+      "full_name": "admintertar/dsh-e2b-sandbox",
+      "verdict": "bundle-plugin",
+      "checked_updated_at": "2026-12-18T17:19:04Z"
+    },
+    {
       "full_name": "admintertar/dsh-qqbot-suite-plus",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-09T08:24:44Z"
+      "checked_updated_at": "2026-12-18T16:46:28Z"
     },
     {
       "full_name": "admintertar/gitee-ent-workbench",
@@ -8395,7 +8405,7 @@
     {
       "full_name": "ADWMC/helm-d",
       "verdict": "pkg-plain",
-      "checked_updated_at": "2026-12-18T09:53:20Z"
+      "checked_updated_at": "2026-12-18T16:44:23Z"
     },
     {
       "full_name": "AdyVany/dsh-balance-reminder",
@@ -8416,6 +8426,11 @@
       "full_name": "Aeanfx/dsh-plugin-dated-folders",
       "verdict": "cordis-plugin",
       "checked_updated_at": "2026-08-14T06:54:21Z"
+    },
+    {
+      "full_name": "aeeo/proof-check",
+      "verdict": "bundle-plugin",
+      "checked_updated_at": "2026-12-15T08:11:14Z"
     },
     {
       "full_name": "aefuimn/dsh-agent-preset-switcher",
@@ -8737,7 +8752,7 @@
     {
       "full_name": "agentrq/agentrq",
       "verdict": "manual",
-      "checked_updated_at": "2026-12-18T08:31:26Z"
+      "checked_updated_at": "2026-12-18T12:08:05Z"
     },
     {
       "full_name": "Agents365-ai/dsh-vision-plugin",
@@ -9147,6 +9162,16 @@
       "checked_updated_at": "2026-12-03T06:39:19Z"
     },
     {
+      "full_name": "AI4Alpha/ai2e",
+      "verdict": "pkg-plain",
+      "checked_updated_at": "2026-12-18T18:16:37Z"
+    },
+    {
+      "full_name": "AI4Alpha/ai2e-auth",
+      "verdict": "pkg-plain",
+      "checked_updated_at": "2026-12-18T18:16:38Z"
+    },
+    {
       "full_name": "ai4paper/apaper-plugin",
       "verdict": "pkg-plain",
       "checked_updated_at": "2026-10-19T11:09:20Z"
@@ -9253,7 +9278,7 @@
     {
       "full_name": "AIcivilization/dsh-model",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-17T03:55:54Z"
+      "checked_updated_at": "2026-12-18T18:22:55Z"
     },
     {
       "full_name": "AIcivilization/dsh-pick",
@@ -9932,6 +9957,11 @@
       "full_name": "aizhawai/dsh-session-cost-foraliyun",
       "verdict": "bundle-plugin",
       "checked_updated_at": "2026-12-04T03:04:29Z"
+    },
+    {
+      "full_name": "aizhuyu/deep-dive",
+      "verdict": "bundle-plugin",
+      "checked_updated_at": "2026-12-18T16:56:30Z"
     },
     {
       "full_name": "aizzaua/dsh-mail-connector",
@@ -12421,7 +12451,7 @@
     {
       "full_name": "amossyc/dsh-deepseek-cost-meter",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T15:46:02Z"
+      "checked_updated_at": "2026-12-18T17:04:30Z"
     },
     {
       "full_name": "amoswzw/dsh-macos-menu-bar",
@@ -12637,7 +12667,7 @@
     {
       "full_name": "anbeime/skill",
       "verdict": "skill",
-      "checked_updated_at": "2026-12-18T10:01:33Z"
+      "checked_updated_at": "2026-12-18T16:31:48Z"
     },
     {
       "full_name": "anbulang/dsh-connect-teleagent",
@@ -13058,7 +13088,7 @@
     {
       "full_name": "angel291592/dsh-myintent",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T08:48:32Z"
+      "checked_updated_at": "2026-12-18T11:04:08Z"
     },
     {
       "full_name": "angel291592/dsh-submodel",
@@ -13433,7 +13463,7 @@
     {
       "full_name": "Anlerway/dsh-session-navigator",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T06:29:24Z"
+      "checked_updated_at": "2026-12-18T12:11:36Z"
     },
     {
       "full_name": "anlew07/dsh-conversation-atlas",
@@ -13969,7 +13999,7 @@
     {
       "full_name": "anywhere-labs/Agents-Anywhere",
       "verdict": "skill",
-      "checked_updated_at": "2026-12-18T09:32:50Z"
+      "checked_updated_at": "2026-12-18T18:32:56Z"
     },
     {
       "full_name": "anywhere-labs/deepseek-harness-desktop",
@@ -13978,7 +14008,7 @@
     {
       "full_name": "anywhere-labs/dsh-desktop",
       "verdict": "pkg-plain",
-      "checked_updated_at": "2026-12-18T10:11:11Z"
+      "checked_updated_at": "2026-12-18T18:35:29Z"
     },
     {
       "full_name": "anywhere-labs/framefactory-plugin",
@@ -16239,6 +16269,11 @@
       "checked_updated_at": "2026-11-14T12:52:08Z"
     },
     {
+      "full_name": "atri3629635455-maker/dsh-shorekeeper-boot",
+      "verdict": "empty",
+      "checked_updated_at": "2026-12-18T18:37:47Z"
+    },
+    {
       "full_name": "AtropinolTT/dsh-auto-review",
       "verdict": "cordis-plugin"
     },
@@ -16433,7 +16468,7 @@
     {
       "full_name": "aureth-labs/dsh-aurabot",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T08:54:48Z"
+      "checked_updated_at": "2026-12-18T15:22:59Z"
     },
     {
       "full_name": "aureth-labs/dsh-aurabot-qq",
@@ -16811,7 +16846,7 @@
     {
       "full_name": "awesome-dsh-plugin/awesome-dsh-plugin",
       "verdict": "pkg-plain",
-      "checked_updated_at": "2026-12-18T09:44:21Z"
+      "checked_updated_at": "2026-12-18T18:11:55Z"
     },
     {
       "full_name": "awesome-dsh-plugin/dsh-find-plugin",
@@ -19333,7 +19368,7 @@
     {
       "full_name": "beacon-ai-labs/dsh-explore",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T09:57:46Z"
+      "checked_updated_at": "2026-12-18T10:29:41Z"
     },
     {
       "full_name": "beancookie/awesome-dsh-plugin",
@@ -21913,7 +21948,7 @@
     {
       "full_name": "BOlantha/dsh-composer-beam",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T11:00:34Z"
+      "checked_updated_at": "2026-12-18T11:59:14Z"
     },
     {
       "full_name": "boldandigital/dsh-free-subagents",
@@ -22330,7 +22365,7 @@
     {
       "full_name": "BotHarness/DeepSeekBot",
       "verdict": "pkg-plain",
-      "checked_updated_at": "2026-12-18T04:46:01Z"
+      "checked_updated_at": "2026-12-18T14:45:42Z"
     },
     {
       "full_name": "BotHarness/dsh-skill",
@@ -22395,7 +22430,7 @@
     {
       "full_name": "bowenliang123/dsh-context",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T10:16:50Z"
+      "checked_updated_at": "2026-12-18T18:07:47Z"
     },
     {
       "full_name": "bowenliang123/dsh-plugin-checker",
@@ -23018,7 +23053,7 @@
     {
       "full_name": "bruc3van/dsh-market-pro",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T06:44:36Z"
+      "checked_updated_at": "2026-12-18T15:02:07Z"
     },
     {
       "full_name": "bruc3van/dsh-md2word",
@@ -23508,7 +23543,7 @@
     {
       "full_name": "Burns1028/moa-plus",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T09:33:21Z"
+      "checked_updated_at": "2026-12-18T17:12:45Z"
     },
     {
       "full_name": "Burntgogi/dsh-locale-ko",
@@ -24450,7 +24485,7 @@
     {
       "full_name": "CalmSun/dsh-aupdate",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T02:16:26Z"
+      "checked_updated_at": "2026-12-18T18:12:56Z"
     },
     {
       "full_name": "calmzealA/dsh-decide",
@@ -25632,12 +25667,12 @@
     {
       "full_name": "ccch1mneyyy/dsh-Go",
       "verdict": "manual",
-      "checked_updated_at": "2026-12-18T10:19:32Z"
+      "checked_updated_at": "2026-12-18T18:41:38Z"
     },
     {
       "full_name": "ccch1mneyyy/dsh-TUI",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T09:53:00Z"
+      "checked_updated_at": "2026-12-18T15:10:48Z"
     },
     {
       "full_name": "ccch1mneyyy/dsh-working-activity",
@@ -26600,7 +26635,7 @@
     {
       "full_name": "changogng/dsh-block-workshop",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T11:53:32Z"
+      "checked_updated_at": "2026-12-18T16:12:59Z"
     },
     {
       "full_name": "Changqin1024/dsh-session-delete-cascade",
@@ -27934,7 +27969,7 @@
     {
       "full_name": "chenkezhen480/dsh-world",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T08:07:43Z"
+      "checked_updated_at": "2026-12-18T18:26:13Z"
     },
     {
       "full_name": "chenkezhen480/evolution-computer-use",
@@ -28660,7 +28695,7 @@
     {
       "full_name": "cheso-ai-platform/dsh-cheso-design",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T09:16:52Z"
+      "checked_updated_at": "2026-12-18T11:56:01Z"
     },
     {
       "full_name": "cheso-ai-platform/dsh-cheso-image",
@@ -30546,7 +30581,7 @@
     {
       "full_name": "Clarklevis1995/dsh-mobile",
       "verdict": "manual",
-      "checked_updated_at": "2026-12-18T07:40:47Z"
+      "checked_updated_at": "2026-12-18T13:07:15Z"
     },
     {
       "full_name": "Clarklevis1995/dsh-plugin-mobile-gateway",
@@ -32664,7 +32699,7 @@
     {
       "full_name": "Cpt-Ryo/dsh-gemlatch",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T15:48:03Z"
+      "checked_updated_at": "2026-12-18T18:32:54Z"
     },
     {
       "full_name": "cq-dong/dsh-nexus-grid",
@@ -32751,7 +32786,7 @@
     {
       "full_name": "crafter-station/petdex",
       "verdict": "pkg-plain",
-      "checked_updated_at": "2026-12-18T07:30:29Z"
+      "checked_updated_at": "2026-12-18T15:13:35Z"
     },
     {
       "full_name": "craigary/dsh-notion-plugin",
@@ -33306,7 +33341,7 @@
     {
       "full_name": "cslkkl/dsh-cpa-switch",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-11-05T02:50:02Z"
+      "checked_updated_at": "2026-12-18T18:25:31Z"
     },
     {
       "full_name": "cslkkl/dsh-switchboard",
@@ -35552,7 +35587,7 @@
     {
       "full_name": "Darianliu23/dsh-stardew-blind-whale-farmer",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-16T14:56:54Z"
+      "checked_updated_at": "2026-12-18T16:33:25Z"
     },
     {
       "full_name": "darianzes/dsh-plugin-rag-eval-suite",
@@ -35771,12 +35806,12 @@
     {
       "full_name": "dataelement/bisheng",
       "verdict": "manual",
-      "checked_updated_at": "2026-12-18T08:15:44Z"
+      "checked_updated_at": "2026-12-18T11:50:14Z"
     },
     {
       "full_name": "dataelement/dsh-desktop",
       "verdict": "cordis-plugin",
-      "checked_updated_at": "2026-12-18T10:16:22Z"
+      "checked_updated_at": "2026-12-18T17:22:33Z"
     },
     {
       "full_name": "dataelement/dsh-plugin-coaligne",
@@ -36274,7 +36309,7 @@
     {
       "full_name": "DayuanJiang/next-ai-draw-io",
       "verdict": "pkg-plain",
-      "checked_updated_at": "2026-12-18T09:40:13Z"
+      "checked_updated_at": "2026-12-18T18:25:57Z"
     },
     {
       "full_name": "dayutech/dsh-handy",
@@ -36592,7 +36627,7 @@
     {
       "full_name": "DDDMUC/dsh-free-search",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T10:01:17Z"
+      "checked_updated_at": "2026-12-18T17:55:20Z"
     },
     {
       "full_name": "DDDMUC/dsh-log-trim",
@@ -36710,7 +36745,7 @@
     {
       "full_name": "DDNdles/Better-DeepSeek-Harness",
       "verdict": "pkg-plain",
-      "checked_updated_at": "2026-12-17T11:38:08Z"
+      "checked_updated_at": "2026-12-18T16:46:13Z"
     },
     {
       "full_name": "DDNdles/dsh-active-top",
@@ -37539,7 +37574,7 @@
     {
       "full_name": "delta-box/deltabox-lite",
       "verdict": "pkg-plain",
-      "checked_updated_at": "2026-12-17T08:44:59Z"
+      "checked_updated_at": "2026-12-18T17:47:01Z"
     },
     {
       "full_name": "Delta-Water/dsh-conservative-anchor",
@@ -37938,6 +37973,11 @@
       "full_name": "destinywalker2025-design/dsh-weed-annotation-assistant",
       "verdict": "bundle-plugin",
       "checked_updated_at": "2026-11-20T04:59:50Z"
+    },
+    {
+      "full_name": "Destoryer-001/strata-token-meter",
+      "verdict": "bundle-plugin",
+      "checked_updated_at": "2026-12-18T18:41:18Z"
     },
     {
       "full_name": "destr-z/dsh-web-portable",
@@ -38650,7 +38690,7 @@
     {
       "full_name": "dickpy/dsh-imagegen",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-17T08:28:40Z"
+      "checked_updated_at": "2026-12-18T16:30:51Z"
     },
     {
       "full_name": "didclawapp-ai/DSH-Office",
@@ -39159,7 +39199,7 @@
     {
       "full_name": "dingminhua/dsh-connect-workbuddy",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T09:18:45Z"
+      "checked_updated_at": "2026-12-18T17:17:59Z"
     },
     {
       "full_name": "dingminhua/dsh-ldvh",
@@ -40220,7 +40260,7 @@
     {
       "full_name": "dong-victor/dsh-starter",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T11:37:17Z"
+      "checked_updated_at": "2026-12-18T11:37:59Z"
     },
     {
       "full_name": "dong-victor/dsh-subagent-readonly",
@@ -41064,7 +41104,7 @@
     {
       "full_name": "dphmoblie/deepseek-harness-android",
       "verdict": "pkg-plain",
-      "checked_updated_at": "2026-12-17T13:28:29Z"
+      "checked_updated_at": "2026-12-18T17:12:21Z"
     },
     {
       "full_name": "dphmoblie/dsh-error-tell",
@@ -41272,7 +41312,7 @@
     {
       "full_name": "dream-num/dsh-univer-office",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T04:52:16Z"
+      "checked_updated_at": "2026-12-18T12:09:16Z"
     },
     {
       "full_name": "dream-num/dsh-univer-plugin",
@@ -41281,7 +41321,7 @@
     {
       "full_name": "dream-num/univer-workspace",
       "verdict": "pkg-plain",
-      "checked_updated_at": "2026-12-18T13:00:19Z"
+      "checked_updated_at": "2026-12-18T18:12:23Z"
     },
     {
       "full_name": "dream-office/dsh-cross-workspace",
@@ -41325,7 +41365,7 @@
     {
       "full_name": "dreamfarer-space/deepseek-harness-intelligent-ui",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T06:09:59Z"
+      "checked_updated_at": "2026-12-18T15:24:11Z"
     },
     {
       "full_name": "DreamInsight24/dsh-sensitive-data-guard",
@@ -41838,7 +41878,7 @@
     {
       "full_name": "drscrewdriver/dsh-windows-parallel-mcp",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-14T02:47:36Z"
+      "checked_updated_at": "2026-12-18T16:11:54Z"
     },
     {
       "full_name": "drscrewdriver/inferglow",
@@ -42114,7 +42154,7 @@
     {
       "full_name": "dsh-market/dsh-market",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T10:05:54Z"
+      "checked_updated_at": "2026-12-18T18:17:23Z"
     },
     {
       "full_name": "dsh-mixxed/dsh-client-ui-filesystem",
@@ -42478,7 +42518,7 @@
     {
       "full_name": "dsh-tauri/deepseek-harness-desktop",
       "verdict": "pkg-plain",
-      "checked_updated_at": "2026-12-18T08:09:56Z"
+      "checked_updated_at": "2026-12-18T16:04:02Z"
     },
     {
       "full_name": "dsh-teamwork/dsh-teamwork",
@@ -42711,7 +42751,7 @@
     {
       "full_name": "DshWorkspace/dsh-for-codex",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T10:11:33Z"
+      "checked_updated_at": "2026-12-18T17:41:12Z"
     },
     {
       "full_name": "DshWorkspace/dsh-ws-manager",
@@ -42914,7 +42954,7 @@
     {
       "full_name": "duduk233/miliastra-beyond-simulator",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T08:24:11Z"
+      "checked_updated_at": "2026-12-18T13:31:41Z"
     },
     {
       "full_name": "duduk233/mindmap-prompt",
@@ -43187,7 +43227,7 @@
     {
       "full_name": "Duskriver/dsh-opencode-go",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T09:12:28Z"
+      "checked_updated_at": "2026-12-18T13:35:19Z"
     },
     {
       "full_name": "dusktin71-lang/dsh-lessons",
@@ -44066,7 +44106,7 @@
     {
       "full_name": "ECNU/EduWork",
       "verdict": "manual",
-      "checked_updated_at": "2026-12-18T07:56:40Z"
+      "checked_updated_at": "2026-12-18T11:08:47Z"
     },
     {
       "full_name": "ecokayiza/dsh-dafiyu-voice",
@@ -44619,7 +44659,7 @@
     {
       "full_name": "Eiwamiao/dsh-notify-hao",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T15:09:25Z"
+      "checked_updated_at": "2026-12-18T16:57:53Z"
     },
     {
       "full_name": "EiyoV/dsh-free-tier-router",
@@ -44768,7 +44808,7 @@
     {
       "full_name": "elegant01/dsh-codearts",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T07:26:18Z"
+      "checked_updated_at": "2026-12-18T11:03:57Z"
     },
     {
       "full_name": "elegant01/dsh-honey-guard",
@@ -45293,7 +45333,7 @@
     {
       "full_name": "elysia395/dsh-wallpaper-engine",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T10:15:09Z"
+      "checked_updated_at": "2026-12-18T17:44:48Z"
     },
     {
       "full_name": "Elysian1knight/Elysian-repository",
@@ -45322,7 +45362,7 @@
     {
       "full_name": "Emberveil-12138/thesis-copilot-skills",
       "verdict": "manual",
-      "checked_updated_at": "2026-12-18T11:27:01Z"
+      "checked_updated_at": "2026-12-18T17:35:01Z"
     },
     {
       "full_name": "EmberwingAviation/dsh-media-gen",
@@ -45478,7 +45518,7 @@
     {
       "full_name": "end876/dsh-mcl",
       "verdict": "pkg-plain",
-      "checked_updated_at": "2026-11-02T13:18:28Z"
+      "checked_updated_at": "2026-12-18T16:38:53Z"
     },
     {
       "full_name": "endearqb/AutoWaterSimu-lite",
@@ -46823,7 +46863,7 @@
     {
       "full_name": "EverMind-AI/EverOS",
       "verdict": "manual",
-      "checked_updated_at": "2026-12-18T08:16:52Z"
+      "checked_updated_at": "2026-12-18T11:01:39Z"
     },
     {
       "full_name": "EverMind-AI/Plugins",
@@ -49427,7 +49467,7 @@
     {
       "full_name": "Fei-Craft/DS-Bot",
       "verdict": "manual",
-      "checked_updated_at": "2026-12-18T10:02:58Z"
+      "checked_updated_at": "2026-12-18T17:48:43Z"
     },
     {
       "full_name": "fei-hang/DeepSeekHarnessSDK",
@@ -51312,7 +51352,7 @@
     {
       "full_name": "flizzywine/dsh-tavern",
       "verdict": "cordis-plugin",
-      "checked_updated_at": "2026-12-18T10:15:06Z"
+      "checked_updated_at": "2026-12-18T17:11:09Z"
     },
     {
       "full_name": "FLL123-Arch/game-crash-doctor",
@@ -51744,7 +51784,7 @@
     {
       "full_name": "flymysql/dsh-remote",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T06:08:49Z"
+      "checked_updated_at": "2026-12-18T11:56:20Z"
     },
     {
       "full_name": "flynow-harness/dsh-plugin-agent-workflow",
@@ -52203,12 +52243,12 @@
     {
       "full_name": "fourzkw/dsh-drawai",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T09:57:36Z"
+      "checked_updated_at": "2026-12-18T17:16:59Z"
     },
     {
       "full_name": "fourzkw/dsh-realvoice",
       "verdict": "manual",
-      "checked_updated_at": "2026-12-18T10:23:19Z"
+      "checked_updated_at": "2026-12-18T14:12:53Z"
     },
     {
       "full_name": "fourzkw/four-seasons-train",
@@ -52683,7 +52723,7 @@
     {
       "full_name": "freestylefly/awesome-gpt-image-2",
       "verdict": "pkg-plain",
-      "checked_updated_at": "2026-12-18T09:41:22Z"
+      "checked_updated_at": "2026-12-18T18:40:59Z"
     },
     {
       "full_name": "freestylefly/wesight",
@@ -52983,6 +53023,11 @@
       "full_name": "ftjvts89t4-sys/dsh-vesper",
       "verdict": "bundle-plugin",
       "checked_updated_at": "2026-12-18T05:19:46Z"
+    },
+    {
+      "full_name": "ftjvts89t4-sys/dsh-vesper-skills",
+      "verdict": "manual",
+      "checked_updated_at": "2026-12-18T16:19:08Z"
     },
     {
       "full_name": "ftrans-cn/ft-ftp-mcp-stdio",
@@ -56053,7 +56098,7 @@
     {
       "full_name": "gifts1912/ai-humanizer-chinese-rewrite-plaintone",
       "verdict": "skill",
-      "checked_updated_at": "2026-12-18T06:13:31Z"
+      "checked_updated_at": "2026-12-18T14:16:06Z"
     },
     {
       "full_name": "gifts1912/ai-notes-agent-task-manager-notehandoff",
@@ -57000,6 +57045,11 @@
       "checked_updated_at": "2026-08-20T05:12:30Z"
     },
     {
+      "full_name": "go-kid/dsh-voice-wake",
+      "verdict": "bundle-plugin",
+      "checked_updated_at": "2026-12-18T17:16:31Z"
+    },
+    {
       "full_name": "GoalfyAI/goalfydata",
       "verdict": "skill",
       "checked_updated_at": "2026-08-14T02:59:32Z"
@@ -57539,7 +57589,7 @@
     {
       "full_name": "GooDAnDReaDY/dsh-dsml-artifact-guard",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T15:27:28Z"
+      "checked_updated_at": "2026-12-18T17:12:30Z"
     },
     {
       "full_name": "GooDAnDReaDY/dsh-fal-image-gen",
@@ -58448,7 +58498,7 @@
     {
       "full_name": "GT-610/dsh-auto-review-model-select",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-11-13T03:56:48Z"
+      "checked_updated_at": "2026-12-18T17:23:55Z"
     },
     {
       "full_name": "GT-610/dsh-surcharge-guard",
@@ -59359,7 +59409,7 @@
     {
       "full_name": "GuYou9799/dsh-turn-sieve",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T13:10:20Z"
+      "checked_updated_at": "2026-12-18T18:41:13Z"
     },
     {
       "full_name": "guytogay/dsh-addon-kit",
@@ -60362,7 +60412,7 @@
     {
       "full_name": "Han-1413141/dsh-cost-meter",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T10:18:45Z"
+      "checked_updated_at": "2026-12-18T16:29:44Z"
     },
     {
       "full_name": "Han-1413141/dsh-jev-thinkout",
@@ -60719,7 +60769,7 @@
     {
       "full_name": "HanKuCha/DSH-Fujiang-Unrestricted",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T04:58:59Z"
+      "checked_updated_at": "2026-12-18T15:51:54Z"
     },
     {
       "full_name": "Hankxu-316/dsh-aliyun-voucher",
@@ -60729,7 +60779,7 @@
     {
       "full_name": "hanliang97/MatrixMedia",
       "verdict": "pkg-plain",
-      "checked_updated_at": "2026-12-18T09:59:42Z"
+      "checked_updated_at": "2026-12-18T17:54:13Z"
     },
     {
       "full_name": "hanlin-luo/dsh-card-atelier",
@@ -61257,7 +61307,7 @@
     {
       "full_name": "Haozisa/dsh-body",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T10:20:15Z"
+      "checked_updated_at": "2026-12-18T11:24:45Z"
     },
     {
       "full_name": "happpsee/dsh-desktop-app",
@@ -61916,6 +61966,11 @@
       "full_name": "hawk2048/oh-my-dsh",
       "verdict": "agent-preset",
       "checked_updated_at": "2026-12-08T14:02:10Z"
+    },
+    {
+      "full_name": "Hawking300Lee/dsh-gx-liebiao",
+      "verdict": "bundle-plugin",
+      "checked_updated_at": "2026-12-15T09:29:46Z"
     },
     {
       "full_name": "Hawking300Lee/dsh-plugin-liebiao",
@@ -62702,7 +62757,7 @@
     {
       "full_name": "helloHub1212/dsh-windows-mcp",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T09:12:41Z"
+      "checked_updated_at": "2026-12-18T17:45:16Z"
     },
     {
       "full_name": "helloHupc/dsh-wander-chat",
@@ -63772,6 +63827,11 @@
       "checked_updated_at": "2026-10-19T04:43:59Z"
     },
     {
+      "full_name": "hhhppzz/dsh-ai-permission-gate",
+      "verdict": "bundle-plugin",
+      "checked_updated_at": "2026-12-18T16:40:06Z"
+    },
+    {
       "full_name": "hhj2714/dsh-whale-btn",
       "verdict": "bundle-plugin",
       "checked_updated_at": "2026-08-17T07:59:10Z"
@@ -64486,7 +64546,7 @@
     {
       "full_name": "hkkz9522/dsh-session-manager",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T08:15:24Z"
+      "checked_updated_at": "2026-12-18T12:16:49Z"
     },
     {
       "full_name": "HKSJZXP/dsh-inkstone",
@@ -65136,7 +65196,7 @@
     {
       "full_name": "hongxin/tim-3d-studio",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T07:44:44Z"
+      "checked_updated_at": "2026-12-18T14:10:37Z"
     },
     {
       "full_name": "hongyue0721/dsh-kimicode-swarm",
@@ -65621,7 +65681,7 @@
     {
       "full_name": "howtomakeaname/dsh-cua-turbo",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T10:01:31Z"
+      "checked_updated_at": "2026-12-18T18:40:14Z"
     },
     {
       "full_name": "howtomakeaname/dsh-memory-service",
@@ -66159,7 +66219,7 @@
     {
       "full_name": "huaguoxingkong/dsh-prompt-rewriter",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T06:01:54Z"
+      "checked_updated_at": "2026-12-18T17:21:10Z"
     },
     {
       "full_name": "HuaGyuu/dsh-pure-mode-preset",
@@ -66838,7 +66898,7 @@
     {
       "full_name": "HuanYuOWQ/dsh-live-task-progress",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-17T09:50:29Z"
+      "checked_updated_at": "2026-12-18T18:27:22Z"
     },
     {
       "full_name": "huaqian695-sudo/dsh-wechat-bot",
@@ -68490,7 +68550,7 @@
     {
       "full_name": "hzwym8912-code/dsh-everything-down",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T01:43:42Z"
+      "checked_updated_at": "2026-12-18T16:09:28Z"
     },
     {
       "full_name": "HZYqwq/dsh-rosemary-memory",
@@ -68691,7 +68751,7 @@
     {
       "full_name": "Ianzhyh/workbuddy-to-dsh",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T07:51:08Z"
+      "checked_updated_at": "2026-12-18T15:35:01Z"
     },
     {
       "full_name": "Iaotle/dsh-plugin-forge-forgejo",
@@ -68829,7 +68889,7 @@
     {
       "full_name": "icanfinish11/dsh-context-mode",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T12:50:36Z"
+      "checked_updated_at": "2026-12-18T16:50:02Z"
     },
     {
       "full_name": "icanotcode/dsh-feishu-bot",
@@ -69364,7 +69424,7 @@
     {
       "full_name": "iflytek/skillhub",
       "verdict": "manual",
-      "checked_updated_at": "2026-12-18T08:49:14Z"
+      "checked_updated_at": "2026-12-18T17:02:02Z"
     },
     {
       "full_name": "ifplusor/prac",
@@ -69579,7 +69639,7 @@
     {
       "full_name": "iJetLi/dsh-providers-hub",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-17T22:42:40Z"
+      "checked_updated_at": "2026-12-18T17:41:21Z"
     },
     {
       "full_name": "ijgvt/short-drama-director-dsh",
@@ -71797,7 +71857,7 @@
     {
       "full_name": "iwixxx/dsh-experience-memory",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T11:10:17Z"
+      "checked_updated_at": "2026-12-18T11:24:59Z"
     },
     {
       "full_name": "iwker/dsh-htmlrun",
@@ -72281,7 +72341,7 @@
     {
       "full_name": "Jackson-118/dsh-virtual-desktop",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T12:32:40Z"
+      "checked_updated_at": "2026-12-18T18:19:17Z"
     },
     {
       "full_name": "Jackson-chen97/dsh-devops",
@@ -73248,7 +73308,7 @@
     {
       "full_name": "JayceHuang/dsh-hxm-bdmx",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T06:51:04Z"
+      "checked_updated_at": "2026-12-18T15:21:04Z"
     },
     {
       "full_name": "jayceng168/learngit",
@@ -74319,7 +74379,7 @@
     {
       "full_name": "Jesseovo/last30days-skill-cn",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T09:18:12Z"
+      "checked_updated_at": "2026-12-18T16:10:53Z"
     },
     {
       "full_name": "jessicacui99/dsh-plugin-token-cost",
@@ -74379,7 +74439,7 @@
     {
       "full_name": "Jestions-dev/dsh-download-server",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T10:05:28Z"
+      "checked_updated_at": "2026-12-18T18:29:41Z"
     },
     {
       "full_name": "jetecho/dsh-csv-and-image-preview",
@@ -75055,6 +75115,11 @@
       "full_name": "jiangzhengyuan777-tech/dsh-aitestcase",
       "verdict": "bundle-plugin",
       "checked_updated_at": "2026-10-24T17:02:45Z"
+    },
+    {
+      "full_name": "jiangzhouzimariner-bot/Index-Library-Context-Mechanism",
+      "verdict": "bundle-plugin",
+      "checked_updated_at": "2026-12-18T18:50:22Z"
     },
     {
       "full_name": "JianhangLy/dsh-prompt-library",
@@ -77317,7 +77382,7 @@
     {
       "full_name": "Joey0609/dsh-tweakeroo",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T04:47:13Z"
+      "checked_updated_at": "2026-12-18T15:12:57Z"
     },
     {
       "full_name": "JoeyLearnsToCode/dsh-workspace-native-open",
@@ -77517,6 +77582,11 @@
       "full_name": "johndfowler/dsh-serena-lens",
       "verdict": "bundle-plugin",
       "checked_updated_at": "2026-08-30T23:45:41Z"
+    },
+    {
+      "full_name": "Johnetordoff/osf-open",
+      "verdict": "manual",
+      "checked_updated_at": "2026-12-18T18:56:40Z"
     },
     {
       "full_name": "JohnGD/dsh-office-preview",
@@ -77938,6 +78008,11 @@
       "full_name": "Joker-Principal/dsh-proxy-control",
       "verdict": "bundle-plugin",
       "checked_updated_at": "2026-10-04T04:56:41Z"
+    },
+    {
+      "full_name": "joker-ryan/deepseek-harness-plugin-deepdiveheartbeat",
+      "verdict": "bundle-plugin",
+      "checked_updated_at": "2026-12-18T19:02:35Z"
     },
     {
       "full_name": "Joker2377/dsh-plugin-devkit",
@@ -79687,7 +79762,7 @@
     {
       "full_name": "Justin-sky/ai-art-engine",
       "verdict": "pkg-plain",
-      "checked_updated_at": "2026-12-18T12:07:48Z"
+      "checked_updated_at": "2026-12-18T17:12:31Z"
     },
     {
       "full_name": "justinhuangai/deepagent",
@@ -80399,7 +80474,7 @@
     {
       "full_name": "kadaliao/dsh-bots",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T09:56:15Z"
+      "checked_updated_at": "2026-12-18T18:05:33Z"
     },
     {
       "full_name": "kadaliao/dsh-images",
@@ -80479,7 +80554,7 @@
     {
       "full_name": "KaFuuChino2006/dsh-continuous-mode",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T12:35:49Z"
+      "checked_updated_at": "2026-12-18T16:12:50Z"
     },
     {
       "full_name": "kageyamayuu18-netizen/dsh-locale-indonesia",
@@ -81855,12 +81930,12 @@
     {
       "full_name": "keli-wen/agy-staff",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T07:22:39Z"
+      "checked_updated_at": "2026-12-18T15:42:03Z"
     },
     {
       "full_name": "keli-wen/cospan",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T07:54:20Z"
+      "checked_updated_at": "2026-12-18T16:37:45Z"
     },
     {
       "full_name": "kelingfeng9/dshcj",
@@ -82015,7 +82090,7 @@
     {
       "full_name": "kenryu42/cc-safety-net",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T07:40:45Z"
+      "checked_updated_at": "2026-12-18T14:48:15Z"
     },
     {
       "full_name": "kentleenot/dsh-trading-toolkit",
@@ -82155,7 +82230,7 @@
     {
       "full_name": "Kerwin75631591/dsh-auto-continue-quota",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T15:54:54Z"
+      "checked_updated_at": "2026-12-18T16:42:56Z"
     },
     {
       "full_name": "kerwingod/dsh-qq-mail",
@@ -82973,7 +83048,7 @@
     {
       "full_name": "killher1/dsh-claude-preset",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T15:05:03Z"
+      "checked_updated_at": "2026-12-18T15:45:35Z"
     },
     {
       "full_name": "KillIsLeakedLove/smoother-dsh",
@@ -83163,7 +83238,7 @@
     {
       "full_name": "kingcharleslzy-ai/deepfall",
       "verdict": "cordis-plugin",
-      "checked_updated_at": "2026-12-18T05:40:47Z"
+      "checked_updated_at": "2026-12-18T14:03:07Z"
     },
     {
       "full_name": "kingcharleslzy-ai/dsh-breeze-voice",
@@ -83183,7 +83258,7 @@
     {
       "full_name": "kingcharleslzy-ai/dsh-purge",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T10:18:33Z"
+      "checked_updated_at": "2026-12-18T18:39:37Z"
     },
     {
       "full_name": "kingcharleslzy-ai/dsh-qwen-studio",
@@ -83312,7 +83387,8 @@
     },
     {
       "full_name": "KingVergil/ds-football-agent",
-      "verdict": "skill"
+      "verdict": "skill",
+      "checked_updated_at": "2026-09-17T07:18:24Z"
     },
     {
       "full_name": "Kingyibin/dsh-oopz-voice",
@@ -84919,6 +84995,11 @@
       "checked_updated_at": "2026-11-03T06:31:03Z"
     },
     {
+      "full_name": "konxx/dsh-orchestra-research-skills",
+      "verdict": "bundle-plugin",
+      "checked_updated_at": "2026-12-18T17:29:04Z"
+    },
+    {
       "full_name": "Kook543/dsh-session-trash",
       "verdict": "bundle-plugin",
       "checked_updated_at": "2026-12-16T02:41:56Z"
@@ -85710,7 +85791,7 @@
     {
       "full_name": "kunkundi/crossdesk",
       "verdict": "manual",
-      "checked_updated_at": "2026-12-18T09:28:45Z"
+      "checked_updated_at": "2026-12-18T18:23:40Z"
     },
     {
       "full_name": "KUNTING0701/dsh-aurora-bg",
@@ -87224,7 +87305,7 @@
     {
       "full_name": "LarryE135/dsh-flash-presets",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T09:41:35Z"
+      "checked_updated_at": "2026-12-18T17:24:49Z"
     },
     {
       "full_name": "LarryE135/WSL-for-DSH",
@@ -88362,7 +88443,7 @@
     {
       "full_name": "LeeRolling/dsh-boot-suite",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T09:35:35Z"
+      "checked_updated_at": "2026-12-18T14:24:59Z"
     },
     {
       "full_name": "LeeRolling/dsh-notify-context",
@@ -89108,7 +89189,7 @@
     {
       "full_name": "lennney/stop-that-shit",
       "verdict": "pkg-plain",
-      "checked_updated_at": "2026-12-18T06:16:40Z"
+      "checked_updated_at": "2026-12-18T13:55:16Z"
     },
     {
       "full_name": "leno-whale/dsh-leno-film-eye",
@@ -89803,7 +89884,7 @@
     {
       "full_name": "Letter2025/dsh-tool-search",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-07T11:31:06Z"
+      "checked_updated_at": "2026-12-18T16:52:10Z"
     },
     {
       "full_name": "letterk/dsh-adhd-mode",
@@ -90836,7 +90917,7 @@
     {
       "full_name": "liangmianya/dsh-synapse",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T08:30:49Z"
+      "checked_updated_at": "2026-12-18T13:47:19Z"
     },
     {
       "full_name": "liangminhua/agent-notes-toolkit",
@@ -91069,7 +91150,7 @@
     {
       "full_name": "LiarMTTT/TavernWeave",
       "verdict": "manual",
-      "checked_updated_at": "2026-12-18T13:43:16Z"
+      "checked_updated_at": "2026-12-18T15:46:36Z"
     },
     {
       "full_name": "Liatos233/dsh-dl-progress",
@@ -91709,7 +91790,7 @@
     {
       "full_name": "liguobao/ds-harness-remote",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T09:32:46Z"
+      "checked_updated_at": "2026-12-18T17:16:00Z"
     },
     {
       "full_name": "liguobao/dsh-desktop",
@@ -92469,7 +92550,7 @@
     {
       "full_name": "lin12318nnn/dsh-an-shore",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T01:20:39Z"
+      "checked_updated_at": "2026-12-18T18:36:49Z"
     },
     {
       "full_name": "lin1526615/dsh-plugin-command-hider",
@@ -93415,7 +93496,7 @@
     {
       "full_name": "LinXueyuanStdio/dsh-invest",
       "verdict": "pkg-plain",
-      "checked_updated_at": "2026-12-17T12:48:08Z"
+      "checked_updated_at": "2026-12-18T15:54:11Z"
     },
     {
       "full_name": "linxuhao/AItelier",
@@ -94055,7 +94136,7 @@
     {
       "full_name": "Litinex/dsh-ui-motion",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T05:49:41Z"
+      "checked_updated_at": "2026-12-18T15:45:54Z"
     },
     {
       "full_name": "litingyes/dsh-plugins",
@@ -99268,7 +99349,7 @@
     {
       "full_name": "luchiwanzi/dsh-tunnel",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-11-19T16:03:23Z"
+      "checked_updated_at": "2026-12-18T17:12:47Z"
     },
     {
       "full_name": "LucienLL/dsh-peak-price-panel",
@@ -103550,7 +103631,7 @@
     {
       "full_name": "Mars-Sea/dsh-commandcode-provider",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T15:05:16Z"
+      "checked_updated_at": "2026-12-18T16:53:58Z"
     },
     {
       "full_name": "Mars-Sea/dsh-deeppilot",
@@ -105207,7 +105288,7 @@
     {
       "full_name": "meka-im/google-trends-for-agent",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T10:14:52Z"
+      "checked_updated_at": "2026-12-18T16:26:50Z"
     },
     {
       "full_name": "Mekansm1/DSH-WebGIS",
@@ -105274,9 +105355,19 @@
       "checked_updated_at": "2026-12-18T15:09:06Z"
     },
     {
+      "full_name": "MeliodasYa/dsh-crlf-shield",
+      "verdict": "bundle-plugin",
+      "checked_updated_at": "2026-12-18T16:15:02Z"
+    },
+    {
       "full_name": "MeliodasYa/dsh-crypto-audit",
       "verdict": "bundle-plugin",
       "checked_updated_at": "2026-12-16T16:30:09Z"
+    },
+    {
+      "full_name": "MeliodasYa/dsh-csv-shield",
+      "verdict": "bundle-plugin",
+      "checked_updated_at": "2026-12-18T16:13:17Z"
     },
     {
       "full_name": "MeliodasYa/dsh-cycle-breaker",
@@ -105287,6 +105378,11 @@
       "full_name": "MeliodasYa/dsh-data-twin",
       "verdict": "bundle-plugin",
       "checked_updated_at": "2026-12-16T08:51:17Z"
+    },
+    {
+      "full_name": "MeliodasYa/dsh-decompression-shield",
+      "verdict": "bundle-plugin",
+      "checked_updated_at": "2026-12-18T16:26:08Z"
     },
     {
       "full_name": "MeliodasYa/dsh-dep-diet",
@@ -105332,6 +105428,11 @@
       "full_name": "MeliodasYa/dsh-graphql-shield",
       "verdict": "bundle-plugin",
       "checked_updated_at": "2026-12-18T15:10:01Z"
+    },
+    {
+      "full_name": "MeliodasYa/dsh-grpc-doctor",
+      "verdict": "bundle-plugin",
+      "checked_updated_at": "2026-12-18T16:25:20Z"
     },
     {
       "full_name": "MeliodasYa/dsh-http-hardener",
@@ -105404,9 +105505,19 @@
       "checked_updated_at": "2026-12-17T06:03:24Z"
     },
     {
+      "full_name": "MeliodasYa/dsh-pagination-doctor",
+      "verdict": "bundle-plugin",
+      "checked_updated_at": "2026-12-18T16:24:57Z"
+    },
+    {
       "full_name": "MeliodasYa/dsh-path-guard",
       "verdict": "bundle-plugin",
       "checked_updated_at": "2026-12-17T07:30:30Z"
+    },
+    {
+      "full_name": "MeliodasYa/dsh-pkce-guard",
+      "verdict": "bundle-plugin",
+      "checked_updated_at": "2026-12-18T16:14:08Z"
     },
     {
       "full_name": "MeliodasYa/dsh-proto-guard",
@@ -105434,9 +105545,19 @@
       "checked_updated_at": "2026-12-16T15:03:04Z"
     },
     {
+      "full_name": "MeliodasYa/dsh-sri-shield",
+      "verdict": "bundle-plugin",
+      "checked_updated_at": "2026-12-18T16:13:42Z"
+    },
+    {
       "full_name": "MeliodasYa/dsh-template-shield",
       "verdict": "bundle-plugin",
       "checked_updated_at": "2026-12-18T15:09:28Z"
+    },
+    {
+      "full_name": "MeliodasYa/dsh-terraform-hardener",
+      "verdict": "bundle-plugin",
+      "checked_updated_at": "2026-12-18T16:15:31Z"
     },
     {
       "full_name": "MeliodasYa/dsh-timeguard",
@@ -105467,6 +105588,11 @@
       "full_name": "MeliodasYa/dsh-webhook-shield",
       "verdict": "bundle-plugin",
       "checked_updated_at": "2026-12-17T05:03:57Z"
+    },
+    {
+      "full_name": "MeliodasYa/dsh-websocket-shield",
+      "verdict": "bundle-plugin",
+      "checked_updated_at": "2026-12-18T16:14:33Z"
     },
     {
       "full_name": "MeliodasYa/dsh-wire-check",
@@ -105674,12 +105800,12 @@
     {
       "full_name": "MemTensor/memmy-agent",
       "verdict": "pkg-plain",
-      "checked_updated_at": "2026-12-18T09:04:19Z"
+      "checked_updated_at": "2026-12-18T11:50:04Z"
     },
     {
       "full_name": "MemTensor/MemOS",
       "verdict": "manual",
-      "checked_updated_at": "2026-12-18T10:15:41Z"
+      "checked_updated_at": "2026-12-18T17:38:46Z"
     },
     {
       "full_name": "MEMUZE80020/dsh-knowledge-manager",
@@ -105976,6 +106102,11 @@
       "checked_updated_at": "2026-12-17T09:53:19Z"
     },
     {
+      "full_name": "Mengzeovo/dsh-priority-subagent",
+      "verdict": "bundle-plugin",
+      "checked_updated_at": "2026-12-15T13:32:37Z"
+    },
+    {
       "full_name": "mengzhongjie/dsh-codex-sidebar",
       "verdict": "bundle-plugin",
       "checked_updated_at": "2026-11-09T04:26:07Z"
@@ -106270,7 +106401,7 @@
     {
       "full_name": "meshy-dev/meshy-dsh",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T10:14:13Z"
+      "checked_updated_at": "2026-12-18T17:00:01Z"
     },
     {
       "full_name": "mess1103/dsh-inner-life",
@@ -106364,7 +106495,7 @@
     {
       "full_name": "MeteorNOX/DeepSeek-Balance-Whale-Widget",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T10:00:24Z"
+      "checked_updated_at": "2026-12-18T16:15:02Z"
     },
     {
       "full_name": "MeteorNOX/dsh-whale-bongo",
@@ -106489,6 +106620,11 @@
       "full_name": "MGHTprog/dsh-touchbar-companion",
       "verdict": "multi-plugin",
       "checked_updated_at": "2026-12-17T02:29:36Z"
+    },
+    {
+      "full_name": "MGHTprog/dsh-win-sysmon",
+      "verdict": "bundle-plugin",
+      "checked_updated_at": "2026-12-18T16:40:38Z"
     },
     {
       "full_name": "mgx1995/dsh-image-switch",
@@ -106711,7 +106847,7 @@
     {
       "full_name": "Miaotofu01/Study-Mate",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T09:18:47Z"
+      "checked_updated_at": "2026-12-18T16:01:04Z"
     },
     {
       "full_name": "miaoxingyunduo/dsh-session-cost",
@@ -106815,12 +106951,12 @@
     {
       "full_name": "MichengAI/dsh-agency-agents",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T08:53:53Z"
+      "checked_updated_at": "2026-12-18T13:19:46Z"
     },
     {
       "full_name": "MichengAI/dsh-archive-manager",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T04:45:03Z"
+      "checked_updated_at": "2026-12-18T11:59:58Z"
     },
     {
       "full_name": "MichengAI/dsh-automation",
@@ -106870,7 +107006,7 @@
     {
       "full_name": "MichengAI/dsh-skills-manager",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T04:44:45Z"
+      "checked_updated_at": "2026-12-18T14:28:49Z"
     },
     {
       "full_name": "MickLife/mex",
@@ -107702,7 +107838,7 @@
     {
       "full_name": "Minglink/dsh-jailbreak-workflow",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T09:55:29Z"
+      "checked_updated_at": "2026-12-18T18:03:33Z"
     },
     {
       "full_name": "Minglink/dsh-plugin-agent-workflow",
@@ -108472,7 +108608,7 @@
     {
       "full_name": "misakadengdeng/DSH-Parallax",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-16T16:06:22Z"
+      "checked_updated_at": "2026-12-18T17:47:29Z"
     },
     {
       "full_name": "misakadengdeng/DSH-Personal-KB",
@@ -109373,7 +109509,7 @@
     {
       "full_name": "mnemon-dev/mnemon",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T08:04:48Z"
+      "checked_updated_at": "2026-12-18T14:21:54Z"
     },
     {
       "full_name": "MnemosyneOS/dsh-agent-llm",
@@ -109491,7 +109627,7 @@
     {
       "full_name": "mochi-fish/dsh-fish",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T05:37:44Z"
+      "checked_updated_at": "2026-12-18T12:37:22Z"
     },
     {
       "full_name": "MochiNek0/dsh-ghost-prompt",
@@ -109898,7 +110034,7 @@
     {
       "full_name": "Molunerfinn/PicGo",
       "verdict": "pkg-plain",
-      "checked_updated_at": "2026-12-18T08:26:21Z"
+      "checked_updated_at": "2026-12-18T12:10:01Z"
     },
     {
       "full_name": "moluotianshen/pro-202611",
@@ -110728,7 +110864,7 @@
     {
       "full_name": "morluto/rea",
       "verdict": "script",
-      "checked_updated_at": "2026-12-18T10:18:31Z"
+      "checked_updated_at": "2026-12-18T18:41:33Z"
     },
     {
       "full_name": "morluto/smokinggun",
@@ -112766,7 +112902,7 @@
     {
       "full_name": "mvanhorn/last30days-skill",
       "verdict": "manual",
-      "checked_updated_at": "2026-12-18T10:18:10Z"
+      "checked_updated_at": "2026-12-18T18:36:15Z"
     },
     {
       "full_name": "MVennn/dsh-workflow-gate",
@@ -115306,7 +115442,7 @@
     {
       "full_name": "nexu-io/open-design",
       "verdict": "pkg-plain",
-      "checked_updated_at": "2026-12-18T10:16:36Z"
+      "checked_updated_at": "2026-12-18T18:15:36Z"
     },
     {
       "full_name": "nexu-io/opendesign-tv",
@@ -115316,12 +115452,12 @@
     {
       "full_name": "nexu-io/openmotion",
       "verdict": "script",
-      "checked_updated_at": "2026-12-18T10:18:57Z"
+      "checked_updated_at": "2026-12-18T18:36:09Z"
     },
     {
       "full_name": "nexu-io/opentv",
       "verdict": "pkg-plain",
-      "checked_updated_at": "2026-12-18T10:16:42Z"
+      "checked_updated_at": "2026-12-18T18:36:54Z"
     },
     {
       "full_name": "Nexus-Aethra/DSH-plugin-switch",
@@ -115809,7 +115945,7 @@
     {
       "full_name": "NightFrost42/dsh-compaction-weave",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T07:34:02Z"
+      "checked_updated_at": "2026-12-18T12:27:00Z"
     },
     {
       "full_name": "nightosong/gord-dsh-saber-theme",
@@ -116052,7 +116188,7 @@
     {
       "full_name": "ningbainb/deepseek-harness-desktop",
       "verdict": "pkg-plain",
-      "checked_updated_at": "2026-12-18T06:20:17Z"
+      "checked_updated_at": "2026-12-18T16:37:28Z"
     },
     {
       "full_name": "ningbnii/dsh-archived-session-manager",
@@ -116731,7 +116867,7 @@
     {
       "full_name": "no-Lord/dsh-gh-console",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T05:18:48Z"
+      "checked_updated_at": "2026-12-18T12:10:49Z"
     },
     {
       "full_name": "no-Lord/dsh-web-launcher",
@@ -116870,7 +117006,7 @@
     {
       "full_name": "nocobase/nocobase",
       "verdict": "pkg-plain",
-      "checked_updated_at": "2026-12-18T09:42:22Z"
+      "checked_updated_at": "2026-12-18T16:30:44Z"
     },
     {
       "full_name": "Noct2vis/dsh-mastery-loop",
@@ -116915,7 +117051,7 @@
     {
       "full_name": "NoelJudeNoel/dshost-plugin",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-14T17:29:08Z"
+      "checked_updated_at": "2026-12-18T16:45:31Z"
     },
     {
       "full_name": "Noelune/dsh-agent-relay",
@@ -118014,7 +118150,7 @@
     {
       "full_name": "Nwflower/dsh-claude-style",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T09:18:59Z"
+      "checked_updated_at": "2026-12-18T17:32:59Z"
     },
     {
       "full_name": "Nwflower/dsh-file-claim",
@@ -118323,7 +118459,7 @@
     {
       "full_name": "oceanbase/powercontext",
       "verdict": "manual",
-      "checked_updated_at": "2026-12-18T09:57:19Z"
+      "checked_updated_at": "2026-12-18T18:22:01Z"
     },
     {
       "full_name": "oceanjustinlin/qimen",
@@ -119107,7 +119243,7 @@
     {
       "full_name": "omdsh-dev/DSH-better-sidebar",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T10:13:47Z"
+      "checked_updated_at": "2026-12-18T15:45:13Z"
     },
     {
       "full_name": "omdsh-dev/dsh-better-workbench",
@@ -119122,7 +119258,7 @@
     {
       "full_name": "omdsh-dev/dsh-browser",
       "verdict": "cordis-plugin",
-      "checked_updated_at": "2026-12-18T13:32:14Z"
+      "checked_updated_at": "2026-12-18T15:53:03Z"
     },
     {
       "full_name": "omdsh-dev/dsh-container",
@@ -119211,7 +119347,7 @@
     {
       "full_name": "omdsh-dev/dsh-genui",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T08:28:03Z"
+      "checked_updated_at": "2026-12-18T16:26:53Z"
     },
     {
       "full_name": "omdsh-dev/dsh-github-integration",
@@ -119279,7 +119415,7 @@
     {
       "full_name": "omdsh-dev/dsh-mnemon",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T09:30:21Z"
+      "checked_updated_at": "2026-12-18T17:05:06Z"
     },
     {
       "full_name": "omdsh-dev/dsh-mygo",
@@ -119823,7 +119959,7 @@
     {
       "full_name": "onefeedapi/dsh-onefeedapi",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T02:14:24Z"
+      "checked_updated_at": "2026-12-18T17:58:03Z"
     },
     {
       "full_name": "onefl666/dsh-great-plan",
@@ -120192,7 +120328,7 @@
     {
       "full_name": "openBitFun/OpenBitFun",
       "verdict": "pkg-plain",
-      "checked_updated_at": "2026-12-18T09:55:55Z"
+      "checked_updated_at": "2026-12-18T17:42:31Z"
     },
     {
       "full_name": "openbkn-ai/bkn-dsh",
@@ -120328,7 +120464,7 @@
     {
       "full_name": "OpenPetsHQ/openpets",
       "verdict": "pkg-plain",
-      "checked_updated_at": "2026-12-18T09:31:02Z"
+      "checked_updated_at": "2026-12-18T17:35:52Z"
     },
     {
       "full_name": "openpilotcc/dsh-desktop",
@@ -120605,7 +120741,7 @@
     {
       "full_name": "OrderG-X/dsh-design-studio",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T09:43:10Z"
+      "checked_updated_at": "2026-12-18T15:03:51Z"
     },
     {
       "full_name": "OrderG-X/dsh-mac-computer-use",
@@ -123307,7 +123443,7 @@
     {
       "full_name": "PerryLink/dsh-advisory-feed",
       "verdict": "pkg-plain",
-      "checked_updated_at": "2026-12-18T10:05:43Z"
+      "checked_updated_at": "2026-12-18T15:45:09Z"
     },
     {
       "full_name": "PerryLink/dsh-ap-three-way",
@@ -123332,7 +123468,7 @@
     {
       "full_name": "PerryLink/dsh-arb",
       "verdict": "pkg-plain",
-      "checked_updated_at": "2026-12-18T10:05:50Z"
+      "checked_updated_at": "2026-12-18T15:45:10Z"
     },
     {
       "full_name": "PerryLink/dsh-archive-check",
@@ -123497,7 +123633,7 @@
     {
       "full_name": "PerryLink/dsh-cua-industry-sop",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T10:27:02Z"
+      "checked_updated_at": "2026-12-18T15:45:04Z"
     },
     {
       "full_name": "PerryLink/dsh-customs-doc-check",
@@ -123577,7 +123713,7 @@
     {
       "full_name": "PerryLink/dsh-ee-audit-evidence",
       "verdict": "pkg-plain",
-      "checked_updated_at": "2026-12-18T10:06:03Z"
+      "checked_updated_at": "2026-12-18T15:45:08Z"
     },
     {
       "full_name": "PerryLink/dsh-eia-guide-check",
@@ -123642,7 +123778,7 @@
     {
       "full_name": "PerryLink/dsh-fin-statement",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T10:27:06Z"
+      "checked_updated_at": "2026-12-18T15:45:27Z"
     },
     {
       "full_name": "PerryLink/dsh-finops-suite",
@@ -123662,12 +123798,17 @@
     {
       "full_name": "PerryLink/dsh-forge-azure",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T11:16:40Z"
+      "checked_updated_at": "2026-12-18T15:44:29Z"
     },
     {
       "full_name": "PerryLink/dsh-forge-bitbucket",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T11:16:38Z"
+      "checked_updated_at": "2026-12-18T15:44:29Z"
+    },
+    {
+      "full_name": "PerryLink/dsh-forge-gitee",
+      "verdict": "bundle-plugin",
+      "checked_updated_at": "2026-12-18T15:45:06Z"
     },
     {
       "full_name": "PerryLink/dsh-freight-audit",
@@ -123732,7 +123873,7 @@
     {
       "full_name": "PerryLink/dsh-hcb-runtime-matrix",
       "verdict": "pkg-plain",
-      "checked_updated_at": "2026-12-18T10:27:12Z"
+      "checked_updated_at": "2026-12-18T15:45:12Z"
     },
     {
       "full_name": "PerryLink/dsh-hidden-risk-map",
@@ -123797,7 +123938,7 @@
     {
       "full_name": "PerryLink/dsh-ir",
       "verdict": "pkg-plain",
-      "checked_updated_at": "2026-12-18T10:27:01Z"
+      "checked_updated_at": "2026-12-18T15:45:04Z"
     },
     {
       "full_name": "PerryLink/dsh-irb",
@@ -123807,7 +123948,7 @@
     {
       "full_name": "PerryLink/dsh-kit",
       "verdict": "pkg-plain",
-      "checked_updated_at": "2026-12-18T10:27:09Z"
+      "checked_updated_at": "2026-12-18T11:16:42Z"
     },
     {
       "full_name": "PerryLink/dsh-labor-contract",
@@ -123892,7 +124033,7 @@
     {
       "full_name": "PerryLink/dsh-mcp-extras",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T10:06:27Z"
+      "checked_updated_at": "2026-12-18T15:45:07Z"
     },
     {
       "full_name": "PerryLink/dsh-mcp-panel",
@@ -123987,7 +124128,7 @@
     {
       "full_name": "PerryLink/dsh-permission-rules",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T07:50:27Z"
+      "checked_updated_at": "2026-12-18T11:16:32Z"
     },
     {
       "full_name": "PerryLink/dsh-permit-report-check",
@@ -124156,7 +124297,7 @@
     {
       "full_name": "PerryLink/dsh-psb",
       "verdict": "pkg-plain",
-      "checked_updated_at": "2026-12-18T10:06:44Z"
+      "checked_updated_at": "2026-12-18T15:45:10Z"
     },
     {
       "full_name": "PerryLink/dsh-qms-capa",
@@ -124436,7 +124577,7 @@
     {
       "full_name": "PerryLink/harness-safety-bench",
       "verdict": "pkg-plain",
-      "checked_updated_at": "2026-12-18T10:07:09Z"
+      "checked_updated_at": "2026-12-18T15:45:23Z"
     },
     {
       "full_name": "PerryLink/jevcore",
@@ -124461,12 +124602,12 @@
     {
       "full_name": "PerryLink/plugin-advisory-db",
       "verdict": "pkg-plain",
-      "checked_updated_at": "2026-12-18T10:07:13Z"
+      "checked_updated_at": "2026-12-18T15:45:15Z"
     },
     {
       "full_name": "PerryLink/plugin-evidence-exchange",
       "verdict": "pkg-plain",
-      "checked_updated_at": "2026-12-18T10:27:08Z"
+      "checked_updated_at": "2026-12-18T15:45:18Z"
     },
     {
       "full_name": "PerryLink/testatum",
@@ -125722,7 +125863,7 @@
     {
       "full_name": "plastic-labs/honcho",
       "verdict": "manual",
-      "checked_updated_at": "2026-12-18T07:55:03Z"
+      "checked_updated_at": "2026-12-18T16:22:59Z"
     },
     {
       "full_name": "Platato-DA/dsh-task-center",
@@ -126000,7 +126141,7 @@
     {
       "full_name": "poco-ai/Agentero",
       "verdict": "pkg-plain",
-      "checked_updated_at": "2026-12-18T09:32:37Z"
+      "checked_updated_at": "2026-12-18T18:07:59Z"
     },
     {
       "full_name": "poco-ai/agentero-dsh-plugin",
@@ -127153,7 +127294,7 @@
     {
       "full_name": "pulseaiclub/phi",
       "verdict": "pkg-plain",
-      "checked_updated_at": "2026-12-18T09:54:35Z"
+      "checked_updated_at": "2026-12-18T16:43:28Z"
     },
     {
       "full_name": "PuLuShen/DSH-end-notify",
@@ -127921,7 +128062,7 @@
     {
       "full_name": "qianhaoq/dota2.ai",
       "verdict": "pkg-plain",
-      "checked_updated_at": "2026-12-17T14:09:32Z"
+      "checked_updated_at": "2026-12-18T16:38:41Z"
     },
     {
       "full_name": "qianhaoq/qh-dsh-weixin",
@@ -128654,22 +128795,22 @@
     {
       "full_name": "qingweimahuadong/dsh-approval-brief",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-13T17:17:34Z"
+      "checked_updated_at": "2026-12-18T17:49:47Z"
     },
     {
       "full_name": "qingweimahuadong/dsh-conversation-snapshot-restore-delete",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-13T17:16:36Z"
+      "checked_updated_at": "2026-12-18T17:50:39Z"
     },
     {
       "full_name": "qingweimahuadong/dsh-session-bettertoolbar",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-13T17:18:20Z"
+      "checked_updated_at": "2026-12-18T17:51:44Z"
     },
     {
       "full_name": "qingweimahuadong/dsh-shot-attach",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-13T17:18:56Z"
+      "checked_updated_at": "2026-12-18T17:52:30Z"
     },
     {
       "full_name": "qingying012/dsh-desktop-control",
@@ -128683,7 +128824,7 @@
     {
       "full_name": "QingYunA/answer-me-with-html",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T09:14:40Z"
+      "checked_updated_at": "2026-12-18T14:35:55Z"
     },
     {
       "full_name": "qingzhijie05/dsh-user-memory",
@@ -129013,7 +129154,7 @@
     {
       "full_name": "qishuilalala/dsh-voice-mode",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-10T04:05:34Z"
+      "checked_updated_at": "2026-12-18T16:29:23Z"
     },
     {
       "full_name": "qisisiqi/dsh-bili-banghui",
@@ -129683,6 +129824,11 @@
       "checked_updated_at": "2026-08-14T18:48:59Z"
     },
     {
+      "full_name": "qqtt8848/dsh-plugin-cowork",
+      "verdict": "bundle-plugin",
+      "checked_updated_at": "2026-12-15T12:14:25Z"
+    },
+    {
       "full_name": "Qquanwei/dsh-miku",
       "verdict": "bundle-plugin",
       "checked_updated_at": "2026-11-23T10:38:45Z"
@@ -130061,7 +130207,7 @@
     {
       "full_name": "QuestMeet/questmeet-skill",
       "verdict": "skill",
-      "checked_updated_at": "2026-12-18T10:12:04Z"
+      "checked_updated_at": "2026-12-18T18:22:00Z"
     },
     {
       "full_name": "qui11zxy/dsh-hsr",
@@ -131574,7 +131720,7 @@
     {
       "full_name": "Raysnows/dsh-live-compact-x",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-14T01:22:34Z"
+      "checked_updated_at": "2026-12-18T16:55:30Z"
     },
     {
       "full_name": "Raysnows/dsh-quick-send",
@@ -131801,7 +131947,7 @@
     {
       "full_name": "reactive-resume/reactive-resume",
       "verdict": "pkg-plain",
-      "checked_updated_at": "2026-12-18T09:59:05Z"
+      "checked_updated_at": "2026-12-18T18:20:17Z"
     },
     {
       "full_name": "readfish/dsh-client-theme-cyber",
@@ -132343,7 +132489,7 @@
     {
       "full_name": "regrevia/Envoy",
       "verdict": "pkg-plain",
-      "checked_updated_at": "2026-12-18T03:15:07Z"
+      "checked_updated_at": "2026-12-18T17:46:01Z"
     },
     {
       "full_name": "regrevia/everything2chart",
@@ -134149,7 +134295,7 @@
     {
       "full_name": "rohitg00/agentmemory",
       "verdict": "pkg-plain",
-      "checked_updated_at": "2026-12-18T08:29:27Z"
+      "checked_updated_at": "2026-12-18T17:33:11Z"
     },
     {
       "full_name": "RoketrP/dsh-bot-workbench",
@@ -135514,6 +135660,11 @@
       "checked_updated_at": "2026-11-27T16:09:38Z"
     },
     {
+      "full_name": "ryanmovie/dsh-edge-gestures",
+      "verdict": "bundle-plugin",
+      "checked_updated_at": "2026-12-18T16:35:39Z"
+    },
+    {
       "full_name": "ryanmovie/dsh-mobile-selection-quote",
       "verdict": "bundle-plugin",
       "checked_updated_at": "2026-12-17T08:15:18Z"
@@ -136812,7 +136963,7 @@
     {
       "full_name": "Santoshs2000/reason-studios-reason-13-intro",
       "verdict": "manual",
-      "checked_updated_at": "2026-12-18T10:17:44Z"
+      "checked_updated_at": "2026-12-18T18:25:21Z"
     },
     {
       "full_name": "sanyamjain2014/dsh-plugins",
@@ -136846,7 +136997,7 @@
     {
       "full_name": "SAOS-3624/dsh-see-now",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T09:46:39Z"
+      "checked_updated_at": "2026-12-18T15:46:29Z"
     },
     {
       "full_name": "SAOS-3624/dsh-video-storyboard",
@@ -137900,7 +138051,7 @@
     {
       "full_name": "saya-ch/dsh-mobile",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T09:05:46Z"
+      "checked_updated_at": "2026-12-18T15:54:51Z"
     },
     {
       "full_name": "saya-ch/dsh-verbatim",
@@ -138030,7 +138181,7 @@
     {
       "full_name": "scarletkc/Hatoba",
       "verdict": "pkg-plain",
-      "checked_updated_at": "2026-12-18T05:34:19Z"
+      "checked_updated_at": "2026-12-18T17:16:13Z"
     },
     {
       "full_name": "scccy/dsh-enterworktree",
@@ -139960,7 +140111,7 @@
     {
       "full_name": "shanliuling/dsh-image-gen",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T08:27:38Z"
+      "checked_updated_at": "2026-12-18T16:09:02Z"
     },
     {
       "full_name": "shanliuling/skills-link",
@@ -140000,7 +140151,7 @@
     {
       "full_name": "shaobeichen/dsh-pocket",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T08:34:26Z"
+      "checked_updated_at": "2026-12-18T17:03:35Z"
     },
     {
       "full_name": "shaobingtongzhi/dsh-ops-workbench",
@@ -142621,7 +142772,7 @@
     {
       "full_name": "sikadi233-hub/minecraft-dev",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-17T12:46:45Z"
+      "checked_updated_at": "2026-12-18T13:10:59Z"
     },
     {
       "full_name": "Sikao-Engine/KimiX",
@@ -142741,6 +142892,11 @@
       "full_name": "SiliconSailor/dsh-dual-browser",
       "verdict": "bundle-plugin",
       "checked_updated_at": "2026-11-11T22:28:34Z"
+    },
+    {
+      "full_name": "siliconyouth/dsh-unified-profile-manager",
+      "verdict": "gone",
+      "checked_updated_at": "2026-12-18T18:53:16Z"
     },
     {
       "full_name": "silingaa/dsh-translation-coordinator-agent",
@@ -143523,7 +143679,7 @@
     {
       "full_name": "sixtysevenlf/dsh-blender-plugin",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T09:42:00Z"
+      "checked_updated_at": "2026-12-18T17:57:19Z"
     },
     {
       "full_name": "sixtysevenlf/dsh-cost-guard",
@@ -144421,7 +144577,7 @@
     {
       "full_name": "sleepy-zone/sleepy-character-lab",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T09:57:52Z"
+      "checked_updated_at": "2026-12-18T14:57:29Z"
     },
     {
       "full_name": "sleetdrop/dsh-plugin-topology",
@@ -144550,7 +144706,7 @@
     {
       "full_name": "slow-stack/mneme",
       "verdict": "pkg-plain",
-      "checked_updated_at": "2026-12-18T08:09:34Z"
+      "checked_updated_at": "2026-12-18T12:54:07Z"
     },
     {
       "full_name": "Slowdownnn/dsh-read-history",
@@ -146347,7 +146503,7 @@
     {
       "full_name": "sorsama/deepseek-harness-mobile",
       "verdict": "pkg-plain",
-      "checked_updated_at": "2026-12-18T10:08:18Z"
+      "checked_updated_at": "2026-12-18T18:26:21Z"
     },
     {
       "full_name": "sorsama/deepseek-harness-relay",
@@ -146700,7 +146856,7 @@
     {
       "full_name": "spartawhy117/dsh-token-dash",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-11-24T03:47:48Z"
+      "checked_updated_at": "2026-12-18T18:00:07Z"
     },
     {
       "full_name": "spatxos/dsh-quota-statusbar",
@@ -148124,6 +148280,11 @@
       "checked_updated_at": "2026-09-15T23:51:27Z"
     },
     {
+      "full_name": "Starsky-Z/dsh-deepseek-sidebar-chat",
+      "verdict": "bundle-plugin",
+      "checked_updated_at": "2026-12-18T16:13:33Z"
+    },
+    {
       "full_name": "starsky26/dsh-nuwa-personas",
       "verdict": "bundle-plugin",
       "checked_updated_at": "2026-12-12T16:23:53Z"
@@ -149033,7 +149194,7 @@
     {
       "full_name": "strukto-ai/mirage",
       "verdict": "manual",
-      "checked_updated_at": "2026-12-18T07:21:03Z"
+      "checked_updated_at": "2026-12-18T18:06:08Z"
     },
     {
       "full_name": "Sttrevens/dsh-cost-meter",
@@ -149286,7 +149447,7 @@
     {
       "full_name": "subingdz/dsh-tluo-memory",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T10:54:40Z"
+      "checked_updated_at": "2026-12-18T14:37:38Z"
     },
     {
       "full_name": "subisle/dsh-prompt-optimizer",
@@ -150484,7 +150645,7 @@
     {
       "full_name": "superdesigndev/treg",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T10:10:16Z"
+      "checked_updated_at": "2026-12-18T18:33:57Z"
     },
     {
       "full_name": "superfish058/dsh-llm-proxy",
@@ -150519,7 +150680,7 @@
     {
       "full_name": "superj0107/dsh-pojia",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T09:09:40Z"
+      "checked_updated_at": "2026-12-18T18:24:31Z"
     },
     {
       "full_name": "superkonka/dsh-poor-mode",
@@ -150656,7 +150817,7 @@
     {
       "full_name": "SuperWheel/dsh-cliworker-now",
       "verdict": "cordis-plugin",
-      "checked_updated_at": "2026-12-18T03:40:19Z"
+      "checked_updated_at": "2026-12-18T17:07:53Z"
     },
     {
       "full_name": "supery0ung/dsh-recovery-center",
@@ -151847,7 +152008,7 @@
     {
       "full_name": "T-Auto/dsh-ops",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T09:59:18Z"
+      "checked_updated_at": "2026-12-18T18:12:46Z"
     },
     {
       "full_name": "T-Auto/dsh-std",
@@ -151921,6 +152082,11 @@
       "full_name": "T1113047/ds-saver",
       "verdict": "bundle-plugin",
       "checked_updated_at": "2026-12-17T04:03:35Z"
+    },
+    {
+      "full_name": "T1113047/ds-saver-dsh",
+      "verdict": "bundle-plugin",
+      "checked_updated_at": "2026-12-18T16:24:42Z"
     },
     {
       "full_name": "t1897/dsh-video-narrator",
@@ -152526,7 +152692,7 @@
     {
       "full_name": "tangyixiao/dsh-workbuddy-connect-community",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-17T02:27:39Z"
+      "checked_updated_at": "2026-12-18T16:20:31Z"
     },
     {
       "full_name": "tangyixiao/dsh-zcode-plan-bridge",
@@ -152599,7 +152765,7 @@
     {
       "full_name": "Tanlok/dsh-session-dispose",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T11:28:05Z"
+      "checked_updated_at": "2026-12-18T14:01:24Z"
     },
     {
       "full_name": "Tanloon/dsh-share-chat-card",
@@ -152697,7 +152863,7 @@
     {
       "full_name": "tao1020/dsh-chrome-use",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T06:08:31Z"
+      "checked_updated_at": "2026-12-18T15:54:07Z"
     },
     {
       "full_name": "tao1020/dsh-global-pins",
@@ -152898,6 +153064,11 @@
       "full_name": "taptaq/dsh-xingchi-auto-compact",
       "verdict": "bundle-plugin",
       "checked_updated_at": "2026-12-14T02:04:33Z"
+    },
+    {
+      "full_name": "Tardis0829/dsh-agy-style",
+      "verdict": "bundle-plugin",
+      "checked_updated_at": "2026-12-18T16:59:38Z"
     },
     {
       "full_name": "TardisBooo/figureatlas",
@@ -153492,12 +153663,12 @@
     {
       "full_name": "Tencent/BrowserSkill",
       "verdict": "script",
-      "checked_updated_at": "2026-12-18T08:54:30Z"
+      "checked_updated_at": "2026-12-18T17:36:35Z"
     },
     {
       "full_name": "Tencent/WeKnora",
       "verdict": "manual",
-      "checked_updated_at": "2026-12-18T10:16:29Z"
+      "checked_updated_at": "2026-12-18T18:28:21Z"
     },
     {
       "full_name": "Tencent/workrally-for-dsh",
@@ -153532,7 +153703,7 @@
     {
       "full_name": "tencentmusic/modus",
       "verdict": "manual",
-      "checked_updated_at": "2026-12-18T00:42:38Z"
+      "checked_updated_at": "2026-12-18T17:57:56Z"
     },
     {
       "full_name": "tendayst/dsh-wake-relay",
@@ -154091,7 +154262,7 @@
     {
       "full_name": "theBigGavin/marketingdashboard",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T07:31:28Z"
+      "checked_updated_at": "2026-12-18T13:47:19Z"
     },
     {
       "full_name": "theBigGavin/opc-office-view",
@@ -155439,6 +155610,11 @@
       "full_name": "tianmengsky/dsh-desktop-watchdog",
       "verdict": "bundle-plugin",
       "checked_updated_at": "2026-12-05T18:33:56Z"
+    },
+    {
+      "full_name": "tianmingtianming/dsh-blackpig-ai-feed-reminder",
+      "verdict": "bundle-plugin",
+      "checked_updated_at": "2026-12-18T18:34:41Z"
     },
     {
       "full_name": "tianmingwan/balanced-search",
@@ -157631,7 +157807,7 @@
     {
       "full_name": "Tranquillitatis-Lab/dsh-live-compact",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T08:59:14Z"
+      "checked_updated_at": "2026-12-18T16:18:48Z"
     },
     {
       "full_name": "Tranquillitatis-Lab/dsh-office-kit",
@@ -158199,7 +158375,7 @@
     {
       "full_name": "tt-a1i/archify",
       "verdict": "pkg-plain",
-      "checked_updated_at": "2026-12-18T10:12:57Z"
+      "checked_updated_at": "2026-12-18T18:25:54Z"
     },
     {
       "full_name": "TT-Wang/dsh-agent-swarm",
@@ -158678,7 +158854,7 @@
     {
       "full_name": "tw93/Mole",
       "verdict": "script",
-      "checked_updated_at": "2026-12-18T10:12:48Z"
+      "checked_updated_at": "2026-12-18T18:27:13Z"
     },
     {
       "full_name": "twanonymous/agent-dispatch-cli",
@@ -167502,11 +167678,6 @@
       "checked_updated_at": "2026-12-18T08:14:18Z"
     },
     {
-      "full_name": "v587d/kidpilot",
-      "verdict": "pkg-plain",
-      "checked_updated_at": "2026-12-18T08:14:18Z"
-    },
-    {
       "full_name": "v8srm7p5tj-lgtm/dsh-story-loom",
       "verdict": "bundle-plugin",
       "checked_updated_at": "2026-11-16T04:42:30Z"
@@ -169667,7 +169838,7 @@
     {
       "full_name": "volcengine/OpenViking",
       "verdict": "manual",
-      "checked_updated_at": "2026-12-18T09:26:55Z"
+      "checked_updated_at": "2026-12-18T18:27:15Z"
     },
     {
       "full_name": "vollegrewar/dsh-tool-highlight",
@@ -169775,7 +169946,7 @@
     {
       "full_name": "vshulcz/deja-vu",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T09:36:49Z"
+      "checked_updated_at": "2026-12-18T17:17:17Z"
     },
     {
       "full_name": "vshulcz/dsh-deja",
@@ -171168,6 +171339,11 @@
       "checked_updated_at": "2026-11-10T13:00:13Z"
     },
     {
+      "full_name": "wangxichengwei/dsh-execution-atlas",
+      "verdict": "bundle-plugin",
+      "checked_updated_at": "2026-12-18T16:45:40Z"
+    },
+    {
       "full_name": "wangxihe951/dsh-operation-review",
       "verdict": "bundle-plugin",
       "checked_updated_at": "2026-12-09T17:47:23Z"
@@ -172280,7 +172456,7 @@
     {
       "full_name": "webkubor/dsh-bloom-theme",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T08:32:26Z"
+      "checked_updated_at": "2026-12-18T11:49:09Z"
     },
     {
       "full_name": "webkubor/dsh-env-inspector",
@@ -172906,7 +173082,7 @@
     {
       "full_name": "weishuyue/SkydiveKit",
       "verdict": "manual",
-      "checked_updated_at": "2026-12-18T07:54:09Z"
+      "checked_updated_at": "2026-12-18T13:06:21Z"
     },
     {
       "full_name": "weisiren000/dsh-remote-ops",
@@ -173861,7 +174037,7 @@
     {
       "full_name": "whiteguo233/OpenBiliClaw",
       "verdict": "manual",
-      "checked_updated_at": "2026-12-18T09:52:40Z"
+      "checked_updated_at": "2026-12-18T13:52:44Z"
     },
     {
       "full_name": "whitelonng/dsh-opencode-go-pool",
@@ -174775,7 +174951,7 @@
     {
       "full_name": "Windsander/Mebular",
       "verdict": "pkg-plain",
-      "checked_updated_at": "2026-12-18T08:19:06Z"
+      "checked_updated_at": "2026-12-18T17:30:24Z"
     },
     {
       "full_name": "Windsland52/dsh-auto-retry",
@@ -174939,7 +175115,7 @@
     {
       "full_name": "winlin926/dsh-carry",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T08:18:38Z"
+      "checked_updated_at": "2026-12-18T14:53:24Z"
     },
     {
       "full_name": "winlin926/dsh-remote-connect",
@@ -175891,7 +176067,7 @@
     {
       "full_name": "WNLUO/dsh-mobile-plugin",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T09:43:26Z"
+      "checked_updated_at": "2026-12-18T15:55:49Z"
     },
     {
       "full_name": "woaiCarlos/dsh-minimax-quota",
@@ -176913,7 +177089,7 @@
     {
       "full_name": "WSL043/dsh-codex-subscription",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T13:22:57Z"
+      "checked_updated_at": "2026-12-18T18:40:59Z"
     },
     {
       "full_name": "WSL043/dsh-dictation",
@@ -178884,7 +179060,7 @@
     {
       "full_name": "x-man97/dsh-remote-workspace",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-17T14:36:10Z"
+      "checked_updated_at": "2026-12-18T17:13:30Z"
     },
     {
       "full_name": "X-max0/dsh-override-guard",
@@ -182130,7 +182306,7 @@
     {
       "full_name": "xiaoso456/dsh-workflow-lite",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T00:34:12Z"
+      "checked_updated_at": "2026-12-18T16:01:11Z"
     },
     {
       "full_name": "XiaoSong1223/dsh-release-guardian",
@@ -183290,6 +183466,11 @@
       "full_name": "Xingcheng-wang/dsh-workflow",
       "verdict": "bundle-plugin",
       "checked_updated_at": "2026-12-09T05:44:32Z"
+    },
+    {
+      "full_name": "XingChenyu2008/dsh-course-replay-notes",
+      "verdict": "bundle-plugin",
+      "checked_updated_at": "2026-12-18T16:40:40Z"
     },
     {
       "full_name": "xinghailvzhe/memory-brain-graph-",
@@ -184710,7 +184891,7 @@
     {
       "full_name": "xqpsec/dsh-jailbreak",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T08:45:30Z"
+      "checked_updated_at": "2026-12-18T15:27:34Z"
     },
     {
       "full_name": "xqpsec/dsh-jalibreak",
@@ -188732,7 +188913,7 @@
     {
       "full_name": "yeeeverly-byte/eve-antigravity-acp",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-14T03:53:07Z"
+      "checked_updated_at": "2026-12-18T16:30:33Z"
     },
     {
       "full_name": "yeemio/dsh-owlrunkit",
@@ -189718,7 +189899,7 @@
     {
       "full_name": "yidasanqian/dsh-mac-intel-desktop",
       "verdict": "multi-plugin",
-      "checked_updated_at": "2026-12-18T09:38:06Z"
+      "checked_updated_at": "2026-12-18T14:50:21Z"
     },
     {
       "full_name": "YiDaWuYi/dsh-manga-workflow",
@@ -189866,7 +190047,7 @@
     {
       "full_name": "yikart/AiToEarn",
       "verdict": "manual",
-      "checked_updated_at": "2026-12-18T10:09:17Z"
+      "checked_updated_at": "2026-12-18T18:39:26Z"
     },
     {
       "full_name": "yikart/aitoearn-dsh-plugin",
@@ -190666,7 +190847,7 @@
     {
       "full_name": "yjh051108/dsh-advisor",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T08:21:10Z"
+      "checked_updated_at": "2026-12-18T11:52:22Z"
     },
     {
       "full_name": "yjh051108/dsh-engram-relay",
@@ -191140,7 +191321,7 @@
     {
       "full_name": "YoakeLight/dsh-open-in-app-off",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-03T14:50:22Z"
+      "checked_updated_at": "2026-12-18T17:28:07Z"
     },
     {
       "full_name": "YoakeLight/dsh-preset-chat",
@@ -192162,7 +192343,7 @@
     {
       "full_name": "ysr666/dsh-vision-router",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T13:42:33Z"
+      "checked_updated_at": "2026-12-18T16:28:32Z"
     },
     {
       "full_name": "ysthink/dsh-session-manager",
@@ -192340,7 +192521,7 @@
     {
       "full_name": "Yu-tao-Li/dsh-computer-use-win",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T15:21:02Z"
+      "checked_updated_at": "2026-12-18T17:15:27Z"
     },
     {
       "full_name": "Yu-tao-Li/dsh-pin",
@@ -193453,6 +193634,11 @@
       "full_name": "YuLaiZ/dsh-quip",
       "verdict": "bundle-plugin",
       "checked_updated_at": "2026-12-07T06:22:34Z"
+    },
+    {
+      "full_name": "YuLaiZ/dsh-whaleport",
+      "verdict": "bundle-plugin",
+      "checked_updated_at": "2026-12-18T16:51:52Z"
     },
     {
       "full_name": "YuLaiZ/dsh-widthkeeper",
@@ -196926,7 +197112,7 @@
     {
       "full_name": "zenstory-ai/oh-story-dsh",
       "verdict": "pkg-plain",
-      "checked_updated_at": "2026-12-18T10:01:43Z"
+      "checked_updated_at": "2026-12-18T12:55:44Z"
     },
     {
       "full_name": "zenvertao/dsh-inline-comments",
@@ -197135,7 +197321,7 @@
     {
       "full_name": "zerofancy/dsh-startup-skip",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-10-22T19:22:44Z"
+      "checked_updated_at": "2026-12-18T16:46:56Z"
     },
     {
       "full_name": "ZeroHackz/OpenFlowFrames",
@@ -198466,6 +198652,11 @@
       "full_name": "ZhaoGC4/dsh-cua-preview",
       "verdict": "cordis-plugin",
       "checked_updated_at": "2026-10-21T14:53:58Z"
+    },
+    {
+      "full_name": "zhaoguoqiang-hub/dsh-novel-anchor",
+      "verdict": "bundle-plugin",
+      "checked_updated_at": "2026-12-18T16:56:30Z"
     },
     {
       "full_name": "zhaoguoqiang-hub/dsh-soul-engine",
@@ -199991,7 +200182,7 @@
     {
       "full_name": "zhoushoujianwork/easyeda-agent",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T09:01:14Z"
+      "checked_updated_at": "2026-12-18T15:39:18Z"
     },
     {
       "full_name": "zhoushuoshi-code/dsh-live",
@@ -200130,7 +200321,7 @@
     {
       "full_name": "zhu1090093659/dsh-web",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T09:42:52Z"
+      "checked_updated_at": "2026-12-18T17:37:29Z"
     },
     {
       "full_name": "zhu1090093659/dsh-web-ui",
@@ -201550,7 +201741,7 @@
     {
       "full_name": "zkforge/dsh-claude-desktop-theme",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-18T04:53:55Z"
+      "checked_updated_at": "2026-12-18T18:34:59Z"
     },
     {
       "full_name": "zkl22492-star/Toolfolk-for-DSH",
@@ -202606,7 +202797,7 @@
     {
       "full_name": "ZSeven-W/openpencil",
       "verdict": "manual",
-      "checked_updated_at": "2026-12-18T10:03:56Z"
+      "checked_updated_at": "2026-12-18T18:35:20Z"
     },
     {
       "full_name": "ZSeven-W/rish-app",
@@ -203029,7 +203220,7 @@
     {
       "full_name": "zuoyunlai/dsh-daylens",
       "verdict": "bundle-plugin",
-      "checked_updated_at": "2026-12-16T07:45:58Z"
+      "checked_updated_at": "2026-12-18T15:49:02Z"
     },
     {
       "full_name": "zuoyunlai/dsh-healthkit",
@@ -203678,6 +203869,11 @@
       "full_name": "zz0-0/dsh-tab-indicator",
       "verdict": "bundle-plugin",
       "checked_updated_at": "2026-11-03T00:12:41Z"
+    },
+    {
+      "full_name": "zz1115682997-maker/dsh-scroll-button-side",
+      "verdict": "bundle-plugin",
+      "checked_updated_at": "2026-12-18T16:04:20Z"
     },
     {
       "full_name": "zz12138111/dsh-context-governance",

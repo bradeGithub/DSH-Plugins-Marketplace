@@ -1,118 +1,20 @@
 {
-  "generated_at": "2026-12-18T13:02:22.386Z",
-  "count": 16,
+  "generated_at": "2026-12-18T19:42:24.363Z",
+  "count": 2,
   "items": [
     {
-      "full_name": "Ansellwan/DeepSeekHarness-Session-Delete",
-      "previous": "web-ui",
-      "current": "resource",
-      "desc_now": "为 DeepSeek Harness 侧栏补上官方缺失的「删除会话」，并在底部提供「清理分组」批量面板：运行中置灰、二次确认、注册表与磁盘真删除。 Delete-session action + workspace cleanup panel for the DeepSeek Harness sidebar.",
-      "desc_prev": "为 DeepSeek Harness 侧栏补上官方缺失的「删除会话」，并在底部提供「清理分组」批量面板：运行中置灰、二次确认、注册表与磁盘真删除。 Delete-session action + workspace cleanup panel for the DeepSeek Harness sidebar."
+      "full_name": "icanfinish11/dsh-context-mode",
+      "previous": "memory",
+      "current": "tool",
+      "desc_now": "DeepSeek Harness adapter for context-mode: project-isolated in-process ctx_* tools for local code execution, FTS5 search, DSH-native routing and timeouts.",
+      "desc_prev": "Context window optimization for DeepSeek Harness agents. Sandboxes tool output in-process (only what you print enters the conversation), persists session memory in an FTS5 knowledge base, and enforces routing via a system-prompt routing section."
     },
     {
-      "full_name": "GongYuanCaiJi/dsh-understand-anything",
+      "full_name": "yeeeverly-byte/eve-antigravity-acp",
       "previous": "other",
-      "current": "tool",
-      "desc_now": "理解任何东西技能包（移植自 Understand-Anything）",
-      "desc_prev": "理解任何东西技能包（移植自 Understand-Anything）"
-    },
-    {
-      "full_name": "GongYuanCaiJi/dsh-copilot-sdk",
-      "previous": "other",
-      "current": "tool",
-      "desc_now": "桥接 GitHub Copilot 订阅到 DeepSeek Harness（移植自 github/copilot-sdk）",
-      "desc_prev": "桥接 GitHub Copilot 订阅到 DeepSeek Harness（移植自 github/copilot-sdk）"
-    },
-    {
-      "full_name": "GongYuanCaiJi/dsh-i-have-adhd",
-      "previous": "other",
-      "current": "tool",
-      "desc_now": "ADHD 友好输出风格（移植自 i-have-adhd）",
-      "desc_prev": "ADHD 友好输出风格（移植自 i-have-adhd）"
-    },
-    {
-      "full_name": "GongYuanCaiJi/dsh-mattpocock-skills",
-      "previous": "other",
-      "current": "tool",
-      "desc_now": "DeepSeek Harness 插件：Matt Pocock 工程技能包——grilling、spec/ticket 流程、TDD、code review、domain modeling 等工程技能（移植自 mattpocock/skills）",
-      "desc_prev": "DeepSeek Harness 插件：Matt Pocock 工程技能包——grilling、spec/ticket 流程、TDD、code review、domain modeling 等工程技能（移植自 mattpocock/skills）"
-    },
-    {
-      "full_name": "GongYuanCaiJi/dsh-chinese-thinking",
-      "previous": "conversation",
-      "current": "tool",
-      "desc_now": "DeepSeek Harness 插件：让 agent 默认用中文思考与回复（移植自 superpowers-zh）",
-      "desc_prev": "DeepSeek Harness 插件：让 agent 默认用中文思考与回复（移植自 superpowers-zh）"
-    },
-    {
-      "full_name": "GongYuanCaiJi/dsh-obsidian-second-brain",
-      "previous": "other",
-      "current": "tool",
-      "desc_now": "Obsidian 第二大脑（移植自 obsidian-second-brain）",
-      "desc_prev": "Obsidian 第二大脑（移植自 obsidian-second-brain）"
-    },
-    {
-      "full_name": "SpellingDragon/dsh-better-quotes",
-      "previous": "other",
-      "current": "web-ui",
-      "desc_now": "Quote or forward whole messages in DeepSeek Harness Web — one-action quoting, right-Sidebar multi-select, durable message metadata, and cross-session forwarding",
-      "desc_prev": "One-click message quoting, multi-select, and cross-session forwarding for DeepSeek Harness Web"
-    },
-    {
-      "full_name": "Casval-Law/dsh-git-branch-spec",
-      "previous": "web-ui",
-      "current": "agent",
-      "desc_now": null,
-      "desc_prev": null
-    },
-    {
-      "full_name": "GongYuanCaiJi/dsh-changelog",
-      "previous": "other",
-      "current": "tool",
-      "desc_now": "自动生成发布说明（移植自 @noice-tech/pi-changelog）",
-      "desc_prev": "自动生成发布说明（移植自 @noice-tech/pi-changelog）"
-    },
-    {
-      "full_name": "GongYuanCaiJi/dsh-claude-code-templates",
-      "previous": "other",
-      "current": "tool",
-      "desc_now": "Claude Code 技能模板库（claude-code-templates 移植，897 个 SKILL.md）",
-      "desc_prev": "Claude Code 技能模板库（claude-code-templates 移植，897 个 SKILL.md）"
-    },
-    {
-      "full_name": "GongYuanCaiJi/dsh-claude-skills",
-      "previous": "other",
-      "current": "tool",
-      "desc_now": "362 个技能库（移植自 alirezarezvani/claude-skills）",
-      "desc_prev": "362 个技能库（移植自 alirezarezvani/claude-skills）"
-    },
-    {
-      "full_name": "GongYuanCaiJi/dsh-presets-zh",
-      "previous": "conversation",
-      "current": "tool",
-      "desc_now": "dsh（deepseek-harness）出厂 agent 预设提示词中文版（standard / cordis / code / minimal，按 locale 加载）",
-      "desc_prev": "dsh（deepseek-harness）出厂 agent 预设提示词中文版（standard / cordis / code / minimal，按 locale 加载）"
-    },
-    {
-      "full_name": "realpkuasule/dsh-side-notify",
-      "previous": "agent",
-      "current": "conversation",
-      "desc_now": "把侧边对话选定的消息直接发送给主会话中的助手。",
-      "desc_prev": "dsh-sidechat companion: push messages straight to the main agent (floating pill + /notify and /to-main commands)."
-    },
-    {
-      "full_name": "LukeYzb/dsh-search-switch-dyb",
-      "previous": "web-ui",
-      "current": "document",
-      "desc_now": "Switchable conversation UI tweaks for DeepSeek Harness: in-chat and cross-chat search (title/content scope, case, whole word, regex, recent searches), fuzzy @ candidates, draggable composer height, pinned plugin switches, and left-aligned decision buttons.",
-      "desc_prev": "Four switchable conversation UI tweaks for DeepSeek Harness: find in the current session, fuzzy @ candidates, drag the composer height, and left-aligned decision buttons."
-    },
-    {
-      "full_name": "suifeng3051/dsh-baidu-library",
-      "previous": "tool",
-      "current": "web-ui",
-      "desc_now": "在 DeepSeek Harness 左侧栏直接管理百度网盘文档：Markdown 编辑与实时预览、Office 文件预览、上传、整理，一份面板全部完成。",
-      "desc_prev": "你的专属资料库，支持markdown文件编辑，并且同步到百度网盘"
+      "current": "model",
+      "desc_now": "Eve Antigravity ACP for DSH · MIT fork of AlaIchhe/dsh-antigravity-acp 2.4.0 (agy 1.6.0, MCP preload gate, SWR quota) with offline MCP doctor",
+      "desc_prev": "Eve Antigravity ACP for DSH · MIT fork of AlaIchhe/dsh-antigravity-acp with a local MCP bridge self-test"
     }
   ]
 }
