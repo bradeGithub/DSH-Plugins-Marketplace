@@ -1,20 +1,27 @@
 {
-  "generated_at": "2026-12-18T19:42:24.363Z",
-  "count": 2,
+  "generated_at": "2026-12-19T00:36:22.710Z",
+  "count": 3,
   "items": [
     {
-      "full_name": "icanfinish11/dsh-context-mode",
-      "previous": "memory",
+      "full_name": "JinkaiLiu/dsh-autonomy",
+      "previous": "conversation",
       "current": "tool",
-      "desc_now": "DeepSeek Harness adapter for context-mode: project-isolated in-process ctx_* tools for local code execution, FTS5 search, DSH-native routing and timeouts.",
-      "desc_prev": "Context window optimization for DeepSeek Harness agents. Sandboxes tool output in-process (only what you print enters the conversation), persists session memory in an FTS5 knowledge base, and enforces routing via a system-prompt routing section."
+      "desc_now": "DeepSeek Harness (DSH) plugin for switching between Chat and Agent in one session. Control when AI can read files, edit code, and run commands.",
+      "desc_prev": "Switch between Chat and Agent without leaving your DeepSeek Harness session."
     },
     {
-      "full_name": "yeeeverly-byte/eve-antigravity-acp",
-      "previous": "other",
-      "current": "model",
-      "desc_now": "Eve Antigravity ACP for DSH · MIT fork of AlaIchhe/dsh-antigravity-acp 2.4.0 (agy 1.6.0, MCP preload gate, SWR quota) with offline MCP doctor",
-      "desc_prev": "Eve Antigravity ACP for DSH · MIT fork of AlaIchhe/dsh-antigravity-acp with a local MCP bridge self-test"
+      "full_name": "DDTomTom/dsh-code-pipeline",
+      "previous": "coding",
+      "current": "web-ui",
+      "desc_now": "A DeepSeek Harness plugin for planning, implementing, and independently reviewing code changes. Choose a model for each stage and follow the run in a live panel.",
+      "desc_prev": "DSH 复合代码开发流水线插件：Sol/Opus/DeepSeek 分阶段协作、独立验收、进度浮窗、逐环节模型与推理等级设置、中英双语"
+    },
+    {
+      "full_name": "DDTomTom/dsh-plugin-manager",
+      "previous": "resource",
+      "current": "web-ui",
+      "desc_now": "Manage DeepSeek Harness plugins from the sidebar. Filter by category, toggle individual components, and save or restore a set of enabled plugins.",
+      "desc_prev": "DSH 侧栏插件管理器：集中查看全部非原生插件，启用 / 停用 / 卸载，附功能描述"
     }
   ]
 }
