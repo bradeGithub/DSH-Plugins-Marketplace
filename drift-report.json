@@ -1,34 +1,55 @@
 {
-  "generated_at": "2026-12-19T12:11:29.168Z",
-  "count": 4,
+  "generated_at": "2026-12-19T17:29:33.058Z",
+  "count": 7,
   "items": [
     {
-      "full_name": "shuxidemosheng/dsh-almanac",
+      "full_name": "2768651338/dsh-effort-slider",
+      "previous": "model",
+      "current": "vision",
+      "desc_now": "可配置的 DSH 推理强度控制插件 / Configurable DeepSeek Harness reasoning-effort control with Fire, Matrix, Ripple, Native styles, wire-dialect provisioning, and third-party model support.",
+      "desc_prev": "仿 Claude Code 推理等级滑块 支持第三方模型 DSH 插件"
+    },
+    {
+      "full_name": "AIcivilization/dsh-checkin-all",
       "previous": "tool",
       "current": "notify",
-      "desc_now": "DeepSeek Harness 黄历 / 玄学 / 算命 / 占卜 / 民俗插件：黄历宜忌、万年历、八字、紫微、六爻、梅花、小六壬、观音灵签、择日、合婚、称骨、每日运势、日程提醒｜Chinese almanac & divination toolkit (local-only)",
-      "desc_prev": "Chinese almanac toolkit plugin for DeepSeek Harness: 黄历宜忌 / 八字排盘 / 择吉日 / 观音灵签 2>&1"
+      "desc_now": "每日自动签到领积分 + Epic 每周免费游戏提醒与领取：内置 MiniMax Code、WPS 灵犀、百度 DuMate、AStudio、Qoder、Trae、豆包、华为 CodeArts、腾讯 WorkBuddy（国内版 / 国际版）、商汤小浣熊、天翼 AI、OfficeAce、有道 LobsterAI 等服务，多账号、多地区（国区 / 美区）各领各的，自动查游戏库、假日神秘游戏提醒、DIY 自定义签到。DeepSeek Harness (dsh) 插件。",
+      "desc_prev": "每日自动签到领积分 + Epic 每周免费游戏提醒与领取：内置 MiniMax Code、WPS 灵犀、百度 DuMate、AStudio、Qoder、Trae、豆包、华为 CodeArts、腾讯 WorkBuddy（国内版 / 国际版）、商汤小浣熊、天翼 AI、OfficeAce、有道 LobsterAI 等服务，多账号、多地区（国区 / 美区）各领各的，自动查游戏库、假日神秘游戏提醒、DIY 自定义签到。DeepSeek Harness (dsh) 插件。"
     },
     {
-      "full_name": "InvisibleZero/dsh-gated-workflow",
+      "full_name": "xiaobaijiadepugongyingpai-coder/dsh-crew-x",
       "previous": "agent",
-      "current": "resource",
-      "desc_now": "给 DeepSeek Harness 的 Agent 工作流插件：四态状态机 + 程序级门禁 + 两层手册（human-in-the-loop）",
-      "desc_prev": null
+      "current": "coding",
+      "desc_now": "Fan out read/write coding, parallel audits & multi-turn debugging from Claude Code/Codex/Antigravity/Grok to DSH.",
+      "desc_prev": "Fan out read/write coding, parallel audits & multi-turn debugging from Claude Code/Codex/Antigravity/Grok to DSH."
     },
     {
-      "full_name": "iridyne/replica",
+      "full_name": "ZZR-rui-997/dsh-project-dept",
+      "previous": "other",
+      "current": "agent",
+      "desc_now": "A project-dept skill plus the bundle that registers it: opening gate, three-layer acceptance with an independent blind reviewer, baseline self-audit, delivery ledger.",
+      "desc_prev": "A project-dept skill plus the bundle that registers it: opening gate, three-layer acceptance with an independent blind reviewer, baseline self-audit, delivery ledger."
+    },
+    {
+      "full_name": "idealclover/dsh-session-title-studio",
+      "previous": "other",
+      "current": "conversation",
+      "desc_now": "会话标题工坊 · 支持 DeepSeek Harness 0.3 / 0.2。批量整理旧对话，话题变化时自动更新标题，默认保留手动命名。Retitle chats in bulk and refresh titles as topics change. Custom prompts, emoji and a separate title model.",
+      "desc_prev": "会话标题工坊 · 支持 DeepSeek Harness 0.3 / 0.2。批量整理旧对话，话题变化时自动更新标题，默认保留手动命名。Retitle chats in bulk and refresh titles as topics change. Custom prompts, emoji and a separate title model."
+    },
+    {
+      "full_name": "wujiwuxing/dsh-plugin-font-studio",
       "previous": "other",
       "current": "coding",
-      "desc_now": "Outbound fact gate for coding agents (dropped metrics, broken URLs, private terms, placeholders) with optional personal voice calibration. Zero-dependency Python stdlib.",
-      "desc_prev": "Zero-dependency personal voice library compiler, BYOK LLM voice runner (OpenAI/DeepSeek/Anthropic/Ollama), and deterministic anti-AI-slop outbound gate."
+      "desc_now": "Typography studio for DeepSeek Harness Web UI (Settings → Font Studio): body/code/terminal font families and sizes, five text-colour roles for light and dark, and Monet-style colours sampled from the current wallpaper. 作者：无纪",
+      "desc_prev": "DSH (DeepSeek Harness) Web GUI plugin: Font Studio"
     },
     {
-      "full_name": "MagnoStud10/magpie-routing",
-      "previous": "other",
-      "current": "tool",
-      "desc_now": "Live Magpie gateway routing visualizer for DeepSeek Harness sessions",
-      "desc_prev": "Live Magpie gateway routing visualizer for DeepSeek Harness sessions"
+      "full_name": "Lh1314-China/weibo-tide",
+      "previous": "web-ui",
+      "current": "memory",
+      "desc_now": "微博潮 —— 把微博 H5 接口接进 DSH：热搜、热门流、详情、评论、用户、点赞、收藏、私信、关注、发博；支持自动巡检、历史墙、记忆、日记与月报归档、运行日志、评论区守护与回复复核、模型线路自动发现/跟随宿主默认、风控熔断、面板扫码登录、总闸/静默时段与负责会话唤醒",
+      "desc_prev": "微博潮 · weibo-tide：把微博 H5 接口接进 DSH —— 热搜、热门流、发博、评论、私信、关注；自动巡检与历史墙、评论区守护、模型智能挑选与价值判断、面板扫码登录与负责会话唤醒。"
     }
   ]
 }
