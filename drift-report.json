@@ -1,27 +1,34 @@
 {
-  "generated_at": "2026-12-19T05:04:17.949Z",
-  "count": 3,
+  "generated_at": "2026-12-19T12:11:29.168Z",
+  "count": 4,
   "items": [
     {
-      "full_name": "v587d/kidpilot",
-      "previous": "other",
-      "current": "tool",
-      "desc_now": "The AI Copilot for Kids, Parents & Teachers — built as a DeepSeek harness plugin.",
-      "desc_prev": "The AI Copilot for Kids, Parents & Teachers — built as a DeepSeek harness plugin."
+      "full_name": "shuxidemosheng/dsh-almanac",
+      "previous": "tool",
+      "current": "notify",
+      "desc_now": "DeepSeek Harness 黄历 / 玄学 / 算命 / 占卜 / 民俗插件：黄历宜忌、万年历、八字、紫微、六爻、梅花、小六壬、观音灵签、择日、合婚、称骨、每日运势、日程提醒｜Chinese almanac & divination toolkit (local-only)",
+      "desc_prev": "Chinese almanac toolkit plugin for DeepSeek Harness: 黄历宜忌 / 八字排盘 / 择吉日 / 观音灵签 2>&1"
     },
     {
-      "full_name": "suifeng3051/dsh-baidu-library",
-      "previous": "web-ui",
-      "current": "document",
-      "desc_now": "天然兼容 DeepSeek Harness：在左侧栏管理你的「我的资料库」，随时记录和编辑 Markdown，预览 PDF / Office / HTML 文件，内容自动保存并同步百度网盘。内置模型工具让 Agent 随时加载资料库资料，上传、下载、读取也一路通畅。",
-      "desc_prev": "在 DeepSeek Harness 左侧栏直接管理百度网盘文档：Markdown 编辑与实时预览、Office 文件预览、上传、整理，一份面板全部完成。"
+      "full_name": "InvisibleZero/dsh-gated-workflow",
+      "previous": "agent",
+      "current": "resource",
+      "desc_now": "给 DeepSeek Harness 的 Agent 工作流插件：四态状态机 + 程序级门禁 + 两层手册（human-in-the-loop）",
+      "desc_prev": null
     },
     {
-      "full_name": "chendb888/dsh-application-blueprint-library",
+      "full_name": "iridyne/replica",
       "previous": "other",
       "current": "coding",
-      "desc_now": "DSH 图纸库：按玩法、引擎和六维评分挑选可复验游戏图纸；把任务、文件范围和验收标准导入看板，供 AI 按任务开发。",
-      "desc_prev": null
+      "desc_now": "Outbound fact gate for coding agents (dropped metrics, broken URLs, private terms, placeholders) with optional personal voice calibration. Zero-dependency Python stdlib.",
+      "desc_prev": "Zero-dependency personal voice library compiler, BYOK LLM voice runner (OpenAI/DeepSeek/Anthropic/Ollama), and deterministic anti-AI-slop outbound gate."
+    },
+    {
+      "full_name": "MagnoStud10/magpie-routing",
+      "previous": "other",
+      "current": "tool",
+      "desc_now": "Live Magpie gateway routing visualizer for DeepSeek Harness sessions",
+      "desc_prev": "Live Magpie gateway routing visualizer for DeepSeek Harness sessions"
     }
   ]
 }
