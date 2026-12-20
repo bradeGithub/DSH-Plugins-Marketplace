@@ -1,20 +1,13 @@
 {
-  "generated_at": "2026-12-19T21:27:48.375Z",
-  "count": 2,
+  "generated_at": "2026-12-20T00:59:09.081Z",
+  "count": 1,
   "items": [
     {
-      "full_name": "Ann5t/dsh-bili-recap",
-      "previous": "tool",
-      "current": "memory",
-      "desc_now": "DeepSeek Harness 的 B 站插件。将视频整理成可搜索的图文笔记，支持时间戳回看、画面引用与追问、离线阅读。",
-      "desc_prev": "DSH plugin: Bilibili link -> subtitles / DeepSeek ASR -> demand-driven frames -> timestamped Markdown and single-file HTML recap."
-    },
-    {
-      "full_name": "MacilyDots/dsh-wangchao",
-      "previous": "web-ui",
-      "current": "conversation",
-      "desc_now": "DeepSeek Harness 跨会话观察与治理插件（御书房）：独立 Windows WPF 窗口、继承管道通信、授权投影与 Fail-Closed",
-      "desc_prev": "把散落在几十个 AI 对话里的上下文、项目和决定收拢到一个工作台。每条结论都能追到出处，计划采纳和执行授权分开，默认只读、默认不花钱。DeepSeek Harness 插件，界面叫「御书房」。"
+      "full_name": "AlpFallen/dsh-charlotte",
+      "previous": "conversation",
+      "current": "resource",
+      "desc_now": "DeepSeek Harness 技能推荐启动器：对话开始按场景挑技能，回合结束按当前意图推荐，一键把 /技能名 放进输入框；只读挂载 Claude/Codex/ZCode/Cursor/Gemini 技能目录。",
+      "desc_prev": "DeepSeek Harness 技能启动器：对话内实时推荐、授权后一次点击加载、只读挂载 Claude/Codex/ZCode/Cursor/Gemini 技能库"
     }
   ]
 }
