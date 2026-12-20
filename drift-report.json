@@ -1,13 +1,48 @@
 {
-  "generated_at": "2026-12-20T00:59:09.081Z",
-  "count": 1,
+  "generated_at": "2026-12-20T08:08:15.559Z",
+  "count": 6,
   "items": [
     {
-      "full_name": "AlpFallen/dsh-charlotte",
+      "full_name": "Gaudi-XIX/dsh-agy-cli",
+      "previous": "tool",
+      "current": "web-ui",
+      "desc_now": "在 DSH 里直接用你本机已登录的 Gemini 账号跑模型：每轮请求由官方 Antigravity CLI 的 agy.exe 自己发出并签名，不反代、不模拟协议、不改二进制，凭据存在你本机的 Windows 凭据管理器；工具执行、权限审批和工作区沙箱仍归 DSH，每一步可见可拦；额度在面板里直接看，常用项在插件详情页里改；无输出默认 30 分钟自动收尾。",
+      "desc_prev": "在 DSH 里直接用你本机已登录的 Gemini 账号跑模型——每轮请求由官方 agy.exe 自己发出并签名，不反代、不模拟协议、不改二进制，账号侧和你直接用官方客户端一样，凭据只留在本机。AGY 只做推理，工具执行、权限审批、工作区沙箱仍归 DSH，每一步可见可拦。无输出默认 30 分钟自动收尾，不卡死、不留孤儿进程。"
+    },
+    {
+      "full_name": "Raysnows/dsh-live-compact-x",
+      "previous": "tool",
+      "current": "memory",
+      "desc_now": "DeepSeek Harness context compression plugin — prefix-cache friendly compaction, token savings, searchable/recallable history, bilingual panel. 中文：DSH 上下文压缩插件，保留缓存前缀、省 token、可检索回读。",
+      "desc_prev": "dsh-live-compact 的 fork（原作 MerkyorLynn, MIT）：净收益门槛、零副本存储（索引 + 日志回读）、大刀/小刀两级压缩"
+    },
+    {
+      "full_name": "chinjason101-lang/zhiyin-time-to-think",
       "previous": "conversation",
-      "current": "resource",
-      "desc_now": "DeepSeek Harness 技能推荐启动器：对话开始按场景挑技能，回合结束按当前意图推荐，一键把 /技能名 放进输入框；只读挂载 Claude/Codex/ZCode/Cursor/Gemini 技能目录。",
-      "desc_prev": "DeepSeek Harness 技能启动器：对话内实时推荐、授权后一次点击加载、只读挂载 Claude/Codex/ZCode/Cursor/Gemini 技能库"
+      "current": "other",
+      "desc_now": "知音 · Time to Think — Audio-first, evidence-grounded video understanding plugin for DSH NEXT Desktop (Windows x64 · Public Beta).",
+      "desc_prev": "知音 · Time to Think — An audio-first AI assistant for understanding videos, podcasts, lectures, and conversations. Take back your time."
+    },
+    {
+      "full_name": "jiajie-dev/dsh-connect-qoder",
+      "previous": "other",
+      "current": "tool",
+      "desc_now": "Connect Qoder models to DeepSeek Harness through their PATs, with a multi-account pool, daily check-in, automatic failover, and a read-only credits overview.",
+      "desc_prev": null
+    },
+    {
+      "full_name": "outsmall/dsh-plugin-xc-compliance",
+      "previous": "tool",
+      "current": "notify",
+      "desc_now": "GPSR research for DeepSeek Harness and Kimi. Search EUR-Lex for EU Responsible Person rules and Safety Gate for historical product alerts with two read-only MCP tools. Model access uses your account. 欧盟产品合规检索，查欧代义务、上架条款及历史安全通报。",
+      "desc_prev": "EU product compliance research for DeepSeek Harness and Kimi. The DeepSeek JavaScript plugin connects to two read-only MCP tools. Model access uses your own account. 欧盟合规资料检索，核对 GPSR 欧盟责任人（欧代）要求和历史产品安全通报。"
+    },
+    {
+      "full_name": "feverZHONG/dsh-plugin-persona-workbench",
+      "previous": "coding",
+      "current": "web-ui",
+      "desc_now": "DSH persona workbench code plugin: grouped persona editing, per-session switching, avatar cropping, guarded context injection, AI import and assist, character cards, bounded read-aloud, and local history. Includes a Chinese/English workbench switcher and bilingual docs. · v2.4.0 · Compatible with DSH 0.3.0-rc.4",
+      "desc_prev": "DSH 身份人设类代码插件：分组编辑角色人设，支持会话绑定、动态上下文注入、会话头像展示、大图裁剪与 WebP 转换、AI 导入补全、角色卡、TTS 朗读、版本历史与导入导出；v2.2.1 · 适配 DSH 0.3.0-rc.4"
     }
   ]
 }
