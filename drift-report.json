@@ -1,76 +1,41 @@
 {
-  "generated_at": "2026-12-22T06:33:27.236Z",
-  "count": 10,
+  "generated_at": "2026-12-22T14:03:31.769Z",
+  "count": 5,
   "items": [
     {
-      "full_name": "efrem-labs/niro-releases",
-      "previous": "memory",
-      "current": "tool",
-      "desc_now": "Meet nia, your personal AI assistant on iPhone. Pick up conversations and hand off tasks with NIRO Bridge for Mac (available), Windows and Linux (in testing).",
-      "desc_prev": "NIRO 0.4 — Your coding agents on iPhone. Universal Search, Project Memory and session continuation for Hermes, DeepSeek Harness, OpenCode, Qwen Code, Kimi Code and MiMo. Mac Bridge installers and docs."
-    },
-    {
-      "full_name": "ddtcorex/maestro-skills",
-      "previous": "tool",
-      "current": "web-ui",
-      "desc_now": "Agent skills hub and Cordis plugin for DeepSeek Harness, Claude Code, Codex CLI, Antigravity CLI, OpenCode and GitHub Copilot: Govard, Magento 2, Laravel, Symfony, WordPress, PHP, design, process, guard and lean skills.",
-      "desc_prev": "Universal AI Agent Development Skills Hub & Cordis Plugin for Govard, Magento 2, Laravel. Works with Claude Code, Codex CLI, OpenCode, GitHub Copilot, DeepSeek Harness."
-    },
-    {
-      "full_name": "ddtcorex/dsh-maestro-remote",
-      "previous": "tool",
-      "current": "notify",
-      "desc_now": "Maestro remote: named Cloudflare tunnel for DeepSeek Harness using native remote access and the Telegram launch-token login link",
-      "desc_prev": "Remote access for DeepSeek Harness: cloudflared tunnel, LAN and public proxies with a PIN gate, QR pairing and Maestro PWA branding"
-    },
-    {
-      "full_name": "ienugr/dsh-salah",
+      "full_name": "ccch1mneyyy/dsh-Go",
       "previous": "other",
-      "current": "web-ui",
-      "desc_now": "Prayer times, a next-prayer countdown, and a floating widget for DeepSeek Harness.",
-      "desc_prev": null
+      "current": "agent",
+      "desc_now": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "desc_prev": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。"
     },
     {
-      "full_name": "SangonomiyaSomi/dsh-session-manager-enhanced",
-      "previous": "web-ui",
-      "current": "conversation",
-      "desc_now": "用于 DeepSeek Harness Desktop 的增强版会话管理插件",
-      "desc_prev": "Session and message manager for the DeepSeek Harness Web UI (会话与消息)"
-    },
-    {
-      "full_name": "SangonomiyaSomi/dsh-desktop-power-menu",
+      "full_name": "kissfirembx/dsh-skill-map",
       "previous": "web-ui",
       "current": "other",
-      "desc_now": "用于 DeepSeek Harness Desktop 的电源菜单插件",
-      "desc_prev": "Desktop power menu for DeepSeek Harness: refresh, close, and restart DSH from the lower-left sidebar."
+      "desc_now": "把 DSH 里的 skill 分好类，一眼找到要用的那个，还能用你自己的语言。",
+      "desc_prev": "DSH skill map: all your loaded skills, sorted into your own categories, in a right-sidebar tab."
     },
     {
-      "full_name": "SangonomiyaSomi/dsh-cot-cn-constraint",
+      "full_name": "N5Tar/dsh-chonky-fish",
+      "previous": "web-ui",
+      "current": "coding",
+      "desc_now": "大肥鱼Agent IDE",
+      "desc_prev": "DSH Chonky Fish — 大肥鱼 · 小鱼塘管理台：DSH 聊天面板 + chonkyfish agent preset + 小鱼塘蓝白主题皮肤"
+    },
+    {
+      "full_name": "qq111987654321/dsh-emberwick",
       "previous": "tool",
       "current": "conversation",
-      "desc_now": "用于 DeepSeek Harness Desktop 的提示词中文约束插件",
-      "desc_prev": "DeepSeek Harness 提示词中文约束插件：把提示词、动态注入的上下文、技能说明、工具说明替换为中文，提高模型思维链保持中文的概率"
+      "desc_now": "At 65% context, asks the main model to rewrite the entire old conversation before the latest three original turns into a new old-history summary; previous summaries are folded in.",
+      "desc_prev": "Burns old tool-using work turns in DeepSeek Harness sessions into short snapshots at local midnight, keeping visible conclusions and pure chat."
     },
     {
-      "full_name": "Dysfunctional-And-Arrogant/dsh-pdf-studio",
-      "previous": "document",
-      "current": "memory",
-      "desc_now": "DeepSeek Harness 的 PDF 知识库：本地 SQLite 文献管理、Markdown 笔记、PDF 阅读批注、PubMed 与文章总结、分组 AI 原文问答（RAG）。",
-      "desc_prev": "DeepSeek Harness 的 PDF 工作室：本地批注、页面整理、多标签，以及基于 DSH 模型的全文摘要与对话。"
-    },
-    {
-      "full_name": "liullai/dsh_douyin_sx",
-      "previous": "memory",
-      "current": "notify",
-      "desc_now": "DeepSeek Harness 抖音私信自动回复插件：只处理未读私信，整份企业资料作为参考而非命中门槛，AI 按人设自然回答，收集用户联系方式，并通过 ClawBot 推送到个人微信。",
-      "desc_prev": "DeepSeek Harness 抖音私信自动回复插件：只处理未读私信，整份企业资料作知识库，AI 人设、原文依据校验，收集用户联系方式，并通过 ClawBot 推送到个人微信。"
-    },
-    {
-      "full_name": "MarcoHoo/dsh-screenkit",
+      "full_name": "MajidAsghariTabrizi/dsh-workbench-context",
       "previous": "other",
-      "current": "vision",
-      "desc_now": "An all-in-one DeepSeek Harness plugin for Windows. Translate selected text, capture and annotate screenshots, pin images to your desktop, and record your screen as MP4 or GIF. Supports 66 languages and regional variants.",
-      "desc_prev": null
+      "current": "tool",
+      "desc_now": "Trace a symbol through imports, aliases and tests under a file and byte budget. Independent DeepSeek Harness plugin with a local Node demo.",
+      "desc_prev": "Opt-in plugin compatible with DeepSeek Harness (DSH): bounded, ranked code context and impact analysis (workbench_context) for large workspaces."
     }
   ]
 }
