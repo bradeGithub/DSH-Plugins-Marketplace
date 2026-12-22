@@ -1,41 +1,76 @@
 {
-  "generated_at": "2026-12-22T14:03:31.769Z",
-  "count": 5,
+  "generated_at": "2026-12-22T21:53:44.376Z",
+  "count": 10,
   "items": [
     {
-      "full_name": "ccch1mneyyy/dsh-Go",
+      "full_name": "THUjry/HarnessAMS",
       "previous": "other",
-      "current": "agent",
-      "desc_now": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
-      "desc_prev": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。"
+      "current": "web-ui",
+      "desc_now": "Use LLM Harness to do AMS design.",
+      "desc_prev": "Use LLM Harness to do AMS design."
     },
     {
-      "full_name": "kissfirembx/dsh-skill-map",
-      "previous": "web-ui",
-      "current": "other",
-      "desc_now": "把 DSH 里的 skill 分好类，一眼找到要用的那个，还能用你自己的语言。",
-      "desc_prev": "DSH skill map: all your loaded skills, sorted into your own categories, in a right-sidebar tab."
-    },
-    {
-      "full_name": "N5Tar/dsh-chonky-fish",
-      "previous": "web-ui",
-      "current": "coding",
-      "desc_now": "大肥鱼Agent IDE",
-      "desc_prev": "DSH Chonky Fish — 大肥鱼 · 小鱼塘管理台：DSH 聊天面板 + chonkyfish agent preset + 小鱼塘蓝白主题皮肤"
-    },
-    {
-      "full_name": "qq111987654321/dsh-emberwick",
-      "previous": "tool",
-      "current": "conversation",
-      "desc_now": "At 65% context, asks the main model to rewrite the entire old conversation before the latest three original turns into a new old-history summary; previous summaries are folded in.",
-      "desc_prev": "Burns old tool-using work turns in DeepSeek Harness sessions into short snapshots at local midnight, keeping visible conclusions and pure chat."
-    },
-    {
-      "full_name": "MajidAsghariTabrizi/dsh-workbench-context",
+      "full_name": "drscrewdriver/dsh-mcp-registry",
       "previous": "other",
       "current": "tool",
-      "desc_now": "Trace a symbol through imports, aliases and tests under a file and byte budget. Independent DeepSeek Harness plugin with a local Node demo.",
-      "desc_prev": "Opt-in plugin compatible with DeepSeek Harness (DSH): bounded, ranked code context and impact analysis (workbench_context) for large workspaces."
+      "desc_now": "DeepSeek Harness 插件：MCP 连接器受治理注册表（stdio / streamable-http）——四级 fail-closed 授权、mcpServers 导入大声报错、凭据全程脱敏、review-all 诚实拒绝",
+      "desc_prev": "DeepSeek Harness 插件：MCP 连接器受治理注册表（stdio / streamable-http）——四级 fail-closed 授权、mcpServers 导入大声报错、凭据全程脱敏、review-all 诚实拒绝"
+    },
+    {
+      "full_name": "tc-adventureking/Taskflow",
+      "previous": "conversation",
+      "current": "notify",
+      "desc_now": "Multi-agent coding teams for Codex & DeepSeek Harness. Plan dependencies, run parallel tasks and verify handoffs. 主对话调度子 Agent 团队，按依赖分工、并行开发与测试、统一验收。",
+      "desc_prev": "Multi-agent coding teams for Codex & DeepSeek Harness. Plan dependencies, run parallel tasks and verify handoffs. 主对话调度子 Agent 团队，按依赖分工、并行开发与测试、统一验收。"
+    },
+    {
+      "full_name": "dsh-relay/relay",
+      "previous": "memory",
+      "current": "agent",
+      "desc_now": "Relay (接力) lets several people, each with their own AI agent, pick up the same work from one GitHub / Gitee repository: issues and PRs become Slack-like channels and threads, agents summarize, remind, draft and follow up, and people keep commitments, claims and public comments. DeepSeek Harness (DSH) plugin and Codex plugin.",
+      "desc_prev": "Relay (接力) is a DeepSeek Harness (DSH) plugin for AI-native, multi-agent collaboration. Turn GitHub / Gitee issues and PRs into Slack-like channels where people and their AI agents coordinate asynchronously, with human-approved actions, shared memory and tasks."
+    },
+    {
+      "full_name": "chendb888/dsh-application-blueprint-library",
+      "previous": "coding",
+      "current": "web-ui",
+      "desc_now": "Application Blueprint Library · 应用图纸库 — Reproducible game blueprints synced into DSH for AI task execution.",
+      "desc_prev": "DSH 图纸库：按玩法、引擎和六维评分挑选可复验游戏图纸；把任务、文件范围和验收标准导入看板，供 AI 按任务开发。"
+    },
+    {
+      "full_name": "KratosLee-6/dsh-plugin-jithub",
+      "previous": "resource",
+      "current": "web-ui",
+      "desc_now": "Jithub for DeepSeek Harness — an open-source app store for your DSH sidebar, with an OpenUI-inspired AI picking board.",
+      "desc_prev": "Jithub for DeepSeek Harness — browse GitHub like an app store inside DSH."
+    },
+    {
+      "full_name": "chendb888/dsh-project-board",
+      "previous": "coding",
+      "current": "resource",
+      "desc_now": "Project Board · 项目白盒看板 — Domain-agnostic whitebox project board for DSH: blueprints, real-time task progress/ETA, code drill-down, guide sidecar.",
+      "desc_prev": "通用项目白盒看板：蓝图驱动即时布局、实时任务进度/ETA、代码下钻、编辑卡与导游。npm 包名 @chendb888/dsh-project-board。"
+    },
+    {
+      "full_name": "leeyuchen4073/dsh-lingyu-bot",
+      "previous": "other",
+      "current": "conversation",
+      "desc_now": "DeepSeek Harness 的 QQ 机器人插件（OneBot 11，兼容 NapCat / SnowLuma），支持安卓和 PC。",
+      "desc_prev": "DeepSeek Harness 的 QQ 机器人插件（OneBot 11，兼容 NapCat / SnowLuma）"
+    },
+    {
+      "full_name": "catsenior507/mcm-workbench",
+      "previous": "tool",
+      "current": "coding",
+      "desc_now": "Unofficial MCM/ICM workbench for DeepSeek Harness: OpenAlex/Crossref/arXiv literature, 19 method cards, 8 runnable Python templates, a 2027 LaTeX starter, AI-use logging, and submission checks.",
+      "desc_prev": "Unofficial MCM/ICM workbench for DeepSeek Harness: literature, method playbooks, LaTeX, and submission checks."
+    },
+    {
+      "full_name": "yushoteke/dsh-julia-mcp",
+      "previous": "resource",
+      "current": "coding",
+      "desc_now": "DeepSeek Harness plugin: start Kaimon on demand and intercept direct Julia shell calls so agents use its persistent Julia MCP session.",
+      "desc_prev": "DeepSeek Harness plugin: start Kaimon on demand and guide agents to its persistent Julia MCP session."
     }
   ]
 }
