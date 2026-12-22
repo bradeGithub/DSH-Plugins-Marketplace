@@ -1,69 +1,41 @@
 {
-  "generated_at": "2026-12-21T14:31:56.620Z",
-  "count": 9,
+  "generated_at": "2026-12-21T23:37:11.172Z",
+  "count": 5,
   "items": [
     {
-      "full_name": "Tencent/workrally-for-dsh",
+      "full_name": "wdcjx/Embedded-programming",
+      "previous": "vision",
+      "current": "coding",
+      "desc_now": "面向 AI Agent 的 STM32 开发技能：SPL/HAL × 裸机/FreeRTOS 四轨代码生成，带引脚分配表、接线表、工程结构检测器与静态纪律检查器。53 篇文档 / 114 条实测坑，覆盖 CANopen 移植、STM32WB 双核 BLE、OTA 安全差分、低功耗 STOP 电池节点；validator 五档密度域（F1/F4/L0）；CI：31 项静态回归 + 15 条规则级单测 + arm-gcc 真实编译；13 条行为契约经无上下文冷测试。",
+      "desc_prev": "面向 AI Agent 的 STM32 开发技能：SPL/HAL × 裸机/FreeRTOS 四轨代码生成，带引脚分配表、接线表、工程结构检测器与静态纪律检查器。53 篇文档 / 114 条实测坑，覆盖 CANopen 移植、STM32WB 双核 BLE、OTA 安全差分、低功耗 STOP 电池节点；validator 五档密度域（F1/F4/L0）；CI：31 项静态回归 + 15 条规则级单测 + arm-gcc 真实编译；13 条行为契约经无上下文冷测试。"
+    },
+    {
+      "full_name": "01NGVI-QINGYI/no-ai-style",
       "previous": "agent",
-      "current": "other",
-      "desc_now": "WorkRally 的 DeepSeek Harness（DSH）官方创作插件（npm: dsh-workrally）。",
-      "desc_prev": "workrally-for-dsh 是 WorkRally 的 DeepSeek Harness（DSH）插件，npm 包名为 dsh-workrally。装好后，DSH 里的 Agent 可以直接调用 WorkRally 生图、生视频、整理画布；插件同时带来一组创作技能，以及一个能看任务进度、成果和灵感模板的创作台。"
+      "current": "document",
+      "desc_now": "去除论文、报告与技术文档的机械「AI 腔」，同时严格保留事实、数据与引用 | Agent skill & DSH plugin for natural academic and professional writing",
+      "desc_prev": "去除论文、报告与技术文档的机械「AI 腔」，同时严格保留事实、数据与引用 | Agent skill & DSH plugin for natural academic and professional writing"
     },
     {
-      "full_name": "tan000tan/dsh-solidworks",
-      "previous": "tool",
-      "current": "agent",
-      "desc_now": "SolidWorks MCP integration for DeepSeek Harness — let an AI agent drive SolidWorks modeling. DeepSeek Harness 的 SolidWorks MCP 集成。",
-      "desc_prev": "DeepSeek Harness 的 SolidWorks MCP 集成（自本机仓库同步）"
+      "full_name": "ByteArbor/dsh-whale-isle-wallpaper",
+      "previous": "web-ui",
+      "current": "coding",
+      "desc_now": "鲸屿壁纸：DeepSeek Harness 动态壁纸、界面样式与壁纸工作台插件。Wallpaper library, interface atelier & studio for DeepSeek Harness.",
+      "desc_prev": null
     },
     {
-      "full_name": "toolsetlink/dsh-hive-link",
-      "previous": "other",
-      "current": "web-ui",
-      "desc_now": "Hive Link · 蜂群 — DeepSeek Harness 多智能体（multi-agent）会话的 3D 蜂园：任务进度、工具调用、上下文与回放，覆盖会话页、右侧栏和蜂群总览。Install dsh-hive-link from npm.",
-      "desc_prev": "Hive Link · Watch DeepSeek Harness agents work in a 3D bee garden and replay recorded sessions. Install dsh-hive-link from npm."
-    },
-    {
-      "full_name": "mpppp1169-svg/dsh-ai-voice-preset",
-      "previous": "other",
-      "current": "tool",
-      "desc_now": "DSH plugin: inject prepared multi-step transcripts as real history — multi-segment reasoning, structured tool replay records, images and code blocks.",
-      "desc_prev": "DSH plugin: insert a prepared user/assistant transcript into the open session as real history; generate a draft from a character card."
-    },
-    {
-      "full_name": "MokoKing666/dsh-davinci-qing",
-      "previous": "agent",
-      "current": "tool",
-      "desc_now": "Tri-Mode + Color Node Lab DaVinci Resolve Studio 21.2.2 plugin for DeepSeek Harness (76 tools): per-node SetCDL, DRX skeleton library, live-updating DCTL nodes, opt-in GUI node hotkeys, CompoundClip/ProjectLibrary/RemoteRender, ImageBlock previews & 4-gate safety. 兼容 DSH 0.3.0-rc.4。",
-      "desc_prev": "让青青住进你的dsh —— 连接 DeepSeek Harness 与 DaVinci Resolve Studio 的全流程工作流自动化桥梁，从媒体池归档、时间线粗剪到节点树调色与视觉审片，让创作者把时间留给创作。"
-    },
-    {
-      "full_name": "btsd321/dsh-remote-explorer",
+      "full_name": "BioAIEvolu/dsh-orca-hub",
       "previous": "tool",
       "current": "coding",
-      "desc_now": "远程开发启动器：把 dsh 装到远程主机并在本机浏览器中使用，凭据不离开本机",
-      "desc_prev": "Remote development launcher: install dsh on a remote host and use it from your local browser. LLM credentials never leave your machine."
+      "desc_now": "DS Bot ⇄ Orca multi-agent orchestration hub — DeepSeek Harness (DSH) plugin exposing Orca runs, tasks, workers, worktrees, terminals, browser & desktop automation via one dsh_orca_hub tool / DS Bot 的 Orca 多 Agent 编排中枢：一个 dsh_orca_hub 工具调用 Orca 的 Run、Task、Worker、Worktree、终端与浏览器/桌面自动化",
+      "desc_prev": "DS Bot hub plugin for Orca: coordinate Orca runs, tasks, workers and multi-agent work through DS Bot tools."
     },
     {
-      "full_name": "xin96536129-art/dsh-media-video-downloader-pro",
-      "previous": "conversation",
-      "current": "resource",
-      "desc_now": "视频下载器pro：在 DSH 里选画质下载 B站、抖音和小红书视频，挑选图集原图和封面，或把 B站课程存成 MP3。看教程时，还能让 AI 对照带时间戳的画面，一步步讲清操作。 / Video Downloader Pro: Download Bilibili, Douyin and Xiaohongshu videos at your chosen quality, pick individual photos and covers, or save a Bilibili lecture as an MP3. Ask AI in DSH to walk you through a tutorial using timestamped frames.",
-      "desc_prev": "视频下载器pro / Video Downloader Pro · DeepSeek Harness (DSH) 视频下载与 AI 视频理解插件。支持 B站视频下载、抖音和小红书视频解析、图集下载、音频提取、画质选择、封面保存和按时间段抽帧。Download videos, galleries and audio from Bilibili, Douyin, Xiaohongshu and other sites via yt-dlp. Explore timestamped frames in chat."
-    },
-    {
-      "full_name": "CX7799SR/dsh-plugin-freemind",
-      "previous": "model",
-      "current": "tool",
-      "desc_now": "DeepSeek Harness 插件：把摘要、翻译、润色、改格式、出初稿这类机械活外包给 FreeMind 的免费模型链，主模型只做验收。注册 4 个工具，0 积分。",
-      "desc_prev": "FreeMind zero-cost delegate plugin for DeepSeek Harness: offload mechanical LLM tasks to a free-model fallback chain."
-    },
-    {
-      "full_name": "Starfie1d1272/career-compass",
-      "previous": "agent",
-      "current": "web-ui",
-      "desc_now": "Cross-agent career exploration, campus recruitment tracking, and evidence-linked A4 resume workbench (Agent Skill + stdio MCP + local browser UI + CLI layout check + DSH plugin).",
-      "desc_prev": "DSH Desktop plugin for career exploration, campus recruitment tracking, evidence-linked resume preview, and interview preparation."
+      "full_name": "schicker108/dsh-session-tree",
+      "previous": "web-ui",
+      "current": "memory",
+      "desc_now": "DeepSeek Harness: sidebar session tree (workspaces > sessions > sub-sessions) with rename, sub-sessions (fork, knowledge-only, or move), newest-first order and permanent delete",
+      "desc_prev": "DeepSeek Harness: sidebar session tree (workspaces > sessions > sub-sessions) with rename, sub-sessions (fork, knowledge-only, or move), newest-first order and permanent delete"
     }
   ]
 }
