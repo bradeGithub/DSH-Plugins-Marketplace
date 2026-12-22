@@ -1,41 +1,76 @@
 {
-  "generated_at": "2026-12-21T23:37:11.172Z",
-  "count": 5,
+  "generated_at": "2026-12-22T06:33:27.236Z",
+  "count": 10,
   "items": [
     {
-      "full_name": "wdcjx/Embedded-programming",
-      "previous": "vision",
-      "current": "coding",
-      "desc_now": "面向 AI Agent 的 STM32 开发技能：SPL/HAL × 裸机/FreeRTOS 四轨代码生成，带引脚分配表、接线表、工程结构检测器与静态纪律检查器。53 篇文档 / 114 条实测坑，覆盖 CANopen 移植、STM32WB 双核 BLE、OTA 安全差分、低功耗 STOP 电池节点；validator 五档密度域（F1/F4/L0）；CI：31 项静态回归 + 15 条规则级单测 + arm-gcc 真实编译；13 条行为契约经无上下文冷测试。",
-      "desc_prev": "面向 AI Agent 的 STM32 开发技能：SPL/HAL × 裸机/FreeRTOS 四轨代码生成，带引脚分配表、接线表、工程结构检测器与静态纪律检查器。53 篇文档 / 114 条实测坑，覆盖 CANopen 移植、STM32WB 双核 BLE、OTA 安全差分、低功耗 STOP 电池节点；validator 五档密度域（F1/F4/L0）；CI：31 项静态回归 + 15 条规则级单测 + arm-gcc 真实编译；13 条行为契约经无上下文冷测试。"
+      "full_name": "efrem-labs/niro-releases",
+      "previous": "memory",
+      "current": "tool",
+      "desc_now": "Meet nia, your personal AI assistant on iPhone. Pick up conversations and hand off tasks with NIRO Bridge for Mac (available), Windows and Linux (in testing).",
+      "desc_prev": "NIRO 0.4 — Your coding agents on iPhone. Universal Search, Project Memory and session continuation for Hermes, DeepSeek Harness, OpenCode, Qwen Code, Kimi Code and MiMo. Mac Bridge installers and docs."
     },
     {
-      "full_name": "01NGVI-QINGYI/no-ai-style",
-      "previous": "agent",
-      "current": "document",
-      "desc_now": "去除论文、报告与技术文档的机械「AI 腔」，同时严格保留事实、数据与引用 | Agent skill & DSH plugin for natural academic and professional writing",
-      "desc_prev": "去除论文、报告与技术文档的机械「AI 腔」，同时严格保留事实、数据与引用 | Agent skill & DSH plugin for natural academic and professional writing"
+      "full_name": "ddtcorex/maestro-skills",
+      "previous": "tool",
+      "current": "web-ui",
+      "desc_now": "Agent skills hub and Cordis plugin for DeepSeek Harness, Claude Code, Codex CLI, Antigravity CLI, OpenCode and GitHub Copilot: Govard, Magento 2, Laravel, Symfony, WordPress, PHP, design, process, guard and lean skills.",
+      "desc_prev": "Universal AI Agent Development Skills Hub & Cordis Plugin for Govard, Magento 2, Laravel. Works with Claude Code, Codex CLI, OpenCode, GitHub Copilot, DeepSeek Harness."
     },
     {
-      "full_name": "ByteArbor/dsh-whale-isle-wallpaper",
-      "previous": "web-ui",
-      "current": "coding",
-      "desc_now": "鲸屿壁纸：DeepSeek Harness 动态壁纸、界面样式与壁纸工作台插件。Wallpaper library, interface atelier & studio for DeepSeek Harness.",
+      "full_name": "ddtcorex/dsh-maestro-remote",
+      "previous": "tool",
+      "current": "notify",
+      "desc_now": "Maestro remote: named Cloudflare tunnel for DeepSeek Harness using native remote access and the Telegram launch-token login link",
+      "desc_prev": "Remote access for DeepSeek Harness: cloudflared tunnel, LAN and public proxies with a PIN gate, QR pairing and Maestro PWA branding"
+    },
+    {
+      "full_name": "ienugr/dsh-salah",
+      "previous": "other",
+      "current": "web-ui",
+      "desc_now": "Prayer times, a next-prayer countdown, and a floating widget for DeepSeek Harness.",
       "desc_prev": null
     },
     {
-      "full_name": "BioAIEvolu/dsh-orca-hub",
-      "previous": "tool",
-      "current": "coding",
-      "desc_now": "DS Bot ⇄ Orca multi-agent orchestration hub — DeepSeek Harness (DSH) plugin exposing Orca runs, tasks, workers, worktrees, terminals, browser & desktop automation via one dsh_orca_hub tool / DS Bot 的 Orca 多 Agent 编排中枢：一个 dsh_orca_hub 工具调用 Orca 的 Run、Task、Worker、Worktree、终端与浏览器/桌面自动化",
-      "desc_prev": "DS Bot hub plugin for Orca: coordinate Orca runs, tasks, workers and multi-agent work through DS Bot tools."
+      "full_name": "SangonomiyaSomi/dsh-session-manager-enhanced",
+      "previous": "web-ui",
+      "current": "conversation",
+      "desc_now": "用于 DeepSeek Harness Desktop 的增强版会话管理插件",
+      "desc_prev": "Session and message manager for the DeepSeek Harness Web UI (会话与消息)"
     },
     {
-      "full_name": "schicker108/dsh-session-tree",
+      "full_name": "SangonomiyaSomi/dsh-desktop-power-menu",
       "previous": "web-ui",
+      "current": "other",
+      "desc_now": "用于 DeepSeek Harness Desktop 的电源菜单插件",
+      "desc_prev": "Desktop power menu for DeepSeek Harness: refresh, close, and restart DSH from the lower-left sidebar."
+    },
+    {
+      "full_name": "SangonomiyaSomi/dsh-cot-cn-constraint",
+      "previous": "tool",
+      "current": "conversation",
+      "desc_now": "用于 DeepSeek Harness Desktop 的提示词中文约束插件",
+      "desc_prev": "DeepSeek Harness 提示词中文约束插件：把提示词、动态注入的上下文、技能说明、工具说明替换为中文，提高模型思维链保持中文的概率"
+    },
+    {
+      "full_name": "Dysfunctional-And-Arrogant/dsh-pdf-studio",
+      "previous": "document",
       "current": "memory",
-      "desc_now": "DeepSeek Harness: sidebar session tree (workspaces > sessions > sub-sessions) with rename, sub-sessions (fork, knowledge-only, or move), newest-first order and permanent delete",
-      "desc_prev": "DeepSeek Harness: sidebar session tree (workspaces > sessions > sub-sessions) with rename, sub-sessions (fork, knowledge-only, or move), newest-first order and permanent delete"
+      "desc_now": "DeepSeek Harness 的 PDF 知识库：本地 SQLite 文献管理、Markdown 笔记、PDF 阅读批注、PubMed 与文章总结、分组 AI 原文问答（RAG）。",
+      "desc_prev": "DeepSeek Harness 的 PDF 工作室：本地批注、页面整理、多标签，以及基于 DSH 模型的全文摘要与对话。"
+    },
+    {
+      "full_name": "liullai/dsh_douyin_sx",
+      "previous": "memory",
+      "current": "notify",
+      "desc_now": "DeepSeek Harness 抖音私信自动回复插件：只处理未读私信，整份企业资料作为参考而非命中门槛，AI 按人设自然回答，收集用户联系方式，并通过 ClawBot 推送到个人微信。",
+      "desc_prev": "DeepSeek Harness 抖音私信自动回复插件：只处理未读私信，整份企业资料作知识库，AI 人设、原文依据校验，收集用户联系方式，并通过 ClawBot 推送到个人微信。"
+    },
+    {
+      "full_name": "MarcoHoo/dsh-screenkit",
+      "previous": "other",
+      "current": "vision",
+      "desc_now": "An all-in-one DeepSeek Harness plugin for Windows. Translate selected text, capture and annotate screenshots, pin images to your desktop, and record your screen as MP4 or GIF. Supports 66 languages and regional variants.",
+      "desc_prev": null
     }
   ]
 }
