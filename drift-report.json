@@ -1,27 +1,41 @@
 {
-  "generated_at": "2026-12-23T02:27:52.775Z",
-  "count": 3,
+  "generated_at": "2026-12-23T09:08:08.779Z",
+  "count": 5,
   "items": [
     {
-      "full_name": "NoTimur/dsh-pdf-studio",
-      "previous": "document",
-      "current": "vision",
-      "desc_now": "Local-first PDF workspace for DeepSeek Harness: edit text, run local OCR (English/Russian), fill AcroForm fields, redact pages, annotate, sign, organize pages, and export — with seven pdf_studio_* agent tools and English/Russian/Simplified Chinese UI.",
-      "desc_prev": "Local-first PDF editor for DeepSeek Harness: edit existing text, annotate, sign, organize pages, and work beside chat — with English, Russian, and Simplified Chinese UI and five agent tools."
-    },
-    {
-      "full_name": "zrzrv5/dsh-slop",
-      "previous": "memory",
-      "current": "tool",
-      "desc_now": "A DeepSeek Harness plugin that lets agents work on your HPC clusters and makes their results easy to check.",
-      "desc_prev": "Machine, Knowledge and Queue for DeepSeek Harness: reusable SSH access and HPC job monitoring."
-    },
-    {
-      "full_name": "sldgtr/goal-tools",
+      "full_name": "nocobase/nocobase",
       "previous": "tool",
       "current": "coding",
-      "desc_now": "Keep coding agents working toward a goal with time limits, bounded retries and MCP status checks.",
-      "desc_prev": "防 Agent 半路停工的跨端长任务挂机套件 · Autonomous goal & deadline toolkit for Codex, Claude Code, OpenCode & DSH"
+      "desc_now": "NocoBase is the open-source foundation for building business software with AI.  With 30+ built-in enterprise capabilities including authentication, permissions, organization management, and approvals, coding agents ship faster and more reliably.",
+      "desc_prev": "NocoBase is the open-source platform for building, running, and evolving business systems with AI. Agents write the code and do the work, NocoBase provides the foundation and governance, and people make the decisions."
+    },
+    {
+      "full_name": "HAN102300/dsh-bot",
+      "previous": "memory",
+      "current": "vision",
+      "desc_now": "dsh-bot — DSH 里的常驻 AI 队友：记得住、守得住、收得回。Local-first always-on AI teammate for DeepSeek Harness with dry-run, snapshots, budgets and optional manual computer use.",
+      "desc_prev": "这是一个在DSH harness当中，用一句自然语言，把重复性的守护工作交给一个有记忆、有预算、可回滚的 AI 队友的插件"
+    },
+    {
+      "full_name": "WilliamWuuu/dsh-threejs",
+      "previous": "tool",
+      "current": "other",
+      "desc_now": "A DeepSeek Harness plugin for creating editable Three.js scenes from natural-language descriptions.",
+      "desc_prev": "A DeepSeek Harness plugin for creating editable Three.js scenes from natural-language descriptions. It scaffolds Vite projects, imports Poly Haven assets, checks object placement and walking paths, and renders clay and full-material previews from the same camera angles."
+    },
+    {
+      "full_name": "18477514055/dsh-isolated-workspaces",
+      "previous": "web-ui",
+      "current": "resource",
+      "desc_now": "为每个项目提供独立的会话历史、多根工作目录沙箱、模型/插件/MCP 白名单与可选增强工作台；支持普通共享与完全隔离双轨运行、资源中心统一共享与在线获取、个人角色库跨空间复用、内置会话中枢 1.3.0、对等编排与跨空间大对话检索，以及 Windows 独立大厅 rev.5 外部单插件保底与监测中心主界面救援。",
+      "desc_prev": "DeepSeek Harness 多工作空间白名单隔离插件：单窗口多标签页、真插件卸载隔离、共享 MCP 池、双层只读凭据、Windows 零补丁多根沙箱、两层上下文、三层自扩展与双向独立 App 设置同步"
+    },
+    {
+      "full_name": "gifts1912/markdown-mindmap-inkmap",
+      "previous": "coding",
+      "current": "document",
+      "desc_now": "Markdown mindmap & Mermaid flowchart plugin for DeepSeek Harness, VS Code, Cursor & Claude. DeepSeek Harness 思维导图插件：see long AI Markdown (.md) as an editable mind map and get the point fast (Markmap alternative); edit tables, flowcharts & images in place, as in Word. Files stay local.",
+      "desc_prev": "Markdown mindmap & Mermaid flowchart plugin for DeepSeek Harness, VS Code, Cursor & Claude. DeepSeek Harness 思维导图插件：turn AI Markdown (.md) into an editable mind map & logic chart (Markmap alternative), edit tables & diagrams on canvas, paste images to .assets/. Files stay on your computer."
     }
   ]
 }
