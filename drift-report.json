@@ -1,13 +1,55 @@
 {
-  "generated_at": "2026-12-25T00:24:36.173Z",
-  "count": 1,
+  "generated_at": "2026-12-25T06:11:30.083Z",
+  "count": 7,
   "items": [
     {
-      "full_name": "wioaa/dsh-tps-footer",
+      "full_name": "AlaIchhe/dsh-antigravity-acp",
+      "previous": "model",
+      "current": "tool",
+      "desc_now": "Google Antigravity ACP provider bundle for DeepSeek Harness — shared per-account processes, concurrent MCP tool bridge, multi-account management, native thought levels, and live quota views.",
+      "desc_prev": "Antigravity ACP for DSH 的二次开源分支：识别 xhigh 档位但不暴露、补齐上下文用量锚点（基于 KouzakiUmi/dsh-antigravity-acp，MIT）"
+    },
+    {
+      "full_name": "ranranyya/dsh-taskbridge",
+      "previous": "coding",
+      "current": "tool",
+      "desc_now": "Safe, isolated AI delegation for Codex, Antigravity & Claude Code: DeepSeek Harness codes and tests in reusable isolated workspaces (zero source-repo pollution until reviewed & three-way merged), cutting host model costs by 76%–85% with zero-polling waits.",
+      "desc_prev": "Let Codex & Antigravity focus on planning and code review while DeepSeek Harness handles heavy coding & tests directly in your Git repository — saves 65%–75% in host model costs with zero-polling waits, per-project permission controls, and verified deliveries."
+    },
+    {
+      "full_name": "feverZHONG/dsh-plugin-persona-workbench",
+      "previous": "tool",
+      "current": "web-ui",
+      "desc_now": "DSH 角色人设工作台：分组编辑、头像裁剪、上下文注入与试演；只读服务可向角色通话提供已保存人设的快照和显示头像；v2.10.0 · 适配 DSH 0.3.0-rc.5",
+      "desc_prev": "DSH persona workbench with grouped persona editing, guarded context injection, disposable audition, AI import, character cards, read-aloud, and a versioned read-only personaWorkbench bridge for sibling plugins. · v2.9.0 · Compatible with DSH 0.3.0-rc.5"
+    },
+    {
+      "full_name": "YQing0123/dsh-recording-minutes",
+      "previous": "tool",
+      "current": "memory",
+      "desc_now": "Local-first meeting recorder & minutes for DeepSeek Harness (DSH 录音纪要): system audio + microphone capture, live transcription with speaker labels, optional AI correction, voiceprint naming, Markdown notes, inline transcript editing, audio import, Word/Markdown export, and offline AI illustrated summaries.",
+      "desc_prev": null
+    },
+    {
+      "full_name": "chen1pengvincent/dsh-archived-manager",
+      "previous": "tool",
+      "current": "conversation",
+      "desc_now": "DSH (DeepSeek Harness) plugin: archived sessions — unarchive, recoverable Recently Deleted trash, verified permanent purge, retention. 归档会话管理。支持 DSH 0.3/0.4 · npm: dsh-archived-manager",
+      "desc_prev": "DSH (DeepSeek Harness) plugin: manage archived sessions — native unarchive, recoverable quarantine, permanent purge, search/filter/sort, retention. 归档会话管理插件。"
+    },
+    {
+      "full_name": "iridyne/replica",
+      "previous": "coding",
+      "current": "memory",
+      "desc_now": "Personal voice & identity replica for coding agents—compiled from your notes, emails, and chats with deterministic privacy isolation and fact checks. Zero-dependency Python stdlib.",
+      "desc_prev": "Outbound fact gate for coding agents (dropped metrics, broken URLs, private terms, placeholders) with optional personal voice calibration. Zero-dependency Python stdlib."
+    },
+    {
+      "full_name": "Brickkkkkk/DeepChat",
       "previous": "conversation",
-      "current": "model",
-      "desc_now": "Estimated live TPS and configurable completed-response average TPS inline in the DeepSeek Harness composer footer. Choose all or recent N output tokens in native Settings.",
-      "desc_prev": "Estimated live TPS and completed-response average TPS inline in the DeepSeek Harness composer footer."
+      "current": "notify",
+      "desc_now": "DeepChat for DeepSeek Harness (DSH) — direct messages, group chats and unread counts across DSH, Codex, WorkBuddy and Android. Optional account-free P2P between desktops. 在 DSH 侧栏与好友私聊、群聊，支持未读提醒和免注册桌面直连。",
+      "desc_prev": "DeepSeek Harness (DSH) plugin for lightweight, one-to-one P2P text chat across Codex and WorkBuddy. 轻量跨端私聊插件。"
     }
   ]
 }
