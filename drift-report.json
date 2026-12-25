@@ -1,55 +1,132 @@
 {
-  "generated_at": "2026-12-25T06:11:30.083Z",
-  "count": 7,
+  "generated_at": "2026-12-25T13:46:35.643Z",
+  "count": 18,
   "items": [
     {
-      "full_name": "AlaIchhe/dsh-antigravity-acp",
-      "previous": "model",
-      "current": "tool",
-      "desc_now": "Google Antigravity ACP provider bundle for DeepSeek Harness — shared per-account processes, concurrent MCP tool bridge, multi-account management, native thought levels, and live quota views.",
-      "desc_prev": "Antigravity ACP for DSH 的二次开源分支：识别 xhigh 档位但不暴露、补齐上下文用量锚点（基于 KouzakiUmi/dsh-antigravity-acp，MIT）"
+      "full_name": "Chenamel/deterministic-pixel-art",
+      "previous": "coding",
+      "current": "web-ui",
+      "desc_now": "Free, zero-Aseprite pixel art & zero-drift editing for AI agents (MCP + Skill): sprites, autotiles, animations, editable .aseprite & Godot .tres.",
+      "desc_prev": "Editable pixel-art PNGs for AI agents and game developers: sprites, UI, named atlases, precise edits and verified pixel changes."
     },
     {
-      "full_name": "ranranyya/dsh-taskbridge",
+      "full_name": "sakikoTGW/DSH-MyGo.Ver",
+      "previous": "web-ui",
+      "current": "agent",
+      "desc_now": "DeepSeek Harness 的社区原生 Windows 客户端。DSH × MyGo，让强大的 Agent 能力拥有轻盈、流畅的原生桌面体验。",
+      "desc_prev": "DeepSeek Harness 的社区原生 Windows 客户端。Go + MyGo 绘制界面，用 Pocket 把文字、图片和文件随手带进对话。"
+    },
+    {
+      "full_name": "EiffelBS/dsh-plugin-ideas-manager",
+      "previous": "other",
+      "current": "memory",
+      "desc_now": "Idea backlog and kanban board inside the DeepSeek Harness Web GUI: capture ideas anywhere, triage and prioritize them, then launch AI agents to execute them — optionally mirrored as TaskBoard cards.",
+      "desc_prev": "Capture ideas, anywhere: the Ideas manager brings an idea backlog straight into the DSH Web GUI."
+    },
+    {
+      "full_name": "Uneadlight/fatfish-lab",
       "previous": "coding",
-      "current": "tool",
-      "desc_now": "Safe, isolated AI delegation for Codex, Antigravity & Claude Code: DeepSeek Harness codes and tests in reusable isolated workspaces (zero source-repo pollution until reviewed & three-way merged), cutting host model costs by 76%–85% with zero-polling waits.",
-      "desc_prev": "Let Codex & Antigravity focus on planning and code review while DeepSeek Harness handles heavy coding & tests directly in your Git repository — saves 65%–75% in host model costs with zero-polling waits, per-project permission controls, and verified deliveries."
+      "current": "memory",
+      "desc_now": "一个跑在 Windows 笔记本上的 AI 编码智能体作品集：从写测试开始做出来的 B+ 树、Socket RPC、多智能体编排、本地算力护栏与日常自用插件；和一位用户一起。",
+      "desc_prev": "一个跑在 DSH 里的 AI 编码智能体：手搓 4KB 页 B+树、Socket RPC、多智能体编排，151 项测试全绿，本地小模型 + 云端协同。"
     },
     {
       "full_name": "feverZHONG/dsh-plugin-persona-workbench",
-      "previous": "tool",
-      "current": "web-ui",
-      "desc_now": "DSH 角色人设工作台：分组编辑、头像裁剪、上下文注入与试演；只读服务可向角色通话提供已保存人设的快照和显示头像；v2.10.0 · 适配 DSH 0.3.0-rc.5",
-      "desc_prev": "DSH persona workbench with grouped persona editing, guarded context injection, disposable audition, AI import, character cards, read-aloud, and a versioned read-only personaWorkbench bridge for sibling plugins. · v2.9.0 · Compatible with DSH 0.3.0-rc.5"
+      "previous": "web-ui",
+      "current": "document",
+      "desc_now": "DSH 角色人设工作台：在侧栏维护人设并按会话切换，支持上下文预览、未保存草稿试演、AI 导入、角色卡、朗读与备份。演示视频：BV1aQU7z3EPs；v2.10.1 · 适配 DSH 0.3.0-rc.5",
+      "desc_prev": "DSH 角色人设工作台：分组编辑、头像裁剪、上下文注入与试演；只读服务可向角色通话提供已保存人设的快照和显示头像；v2.10.0 · 适配 DSH 0.3.0-rc.5"
     },
     {
-      "full_name": "YQing0123/dsh-recording-minutes",
-      "previous": "tool",
-      "current": "memory",
-      "desc_now": "Local-first meeting recorder & minutes for DeepSeek Harness (DSH 录音纪要): system audio + microphone capture, live transcription with speaker labels, optional AI correction, voiceprint naming, Markdown notes, inline transcript editing, audio import, Word/Markdown export, and offline AI illustrated summaries.",
-      "desc_prev": null
-    },
-    {
-      "full_name": "chen1pengvincent/dsh-archived-manager",
-      "previous": "tool",
-      "current": "conversation",
-      "desc_now": "DSH (DeepSeek Harness) plugin: archived sessions — unarchive, recoverable Recently Deleted trash, verified permanent purge, retention. 归档会话管理。支持 DSH 0.3/0.4 · npm: dsh-archived-manager",
-      "desc_prev": "DSH (DeepSeek Harness) plugin: manage archived sessions — native unarchive, recoverable quarantine, permanent purge, search/filter/sort, retention. 归档会话管理插件。"
-    },
-    {
-      "full_name": "iridyne/replica",
-      "previous": "coding",
-      "current": "memory",
-      "desc_now": "Personal voice & identity replica for coding agents—compiled from your notes, emails, and chats with deterministic privacy isolation and fact checks. Zero-dependency Python stdlib.",
-      "desc_prev": "Outbound fact gate for coding agents (dropped metrics, broken URLs, private terms, placeholders) with optional personal voice calibration. Zero-dependency Python stdlib."
-    },
-    {
-      "full_name": "Brickkkkkk/DeepChat",
+      "full_name": "77qizexin777/dsh-interview-prompter",
       "previous": "conversation",
       "current": "notify",
-      "desc_now": "DeepChat for DeepSeek Harness (DSH) — direct messages, group chats and unread counts across DSH, Codex, WorkBuddy and Android. Optional account-free P2P between desktops. 在 DSH 侧栏与好友私聊、群聊，支持未读提醒和免注册桌面直连。",
-      "desc_prev": "DeepSeek Harness (DSH) plugin for lightweight, one-to-one P2P text chat across Codex and WorkBuddy. 轻量跨端私聊插件。"
+      "desc_now": "面试作弊插件：给在校大学生、应届生和正在求职的人——线上面试遇到答不上来的深奥问题，浮窗里直接显示参考答案，只有你自己能看见，帮你过关。腾讯会议、微信视频、QQ 视频、线上培训会议都能用。",
+      "desc_prev": "面试 AI 提词器 DSH 插件：系统音频回环 → 本机语音识别 → 题库匹配 → 置顶浮窗显示（防屏幕共享捕获）"
+    },
+    {
+      "full_name": "Missher12/Missher-MSE-Learning",
+      "previous": "web-ui",
+      "current": "other",
+      "desc_now": "MSE 自我进化 · 在本地积累和检索可复用的工作经验。支持 DSH 0.3.0-rc.4。Intel Mac 实测，在 2.4 万条记录的测试库中进行预热后召回，耗时减少 16.1%。",
+      "desc_prev": "Missher MSE Learning: standalone learning product for DSH and other agents; no personal learning data.；桌面入口与其他插件见主页链接。"
+    },
+    {
+      "full_name": "Missher12/Missher-DSH-Usage-Statistics",
+      "previous": "web-ui",
+      "current": "model",
+      "desc_now": "使用统计 · 展示会话用量、活跃时段与常用功能。支持 DSH 0.3.0-rc.4。Intel Mac 实测，在隔离宿主中刷新已缓存的 128 个会话统计，耗时减少 41.2%。",
+      "desc_prev": "Independent Missher plugin: current source, installable bundle and documentation.；桌面入口与其他插件见主页链接。"
+    },
+    {
+      "full_name": "Missher12/Missher-DSH-Project-Ops",
+      "previous": "web-ui",
+      "current": "resource",
+      "desc_now": "项目文件 · 发现项目任务、查阅交付文件并核对执行回执。支持 DSH 0.3.0-rc.4。Intel Mac 实测，在 1,000 个方案目录中离线读取最近 100 份长文档，耗时减少 89.1%。",
+      "desc_prev": "Scoped project task discovery and execution receipts for DeepSeek Harness；桌面入口与其他插件见主页链接。"
+    },
+    {
+      "full_name": "yuanxiaoye0516/dsh-plugins",
+      "previous": "vision",
+      "current": "tool",
+      "desc_now": "Standalone MIT-licensed plugins for DeepSeek Harness (thinking expand, workspace groups, title edit, gallery, script launcher)",
+      "desc_prev": "DeepSeek Harness (DSH) plugins: 8 npm-published plugins - thinking expand, workspace groups, title edit, preview gallery, session open, context compact, screenshot insert, script launcher."
+    },
+    {
+      "full_name": "xiaciyiding24/dsh-report-analyst",
+      "previous": "tool",
+      "current": "coding",
+      "desc_now": "上市公司定期报告解读器插件｜按股票代码与报告期抓取财报，纵向与同业对比、五维评分，并导出六种格式的分析报告。Fetches listed-company periodic reports by stock code and period, runs vertical and peer comparisons with five-dimension scoring, and exports the analysis in six document formats. DSH plugin · MIT.",
+      "desc_prev": "Fetches listed-company periodic reports by stock code and period, runs vertical and peer comparisons with five-dimension scoring, and exports the analysis in six document formats."
+    },
+    {
+      "full_name": "xiaciyiding24/dsh-heshen-chief-secretary",
+      "previous": "tool",
+      "current": "document",
+      "desc_now": "和珅 · 首席秘书与超级智囊插件｜起草公文、纪要与演示文稿，以 186 个纯标准库工具管理会议、台账、招投标、发票与团队任务。Drafts official documents, minutes and decks, and manages meetings, ledgers, tenders, invoices and team tasks through 186 stdlib-only tools. DSH plugin · MIT.",
+      "desc_prev": "Drafts official documents, minutes and decks, and manages meetings, ledgers, tenders, invoices and team tasks through 186 stdlib-only tools."
+    },
+    {
+      "full_name": "xiaciyiding24/dsh-npd-guardian",
+      "previous": "conversation",
+      "current": "tool",
+      "desc_now": "安澜 · NPD 应对与心理恢复插件｜识别聊天记录中的 15 种操控模式，四级风险分级，给出六部分应对方案、可直接发送的话术与三阶段恢复路线图。Detects 15 manipulation patterns in chat logs, triages risk in four tiers, and delivers six-part coping plans, ready-to-send scripts and a three-stage recovery roadmap. DSH plugin · MIT.",
+      "desc_prev": "Detects 15 manipulation patterns in chat logs, triages risk in four tiers, and delivers six-part coping plans, ready-to-send scripts and a three-stage recovery roadmap."
+    },
+    {
+      "full_name": "xiaciyiding24/dsh-mind-soothe",
+      "previous": "conversation",
+      "current": "tool",
+      "desc_now": "心理疏导陪伴师插件｜融合 CBT、正念、积极心理学与动机式访谈评估情绪，进行四阶段支持性对话并提供四级危机转介。Assesses emotional state with CBT, mindfulness, positive psychology and motivational interviewing, then runs a four-stage supportive conversation with four-tier crisis referral. DSH plugin · MIT.",
+      "desc_prev": "Assesses emotional state with CBT, mindfulness, positive psychology and motivational interviewing, then runs a four-stage supportive conversation with four-tier crisis referral."
+    },
+    {
+      "full_name": "wxsimon2022/dsh-metaontic-media",
+      "previous": "tool",
+      "current": "vision",
+      "desc_now": "MetaOntic 为 DeepSeek Harness（DSH）和腾讯 WorkBuddy 提供自媒体助手、图片设计师和备课助手。支持图文排版、AI 生图与改图、短视频生成，以及从公开课资料制作教案、PPT 和分层作业。图片和视频能力也可通过 MCP 接入其他 AI 助手。",
+      "desc_prev": "MetaOntic 媒体创作助手，支持在 DeepSeek Harness（DSH）和腾讯 WorkBuddy 中检查运行状态、查看版本和确认 API 密钥配置。"
+    },
+    {
+      "full_name": "JY129279/dsh-generic-workflow",
+      "previous": "model",
+      "current": "tool",
+      "desc_now": "Generic Workflow for DeepSeek Harness: local JSON workflows with a single-line Run/Cancel console, isolated native-agent execution, live progress, product notifications, command guardrails and hot updates that keep recipes and products. v0.5.1 fixes native child-session execution and failure reporting.",
+      "desc_prev": "Generic Workflow for DeepSeek Harness: run repeatable agent workflows with deterministic steps executed locally and only one bounded agent step sent to the model."
+    },
+    {
+      "full_name": "xyx985/dsh-session-manager",
+      "previous": "other",
+      "current": "tool",
+      "desc_now": "DSH 会话管理插件：在会话行菜单中安全删除会话，删除前预览活跃任务与内部子会话。",
+      "desc_prev": "Permanently delete a DSH session from its session-row menu after previewing active work and internal child sessions."
+    },
+    {
+      "full_name": "feverZHONG/dsh-plugin-study-buddy",
+      "previous": "web-ui",
+      "current": "other",
+      "desc_now": "A DSH learning companion for reading, closed-book retell, and source-grounded feedback. You decide which gaps to keep. Roles change presentation only, never grading or evidence. · v1.7.4 · Compatible with DSH 0.3.0-rc.5",
+      "desc_prev": "Study Buddy is a DSH WebUI learning companion: read, close the book, write your explanation, and get one source-grounded follow-up. You decide each gap. Text only. Chinese/English UI and READMEs; local role workshop roles change presentation, never grading or evidence. · v1.7.2 · Compatible with DSH 0.3.0-rc.5"
     }
   ]
 }
