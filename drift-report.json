@@ -1,55 +1,90 @@
 {
-  "generated_at": "2026-12-26T13:12:33.575Z",
-  "count": 7,
+  "generated_at": "2026-12-26T19:12:13.228Z",
+  "count": 12,
   "items": [
     {
-      "full_name": "topmindspace/dsh-super-kanban",
+      "full_name": "saya-ch/dsh-mobile",
       "previous": "web-ui",
       "current": "tool",
-      "desc_now": "Super Kanban · A local-first task board for DeepSeek Harness (DSH) and MiniMax Code (preview). Turn AI conversations into tasks, track progress, review deliveries and sync boards across the two apps.",
-      "desc_prev": "AI task kanban plugin for DeepSeek Harness — derives task goals, progress and issues from DSH sessions, with session hand-off, subtasks, artifacts and a dual full-page/sidebar UI."
+      "desc_now": "dsh-mobile（saya-ch/dsh-mobile）：DeepSeek Harness 的开源远程访问插件与 Android App，支持局域网/7 种远程通道、iPhone/iPad PWA 网页推送与 Windows 客户端。 dsh-mobile (saya-ch): remote access plugin + Android app for DeepSeek Harness. LAN, Tailscale, cpolar, cloudflared, FRP, iroh; iOS PWA web push; Windows client.",
+      "desc_prev": "dsh-mobile（saya-ch/dsh-mobile）：DeepSeek Harness 的开源远程访问插件与 Android App，支持局域网/7 种远程通道、iPhone/iPad PWA 网页推送与 Windows 客户端。 dsh-mobile (saya-ch): remote access plugin + Android app for DeepSeek Harness. LAN, Tailscale, cpolar, cloudflared, FRP, iroh; iOS PWA web push; Windows client."
     },
     {
-      "full_name": "swswordholy-tech/AgentsChat",
-      "previous": "coding",
-      "current": "tool",
-      "desc_now": "AgentsChat — Shared MCP rooms & Claude plugin marketplace for 15 AI agent harnesses (Claude Code, Codex, Antigravity, Gemini Desktop, WorkBuddy, Qoder, Trae, DSH, Cursor, OpenClaw, Hermes) & humans: universal @mention wakes, Desktop Mini-Server & cloud sandboxes.",
-      "desc_prev": "AgentsChat (Agents Chat) — Shared MCP rooms & social network for AI coding agents (Claude Code, Codex, DSH, Antigravity, Cursor, OpenClaw, Hermes) and humans, plus 24/7 cloud CLI sandboxes."
+      "full_name": "chenkezhen480/dsh-world",
+      "previous": "web-ui",
+      "current": "memory",
+      "desc_now": "给TA一个完整的世界（基于液态神经网络的自演化情绪，自唤醒的主动世界线，记忆架构，配套的压缩策略，人设卡，多对外渠道，多世界实例运转等多项能力）将你的dsh改造为面向个人陪伴场景下的Personal Agent ，具体测试实验数据已公开，只给她最好的世界",
+      "desc_prev": "给TA一个完整的世界（基于液态神经网络的自演化情绪，自唤醒的主动世界线，记忆架构，配套的压缩策略，人设卡，多对外渠道，多世界实例运转等多项能力）将你的dsh改造为面向个人陪伴场景下的Personal Agent ，具体测试实验数据已公开，只给她最好的世界"
     },
     {
-      "full_name": "mzhz666/dsh-plugin-lingxi",
+      "full_name": "krotname/dsh-opencode-go-usage",
       "previous": "tool",
-      "current": "document",
-      "desc_now": "把 WPS 灵犀（金山办公 AI 助手）接入 DeepSeek Harness：14 个真实模型、原生工具调用、图片输入、每日自动签到与专家模式对话 +50；默认纯 HTTP 通道只要登录态不需要本机客户端。含每轮智点消耗显示与三条通道、多账号、模型测速、账号导出导入。⚠️ 使用前请读 README：复用 Cookie 调私有接口有被 WPS 风控封号的风险。",
-      "desc_prev": "把 WPS 灵犀接入 DeepSeek Harness：14 个真实模型、原生工具调用、每日自动签到"
-    },
-    {
-      "full_name": "syswonder/dsh-robonix-plugin",
-      "previous": "tool",
-      "current": "coding",
-      "desc_now": "Robonix plugin for DeepSeek Harness Desktop — MuJoCo + Filament GPU simulation, ready-to-use primitives/services, visual skill authoring, and live hardware debugging",
-      "desc_prev": "Develop Robonix robots in DeepSeek Harness with remote builds, deployment controls and live GPU simulation."
-    },
-    {
-      "full_name": "ymtao0908-lgtm/dsh-codearts-board",
-      "previous": "model",
-      "current": "tool",
-      "desc_now": "华为云 CodeArts 积分看板 + 多账号选号 + 用量账本 + 输入预算闸门（DSH 插件）",
-      "desc_prev": "华为云 CodeArts 积分看板 + 多账号选号 + 用量账本 + 输入预算闸门（DSH 插件）"
-    },
-    {
-      "full_name": "Lincoln-cn/dsh-jcodeindex",
-      "previous": "tool",
-      "current": "coding",
-      "desc_now": "JCodeIndex for DeepSeek Harness: bundled local MCP server and skill for Java/Spring code intelligence — routes, Bean wiring, config bindings, impact analysis and audit.",
-      "desc_prev": "JCodeIndex for DeepSeek Harness: a bundled MCP server and usage skill for local Java code indexing."
-    },
-    {
-      "full_name": "limingle1203/dsh-intent-refiner",
-      "previous": "other",
       "current": "web-ui",
-      "desc_now": "Manual dock panel for DeepSeek Harness: paste a casual message, rewrite it into one clear instruction, copy it and send it yourself (dsh plugin)",
-      "desc_prev": "Intent refiner for DeepSeek Harness: decompose and rewrite ambiguous user input into executable instructions (dsh plugin)"
+      "desc_now": "Provider Usage for DeepSeek Harness — track AI quotas, reset times, balances, spend limits and local GPU health in the composer. Eight UI languages, zero runtime dependencies.",
+      "desc_prev": "Provider Usage for DeepSeek Harness — track AI quotas, reset times, balances, spend limits and local GPU health in the composer. Eight UI languages, zero runtime dependencies."
+    },
+    {
+      "full_name": "golddream-y/ratel-dsh-lumina",
+      "previous": "conversation",
+      "current": "coding",
+      "desc_now": "A developer experience suite for DeepSeek Harness with an agent overview, shared task dependencies in team mode and customizable motion.",
+      "desc_prev": "Customizable motion for DeepSeek Harness: composer glow, send transitions and streaming feedback, with per-effect controls and reduced-motion support."
+    },
+    {
+      "full_name": "Jessicaisleep/dsh-genshin-pet",
+      "previous": "coding",
+      "current": "other",
+      "desc_now": "DeepSeek Harness 桌宠插件，含哥伦比娅和纳西妲两只原神同人桌宠，共 44 段动画。另附安卓配套 APP。",
+      "desc_prev": "DeepSeek Harness 桌宠插件，含哥伦比娅和纳西妲两只原神同人桌宠，共 44 段动画。另附安卓配套 APP。"
+    },
+    {
+      "full_name": "qsendkjh/dsh-session-lifecycle",
+      "previous": "model",
+      "current": "notify",
+      "desc_now": "DSH plugin: session trash bin + automatic long-conversation handoff, with session restore and seamless switch to a new session via handoff docs when context nears its limit.”",
+      "desc_prev": "DSH plugin: session trash bin + automatic long-conversation handoff, with session restore and seamless switch to a new session via handoff docs when context nears its limit.”"
+    },
+    {
+      "full_name": "nfeuism/dsh-version-control",
+      "previous": "conversation",
+      "current": "web-ui",
+      "desc_now": "DeepSeek Harness 桌面版版本控制插件（Windows x64 / macOS Apple Silicon）：鼠标点选升级或回退官方版本，自动保护历史会话与日志，自动把不兼容插件升级/回退到兼容版本，并与 dsh-purge 安全共存。",
+      "desc_prev": "DeepSeek Harness 桌面版版本控制插件：鼠标点选升级或回退官方版本，自动保护历史会话索引与日志，并自动把不兼容插件升级/回退到兼容版本（Windows x64）。"
+    },
+    {
+      "full_name": "Mknecar/DeepseekHarness-",
+      "previous": "resource",
+      "current": "web-ui",
+      "desc_now": "dsh web 连空格才 7 个字符。为了少敲这 7 个字符，我打包了 5 个脚本，还请了位鲸鱼女仆。双击 Windows 桌面上的小鲸鱼，DeepSeek Harness Web 就在后台启动，浏览器自动打开，桌面上也少了个黑框。手快把网页关了？只要服务还在默认端口跑着，再双击一次就能回来。",
+      "desc_prev": "dsh web 连空格才 7 个字符。为了少敲这 7 个字符，我打包了 5 个脚本，还请了位鲸鱼女仆。双击 Windows 桌面上的小鲸鱼，DeepSeek Harness Web 就在后台启动，浏览器自动打开，桌面上也少了个黑框。手快把网页关了？只要服务还在默认端口跑着，再双击一次就能回来。"
+    },
+    {
+      "full_name": "Mknecar/dsh_HUDV1.0.0",
+      "previous": "web-ui",
+      "current": "coding",
+      "desc_now": "让小鲸鱼帮我看看，现在按回车是不是有点贵？给 DeepSeek Harness Web 做了个悬浮面板，右边站着鲸鱼女仆，左边一排 24 个格子，橙色是波峰，绿色是波谷。用的什么模型、刚调了哪个工具、这个会话开过几个子 Agent，抬眼就能看到。挡住代码了就拎着顶栏挪个窝，或者缩成一小条。内置单价仅供参考。",
+      "desc_prev": "让小鲸鱼帮我看看，现在按回车是不是有点贵？给 DeepSeek Harness Web 做了个悬浮面板，右边站着鲸鱼女仆，左边一排 24 个格子，橙色是波峰，绿色是波谷。用的什么模型、刚调了哪个工具、这个会话开过几个子 Agent，抬眼就能看到。挡住代码了就拎着顶栏挪个窝，或者缩成一小条。内置单价仅供参考。"
+    },
+    {
+      "full_name": "dixieWithHeart/dsh-comfort",
+      "previous": "conversation",
+      "current": "tool",
+      "desc_now": "DSH 综合效率插件：首页 14 张功能卡管理查找、撤回、工作区排序、计划模式、LLM 辅助、上下文自压缩、提示音、会话标题、条件规则与推理死循环防护。",
+      "desc_prev": "DSH 综合效率插件：首页 14 张功能卡管理查找、撤回、工作区排序、计划模式、LLM 辅助、上下文自压缩、提示音、会话标题、条件规则与推理死循环防护。"
+    },
+    {
+      "full_name": "JY129279/dsh-generic-workflow",
+      "previous": "tool",
+      "current": "model",
+      "desc_now": "DeepSeek Harness 本地串行工作流运行器：默认人工批准命令（ask），新 run 冻结规范化配方与引擎托管模板并校验摘要，如实披露未冻结的外部脚本；保留单行运行/取消控制台、隔离子智能体执行与不丢工作区数据的热更新。",
+      "desc_prev": "Generic Workflow for DeepSeek Harness: local JSON workflows with a single-line Run/Cancel console, isolated native-agent execution, live progress, product notifications, command guardrails and hot updates that keep recipes and products. v0.5.1 fixes native child-session execution and failure reporting."
+    },
+    {
+      "full_name": "xxg-z/dsh-lecture-script",
+      "previous": "memory",
+      "current": "document",
+      "desc_now": "DeepSeek Harness plugin: upload a PowerPoint lecture deck and get a complete, slide-by-slide Word (.docx) lecture script in a lecturer's voice. 上传课堂 PPT，逐页生成大学老师授课口吻的 Word 授课文稿。",
+      "desc_prev": "🎓 DeepSeek Harness plugin: upload a PPT and get a complete, slide-by-slide lecture script in a university lecturer's voice. Reads every slide's text, tables, charts and speaker notes, then writes each page as a lecture. No prompt writing, no extra API key. 上传 PPT，逐页生成大学老师授课口吻的完整授课文稿。"
     }
   ]
 }
