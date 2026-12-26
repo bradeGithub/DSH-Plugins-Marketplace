@@ -1,27 +1,55 @@
 {
-  "generated_at": "2026-12-26T05:42:01.223Z",
-  "count": 3,
+  "generated_at": "2026-12-26T13:12:33.575Z",
+  "count": 7,
   "items": [
     {
-      "full_name": "wjw1-Evan/dsh-provider-usage",
+      "full_name": "topmindspace/dsh-super-kanban",
+      "previous": "web-ui",
+      "current": "tool",
+      "desc_now": "Super Kanban · A local-first task board for DeepSeek Harness (DSH) and MiniMax Code (preview). Turn AI conversations into tasks, track progress, review deliveries and sync boards across the two apps.",
+      "desc_prev": "AI task kanban plugin for DeepSeek Harness — derives task goals, progress and issues from DSH sessions, with session hand-off, subtasks, artifacts and a dual full-page/sidebar UI."
+    },
+    {
+      "full_name": "swswordholy-tech/AgentsChat",
+      "previous": "coding",
+      "current": "tool",
+      "desc_now": "AgentsChat — Shared MCP rooms & Claude plugin marketplace for 15 AI agent harnesses (Claude Code, Codex, Antigravity, Gemini Desktop, WorkBuddy, Qoder, Trae, DSH, Cursor, OpenClaw, Hermes) & humans: universal @mention wakes, Desktop Mini-Server & cloud sandboxes.",
+      "desc_prev": "AgentsChat (Agents Chat) — Shared MCP rooms & social network for AI coding agents (Claude Code, Codex, DSH, Antigravity, Cursor, OpenClaw, Hermes) and humans, plus 24/7 cloud CLI sandboxes."
+    },
+    {
+      "full_name": "mzhz666/dsh-plugin-lingxi",
+      "previous": "tool",
+      "current": "document",
+      "desc_now": "把 WPS 灵犀（金山办公 AI 助手）接入 DeepSeek Harness：14 个真实模型、原生工具调用、图片输入、每日自动签到与专家模式对话 +50；默认纯 HTTP 通道只要登录态不需要本机客户端。含每轮智点消耗显示与三条通道、多账号、模型测速、账号导出导入。⚠️ 使用前请读 README：复用 Cookie 调私有接口有被 WPS 风控封号的风险。",
+      "desc_prev": "把 WPS 灵犀接入 DeepSeek Harness：14 个真实模型、原生工具调用、每日自动签到"
+    },
+    {
+      "full_name": "syswonder/dsh-robonix-plugin",
+      "previous": "tool",
+      "current": "coding",
+      "desc_now": "Robonix plugin for DeepSeek Harness Desktop — MuJoCo + Filament GPU simulation, ready-to-use primitives/services, visual skill authoring, and live hardware debugging",
+      "desc_prev": "Develop Robonix robots in DeepSeek Harness with remote builds, deployment controls and live GPU simulation."
+    },
+    {
+      "full_name": "ymtao0908-lgtm/dsh-codearts-board",
+      "previous": "model",
+      "current": "tool",
+      "desc_now": "华为云 CodeArts 积分看板 + 多账号选号 + 用量账本 + 输入预算闸门（DSH 插件）",
+      "desc_prev": "华为云 CodeArts 积分看板 + 多账号选号 + 用量账本 + 输入预算闸门（DSH 插件）"
+    },
+    {
+      "full_name": "Lincoln-cn/dsh-jcodeindex",
+      "previous": "tool",
+      "current": "coding",
+      "desc_now": "JCodeIndex for DeepSeek Harness: bundled local MCP server and skill for Java/Spring code intelligence — routes, Bean wiring, config bindings, impact analysis and audit.",
+      "desc_prev": "JCodeIndex for DeepSeek Harness: a bundled MCP server and usage skill for local Java code indexing."
+    },
+    {
+      "full_name": "limingle1203/dsh-intent-refiner",
       "previous": "other",
       "current": "web-ui",
-      "desc_now": "DSH sidebar widget and standalone macOS panel for DeepSeek balance and OpenCode GO, Command Code, GLM, Kimi and MiniMax quotas.",
-      "desc_prev": null
-    },
-    {
-      "full_name": "Feather1118/dsh-quick-awake",
-      "previous": "model",
-      "current": "web-ui",
-      "desc_now": "Quick Awake (dsh-quick-awake): a resident floating quick-input window for DeepSeek Harness (DSH) on Windows. Side-tab edge docking, short replies, answer modes, images, and last-turn token usage.",
-      "desc_prev": "Quick Awake (dsh-quick-awake): a resident floating quick-input window for DeepSeek Harness (DSH). Pick or create sessions, get short replies, drag it anywhere, and see last-turn token usage. Windows desktop."
-    },
-    {
-      "full_name": "Pale-mist/dsh-carpool",
-      "previous": "model",
-      "current": "notify",
-      "desc_now": "顺风车 · 零感知能力心跳注入：让 AI 该想起来时想起来、该闭嘴时闭嘴。每对话独立提醒不串台、零后台零 token——区别于全量塞全局提示词的方案 | dsh-carpool: per-conversation capability heartbeat injection for DeepSeek Harness",
-      "desc_prev": "DeepSeek Harness 插件「顺风车」：零感知能力心跳注入——你开口时，把久未提及的本地插件能力递一句给模型，防「忘了有」，省 token；附带 AI记（AI 给自己记备忘的受控通道）。运行时零模型调用。"
+      "desc_now": "Manual dock panel for DeepSeek Harness: paste a casual message, rewrite it into one clear instruction, copy it and send it yourself (dsh plugin)",
+      "desc_prev": "Intent refiner for DeepSeek Harness: decompose and rewrite ambiguous user input into executable instructions (dsh plugin)"
     }
   ]
 }
