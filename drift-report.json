@@ -1,27 +1,111 @@
 {
-  "generated_at": "2026-12-27T05:35:22.519Z",
-  "count": 3,
+  "generated_at": "2026-12-27T13:51:12.842Z",
+  "count": 15,
   "items": [
     {
-      "full_name": "LaoYueHanNi/dsh-session-tools",
+      "full_name": "topmindspace/dsh-super-kanban",
       "previous": "tool",
-      "current": "web-ui",
-      "desc_now": "DeepSeek Harness 跨会话工具插件：列出、投递、读取、新建会话。",
-      "desc_prev": "DeepSeek Harness 跨会话工具插件：列出、投递、读取、新建会话。"
+      "current": "coding",
+      "desc_now": "Super Kanban · A personal AI project board for DeepSeek Harness and MiniMax Code. Find local sessions from Codex, Claude Code, OpenCode and more, hand off tasks and review deliverables.",
+      "desc_prev": "Super Kanban · A local-first task board for DeepSeek Harness (DSH) and MiniMax Code (preview). Turn AI conversations into tasks, track progress, review deliveries and sync boards across the two apps."
     },
     {
-      "full_name": "wjw1-Evan/dsh-provider-usage",
+      "full_name": "WhitePlusMS/dsh-git-graph",
+      "previous": "coding",
+      "current": "other",
+      "desc_now": "Git Graph for DeepSeek Harness Web — commit history, diffs, branches and multi-directory repository switching. Supports DSH 0.2.x (from 0.2.0-rc.1), 0.3.x and 0.4.0 RC1. DSH 侧栏 Git 客户端，支持 0.2、0.3 全部已发布版本及 0.4.0 RC1。",
+      "desc_prev": "Git Graph for DeepSeek Harness (DSH) Web — explore commit history, review diffs, manage branches, merge, cherry-pick, push, pull and stash. DSH 原生 Git 图形化客户端，支持提交图、分支管理、多仓库切换与代码审阅。"
+    },
+    {
+      "full_name": "ylw-ux/dsh-pins-fixtool",
+      "previous": "conversation",
+      "current": "tool",
+      "desc_now": "deepseek web端插件：把对话里划选的段落固定到右侧栏，像便签一样排成一列；点一下跳回原文，打 @ 引用进消息。还有ai总结功能，自由选择，可设置API，prompt；点画成图，有关联的片段自动连线，关联网络全看清。带导出导入功能，数据可转移，不丢失。",
+      "desc_prev": "deepseek web端插件：把对话里划选的段落固定到右侧栏，像便签一样排成一列；点一下跳回原文，打 @ 引用进消息。"
+    },
+    {
+      "full_name": "Sen70s/dsh-workspace-plus",
+      "previous": "resource",
+      "current": "tool",
+      "desc_now": "【已弃用 / Deprecated】DeepSeek Harness 已原生支持一个工作区添加多个文件夹，请改用内置的「编辑工作区… → 添加文件夹」；本插件不再维护。",
+      "desc_prev": "增强deepseek harness的工作区的多级目录功能"
+    },
+    {
+      "full_name": "zeusxx/dsh-composer-live",
+      "previous": "coding",
+      "current": "document",
+      "desc_now": "DSH Markdown editor with DSH live preview. Edit tables, fold long pastes and check drafts in the DSH composer. Quote earlier messages with Prompt Reader. DSH Markdown 输入框，支持长材料、表格、发送前检查与历史引用。",
+      "desc_prev": "DSH Markdown editor with DSH live preview for the DSH composer — Markdown typed in it renders as you type: code blocks, task lists, format toolbar. · DSH Markdown 输入框：实时预览、代码块、任务列表、格式工具栏。"
+    },
+    {
+      "full_name": "seventeenlyc/agent-relay",
+      "previous": "agent",
+      "current": "conversation",
+      "desc_now": "把长任务拆成独立会话，携带目标、任务状态与交接记录继续执行。",
+      "desc_prev": null
+    },
+    {
+      "full_name": "xian-yu-zhao/dsh-context-manager",
+      "previous": "conversation",
+      "current": "tool",
+      "desc_now": "DSH 长会话上下文管理：预览清理范围，锁定重要消息，轻量化旧工具结果，保留原始日志与恢复能力。",
+      "desc_prev": "Manage a DSH session's model context: delete single messages or whole conversation turns (roll back to the start of a turn), and restore them later, without touching the raw session log."
+    },
+    {
+      "full_name": "Feahter/dsh-plugins",
       "previous": "web-ui",
       "current": "notify",
-      "desc_now": "DSH Quota | DeepSeek、OpenCode GO、Command Code、GLM、Kimi、MiniMax、OpenRouter、Vercel AI Gateway 多账号用量与余额，Codex 和 Claude Code 本地快照。Local history, alerts and standalone desktop panels.",
-      "desc_prev": "DSH sidebar widget and standalone macOS panel for DeepSeek balance and OpenCode GO, Command Code, GLM, Kimi and MiniMax quotas."
+      "desc_now": "Open-source plugins for DeepSeek Harness (dsh): voice companion, browser takeover, GitHub panel, session archive + PDCA, skills/agents/plugins audits, mind canvas, context library, task ledger, QQ mail digest, search center, novel pipeline. Bilingual EN/中文.",
+      "desc_prev": "Eleven open-source plugins for DeepSeek Harness (dsh): offline voice input and speech output, GitHub panel, session archive + PDCA, skills/agents audits, mind map, context library, task ledger, novel pipeline. Bilingual EN/中文."
     },
     {
-      "full_name": "scrwzk2bzc-a11y/dsh-pjw",
-      "previous": "other",
+      "full_name": "tempest-01/dsh-requirement-coach",
+      "previous": "model",
+      "current": "conversation",
+      "desc_now": "Confirmation-first requirement shaping for DeepSeek Harness: the model prepares a draft, structured questions with suggested options, and editable defaults; users revise only inaccurate items, then receive a self-contained prompt with an action plan, acceptance criteria, traceable sources, and local history.",
+      "desc_prev": "DSH plugin that turns rough requirements into structured prompts and actionable plans, with model selection and local prompt history."
+    },
+    {
+      "full_name": "xian-yu-zhao/dsh-team-deliveries",
+      "previous": "agent",
+      "current": "memory",
+      "desc_now": "子代理交付索引：从当前 DeepSeek Harness 会话找回原生完成通知和原始事件位置，不归档、不另存历史。Read-only recall of subagent completion notices with source event references.",
+      "desc_prev": "Result-aware team cleanup for DeepSeek Harness: an outcome view of the subagent tree whose records survive restarts, reversible archiving (close/restore), subtree-scoped, declared only to agents that can delegate."
+    },
+    {
+      "full_name": "RayW999/dsh-my-prompt",
+      "previous": "tool",
+      "current": "resource",
+      "desc_now": "Local-first prompt workspace for DeepSeek Harness: query-syntax history search with field scopes, duplicate-prompt merging with every occurrence kept, one saved collection, curated Chinese prompt packs, and composer prompt optimization.",
+      "desc_prev": "A private prompt archive for DeepSeek Harness: search, browse, copy and organize every prompt across your DSH sessions."
+    },
+    {
+      "full_name": "ammife/dsh-session-progress-plugin",
+      "previous": "conversation",
       "current": "web-ui",
-      "desc_now": "PRW 项目推进自动化插件（dsh-pjw）：圆桌/红蓝规划 → PLAN-FROZEN → PRW 三层执行；侧边栏进度/日志/反馈、免费模型门禁与五维评分。",
-      "desc_prev": "?????????(PJW)- DeepSeek Harness ? Lead/PM/WH/JC ??? PJW ???"
+      "desc_now": "DSH 会话进度插件（非官方社区插件）：只读真实会话事件，在对话页展示本轮进度、阶段、预计完成时刻、遥测、健康信号与子智能体进度，支持暂停/终止/继续和错误诊断；内置 11 套低亮主题与全局字号/字重设置，适配 DSH 0.3.0-rc.5 与 0.4.0-rc.1。",
+      "desc_prev": "非DSH官方会话插件"
+    },
+    {
+      "full_name": "Mknecar/dsh_HUDV1.0.0",
+      "previous": "coding",
+      "current": "web-ui",
+      "desc_now": "现在按回车贵不贵？DeepSeek Harness Web 的小鲸鱼帮你看峰谷时段、模型和工具调用。单价仅供参考。",
+      "desc_prev": "让小鲸鱼帮我看看，现在按回车是不是有点贵？给 DeepSeek Harness Web 做了个悬浮面板，右边站着鲸鱼女仆，左边一排 24 个格子，橙色是波峰，绿色是波谷。用的什么模型、刚调了哪个工具、这个会话开过几个子 Agent，抬眼就能看到。挡住代码了就拎着顶栏挪个窝，或者缩成一小条。内置单价仅供参考。"
+    },
+    {
+      "full_name": "outsmall/dsh-plugin-xc-compliance",
+      "previous": "notify",
+      "current": "tool",
+      "desc_now": "Free EU Product Compliance Check by Xiaochu Compliance. Check GPSR, CE, RoHS, EMC, LVD and RED questions early. Seven read-only MCP tools cover product screening, EU law, Safety Gate, documents and fee estimates. Web checks need no login or uploads. DeepSeek and Kimi research plugins remain available.",
+      "desc_prev": "Free EU Product Compliance Check by Xiaochu Compliance · 免费欧盟产品合规检查 · 霄楚合规。Free web precheck, no login or uploads. GPSR research for DeepSeek Harness and Kimi. Search EUR-Lex for EU Responsible Person rules and Safety Gate for historical product alerts with two read-only MCP tools. Model access uses your account. 欧盟产品合规检索，查欧代义务、上架条款及历史安全通报。"
+    },
+    {
+      "full_name": "Jesse-Jo/dsh-prism",
+      "previous": "other",
+      "current": "tool",
+      "desc_now": "Use natural language to create graphs, run statistical analyses and save editable GraphPad Prism projects on Windows. Works with DeepSeek Harness and other MCP clients.",
+      "desc_prev": "Use natural language to create graphs, run statistical analyses and save editable GraphPad Prism projects on Windows. Works with DeepSeek Harness and other MCP clients."
     }
   ]
 }
