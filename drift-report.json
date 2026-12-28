@@ -1,20 +1,41 @@
 {
-  "generated_at": "2026-12-28T00:31:27.914Z",
-  "count": 2,
+  "generated_at": "2026-12-28T06:40:04.502Z",
+  "count": 5,
   "items": [
     {
-      "full_name": "BEIR-Lab/dsh-claude-style-workspace",
-      "previous": "web-ui",
-      "current": "other",
-      "desc_now": "DeepSeek Harness 的右侧栏，也可以顺手又好看的Claude 风格工作台。",
-      "desc_prev": "DeepSeek Harness 的右侧栏，也可以顺手又好看。Claude 风格工作台，由 BEIR-Lab 自己设计维护。"
+      "full_name": "loshanvren/dsh-codex-reset-tracker",
+      "previous": "tool",
+      "current": "notify",
+      "desc_now": "Reset Radar · Track public Codex and Antigravity reset forecasts, posts and confirmations in the DeepSeek Harness status bar, with per-service alerts and read-only tools.",
+      "desc_prev": "DeepSeek Harness plugin for Codex reset events, schedules, and source posts, with a composer status popover and the codex_reset agent tool."
     },
     {
-      "full_name": "erkanguven/dsh-session-wipe",
-      "previous": "other",
-      "current": "memory",
-      "desc_now": "DSH 0.4 session manager & permanent delete plugin: daily view, pins, tags, notes, native search, Markdown export & batch wipe",
-      "desc_prev": "DSH plugin: permanently delete sessions with preview, crash-safe quarantine and path-fenced cleanup"
+      "full_name": "NeoXider/neoxider-mcp-hub",
+      "previous": "tool",
+      "current": "resource",
+      "desc_now": "NeoXider MCP Hub starts MCP servers on demand and loads skills from one catalog. Separate discovery and action tools, signed approvals and per-tool permissions.",
+      "desc_prev": "One MCP tool instead of every schema you own. A lazy, human-approved broker for MCP servers and skills that cuts resident tool context by a measured 93.2%. Works with any MCP client."
+    },
+    {
+      "full_name": "Khellendros97/dsh-better-model-selector",
+      "previous": "web-ui",
+      "current": "model",
+      "desc_now": "DeepSeek Harness 插件：模型选择器收藏置顶 + 内置推理等级滑块（dsh-model-favorites）",
+      "desc_prev": "将模型选择器和思考强度选择器拆成两个组件，并替换为更合理的交互方式"
+    },
+    {
+      "full_name": "qingweimahuadong/dsh-approval-brief",
+      "previous": "tool",
+      "current": "other",
+      "desc_now": "Explains each DSH permission request in the approval card, auto-approves by risk on request, and mirrors notices to a topmost desktop window when DSH is not in front.",
+      "desc_prev": "Explains each DSH permission request in the approval card, auto-approves by risk on request, and mirrors notices to a topmost desktop window when DSH is not in front."
+    },
+    {
+      "full_name": "JIANKE467/dsh-mcp-approval-manager",
+      "previous": "tool",
+      "current": "coding",
+      "desc_now": "针对DeepSeek Harness开发的带权限管理的MCP管理器插件",
+      "desc_prev": "MCP server manager with per-tool human approval for DeepSeek Harness: manage MCP servers and require a native permission prompt before each MCP tool call."
     }
   ]
 }
