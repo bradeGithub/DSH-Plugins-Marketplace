@@ -1,41 +1,160 @@
 {
-  "generated_at": "2026-12-28T06:40:04.502Z",
-  "count": 5,
+  "generated_at": "2026-12-28T15:26:57.872Z",
+  "count": 22,
   "items": [
     {
-      "full_name": "loshanvren/dsh-codex-reset-tracker",
-      "previous": "tool",
-      "current": "notify",
-      "desc_now": "Reset Radar · Track public Codex and Antigravity reset forecasts, posts and confirmations in the DeepSeek Harness status bar, with per-service alerts and read-only tools.",
-      "desc_prev": "DeepSeek Harness plugin for Codex reset events, schedules, and source posts, with a composer status popover and the codex_reset agent tool."
-    },
-    {
-      "full_name": "NeoXider/neoxider-mcp-hub",
-      "previous": "tool",
-      "current": "resource",
-      "desc_now": "NeoXider MCP Hub starts MCP servers on demand and loads skills from one catalog. Separate discovery and action tools, signed approvals and per-tool permissions.",
-      "desc_prev": "One MCP tool instead of every schema you own. A lazy, human-approved broker for MCP servers and skills that cuts resident tool context by a measured 93.2%. Works with any MCP client."
-    },
-    {
-      "full_name": "Khellendros97/dsh-better-model-selector",
+      "full_name": "DanMo661/dsh-visor",
       "previous": "web-ui",
       "current": "model",
-      "desc_now": "DeepSeek Harness 插件：模型选择器收藏置顶 + 内置推理等级滑块（dsh-model-favorites）",
-      "desc_prev": "将模型选择器和思考强度选择器拆成两个组件，并替换为更合理的交互方式"
+      "desc_now": "DeepSeek Harness 极光驾驶舱与 ZCode 工作流工作台：实时 TPS/花费/上下文 HUD + 可复用多智能体工作流(/workflow)，零依赖开箱即用 | Aurora Cockpit HUD & ZCode-style workflows for DeepSeek Harness",
+      "desc_prev": "DSH Visor — DeepSeek Harness 一体化工作流、界面与实时状态增强：ZCode 风格已保存工作流中心与运行卡(/workflow)、极光 TPS/缓存/花费/上下文告警、双栏模型与思考滑杆、子智能体胶囊、GLM 额度双环与权限配色 | ZCode-style workflows, composer controls & live telemetry HUD for DeepSeek Harness"
     },
     {
-      "full_name": "qingweimahuadong/dsh-approval-brief",
-      "previous": "tool",
-      "current": "other",
-      "desc_now": "Explains each DSH permission request in the approval card, auto-approves by risk on request, and mirrors notices to a topmost desktop window when DSH is not in front.",
-      "desc_prev": "Explains each DSH permission request in the approval card, auto-approves by risk on request, and mirrors notices to a topmost desktop window when DSH is not in front."
-    },
-    {
-      "full_name": "JIANKE467/dsh-mcp-approval-manager",
+      "full_name": "wudidiandian/dsh-solo",
       "previous": "tool",
       "current": "coding",
-      "desc_now": "针对DeepSeek Harness开发的带权限管理的MCP管理器插件",
-      "desc_prev": "MCP server manager with per-tool human approval for DeepSeek Harness: manage MCP servers and require a native permission prompt before each MCP tool call."
+      "desc_now": "Remote DeepSeek Harness sessions, tasks and approvals from your phone.",
+      "desc_prev": "Remote DeepSeek Harness sessions, tasks and approvals from your phone."
+    },
+    {
+      "full_name": "mycodesite/dsh-rules",
+      "previous": "tool",
+      "current": "other",
+      "desc_now": "DeepSeek Harness (dsh) 插件：全局+项目两级 Markdown 规则注入（RuleBase）",
+      "desc_prev": "DeepSeek Harness (dsh) 插件：全局+项目两级 Markdown 规则注入（RuleBase）"
+    },
+    {
+      "full_name": "Missher12/Missher-DSH-Output-Renderer",
+      "previous": "resource",
+      "current": "conversation",
+      "desc_now": "输出外观 · 自定义回复布局、流式渲染和动效。支持 DSH 0.4.0-rc.1，兼容 0.3.0-rc.4。",
+      "desc_prev": "Independent Missher plugin: current source, installable bundle and documentation."
+    },
+    {
+      "full_name": "DrizzleGig/dsh-novel-beat",
+      "previous": "tool",
+      "current": "conversation",
+      "desc_now": "拍板 · 在剧情分叉处记下作者的选择。想换个结局，先看会影响哪些章节，回退后仍能查到旧线。Plot decisions and branching storylines for DSH.",
+      "desc_prev": "让故事怎么发展，由你决定！「拍板」帮助小说作者掌控全书剧情走向。人物命运、关系变化、秘密揭晓、重大转折，每一个重要选择都由你做主。你可以决定故事走哪条路，也能随时回看全书做过的选择，了解当初还有哪些可能。想改变剧情？右栏「拍板台」让你一眼看清全书决策，提前预览改动会影响哪些正文、设定和后续剧情，再安全回退、重新选择。过去的故事路线依然可以查看，不必害怕推翻旧决定。无论你是在创作，还是期待一个真正由自己掌控的故事，都能让每个选择有迹可循，让故事始终沿着你想要的方向发展。"
+    },
+    {
+      "full_name": "DrizzleGig/dsh-novel-persona",
+      "previous": "web-ui",
+      "current": "tool",
+      "desc_now": "人物设定 · 用人物卡和标签整理角色，把性格与行为边界写成全书约束，按人设查找写法。Character profiles and writing guides for DSH.",
+      "desc_prev": "长篇写到后期，最怕角色性格走样、行文失真。把人物设定做成全书最高约束，侧边栏随时建主角、配角人物卡。支持性格标签检索、导入本地小说及文件夹，直接提炼“贴合人设的行文写法”，无网也能本地兜底。界面底色随心切，独立存盘，随时供主工作台一键取用快照，让每个角色从头立到尾。"
+    },
+    {
+      "full_name": "DrizzleGig/dsh-novel-image",
+      "previous": "web-ui",
+      "current": "vision",
+      "desc_now": "视觉设定 · 从正文提取人物外观与场景细节，保留出处，生成绘图提示词。导入初稿后再对照修订。Visual references and image prompts for DSH.",
+      "desc_prev": "脑海里的角色和场景，终于可以变成看得见的画面。从小说正文提取角色与场景设定，保留原文依据；用多种格式编写生图提示词，导入图片后还能让 AI 帮你分析、修改和完善。管理角色设定图、角色变体与参考素材，学习自己喜欢的视觉风格，还能设计小说封面、排版书名。支持连接 ComfyUI 和 OpenAI 兼容服务。设定由你掌控，画面由你决定。"
+    },
+    {
+      "full_name": "devockr/idsh",
+      "previous": "other",
+      "current": "web-ui",
+      "desc_now": "Dockerized DeepSeek Harness (dsh) web UI, make DSH greater.",
+      "desc_prev": "Make DSH greater."
+    },
+    {
+      "full_name": "DrizzleGig/dsh-novel-punctuation",
+      "previous": "tool",
+      "current": "other",
+      "desc_now": "标点指纹 · 从样本学习标点习惯，对照定稿和 AI 续写，逐章复核、逐条撤销。修改标点时保留原有字词。Chinese punctuation review for DSH.",
+      "desc_prev": "从你喜欢的小说和你的作品中，学习独特的标点习惯。写前生成标点简报，写后检查全文，支持按章批量体检、指纹对比和规则调整。无论是分号、破折号、对话提示语，还是省略号、引号和括号，都可以按照你的标点指纹进行调整。只改标点，不改字词，每条修改都能单独撤销。全程本地运行，不联网、不调用模型，语料不保存整本原文。规范硬错误始终保留，不会因为个人偏好而被忽略。"
+    },
+    {
+      "full_name": "sysusicily/dsh-skill-mcp-hub",
+      "previous": "resource",
+      "current": "tool",
+      "desc_now": "🧩 Visual MCP & Skill manager for DeepSeek Harness — auto-scans 23+ local AI agents with 1-click import, masked secrets & 5-second undo.",
+      "desc_prev": "deepseek-harness的mcp和skill管理"
+    },
+    {
+      "full_name": "KeS1Ke/reminder-dsh",
+      "previous": "notify",
+      "current": "other",
+      "desc_now": "Windows completion and approval toasts, quick replies, and an optional taskbar badge for DeepSeek Harness",
+      "desc_prev": "Windows completion and approval toasts, quick replies, and an optional taskbar badge for DeepSeek Harness · DSH 的 Windows 完成与审批通知、通知内回复和可选任务栏角标"
+    },
+    {
+      "full_name": "sysusicily/local-display-identity",
+      "previous": "other",
+      "current": "web-ui",
+      "desc_now": "🎭 Mask your real name and avatar in DeepSeek Harness with a local nickname & picture for screen sharing, livestreams, and demos.",
+      "desc_prev": null
+    },
+    {
+      "full_name": "sysusicily/dsh-matrix-studio",
+      "previous": "conversation",
+      "current": "notify",
+      "desc_now": "🎨 Chat on the left, edit HTML, Word (.docx), PPT (.pptx) & WeChat Official Account posts on the right — 100% local workbench for DeepSeek Harness.",
+      "desc_prev": "矩阵工坊：deepseek-harness 的中栏工作台。作品按领域登记，不绑定某一场会话。多媒体运营是第一个启用的领域。"
+    },
+    {
+      "full_name": "sysusicily/dsh-context-track",
+      "previous": "model",
+      "current": "coding",
+      "desc_now": "🔍 Zero-overhead local session X-ray debugger for DeepSeek Harness: inspect turns, exact LLM prompts, tools, subagents & hidden sidecar calls.",
+      "desc_prev": "deepseek harness上下文链路追踪：把一次 agent 会话收成可展开的树。"
+    },
+    {
+      "full_name": "DrizzleGig/agent-rolecast",
+      "previous": "web-ui",
+      "current": "vision",
+      "desc_now": "Plan Codex and DSH tasks, review file access and estimated usage, then compare revisions and verify results locally. 分配 Agent 任务，逐项确认权限，按改动验收返工稿。",
+      "desc_prev": "Local review panel for Codex and DSH. Approve tasks individually, preview which approvals an edit affects, and check usage by run ID. 逐项核对分工、交接权限和用量。"
+    },
+    {
+      "full_name": "ChingLQasim/drycommit",
+      "previous": "other",
+      "current": "agent",
+      "desc_now": "Two-Phase Action Rehearsal & Blast-Radius Control Engine for AI Agents",
+      "desc_prev": "Two-Phase Action Rehearsal & Blast-Radius Control Engine for AI Agents"
+    },
+    {
+      "full_name": "NateYip/dsh-acp-switch",
+      "previous": "agent",
+      "current": "notify",
+      "desc_now": "在 DeepSeek Harness 中连接和切换本机 ACP Agent",
+      "desc_prev": "在 DeepSeek Harness 中连接和切换本机 ACP Agent"
+    },
+    {
+      "full_name": "Ainxin-1/dsh-local-models",
+      "previous": "other",
+      "current": "resource",
+      "desc_now": "在 DeepSeek Harness 中下载、管理和运行本地 GGUF 模型，支持自动上下文、显存监控与自定义下载目录。",
+      "desc_prev": "Run local GGUF models inside DeepSeek Harness — add, preview, start, and use them from the model picker."
+    },
+    {
+      "full_name": "DanMo661/DSH-Workflows",
+      "previous": "tool",
+      "current": "agent",
+      "desc_now": "[Merged into DanMo661/dsh-visor] Saved workflows for DeepSeek Harness — now built into DSH Visor (https://github.com/DanMo661/dsh-visor)",
+      "desc_prev": "Saved workflows for DeepSeek Harness (DSH): store orchestration scripts as files, rerun them with arguments, manage them from one page."
+    },
+    {
+      "full_name": "WoodMind/dsh-daily-journal",
+      "previous": "web-ui",
+      "current": "document",
+      "desc_now": "A categorized daily report plugin for DeepSeek Harness: edit entries, export Word/Markdown/CSV/Excel, sync calendar and meetings, push to WeCom/Feishu/webhooks, and schedule daily reports.",
+      "desc_prev": "Daily report for DeepSeek Harness: sessions, turns, tool calls, changed files and commits, shown in a right-sidebar tab."
+    },
+    {
+      "full_name": "abdecd/dsh-rich-content",
+      "previous": "coding",
+      "current": "tool",
+      "desc_now": "DSH Web 插件：支持 Mermaid 与 SVG 流式渲染、交互式数据图表及 SVG 下载。",
+      "desc_prev": "DSH Web 插件：把聊天里的 Mermaid、SVG、图表等代码块渲染成可交互的图文（流式渲染、数据表、源图下载）"
+    },
+    {
+      "full_name": "OpenVulcan/dsh-openvulcan",
+      "previous": "vision",
+      "current": "resource",
+      "desc_now": "A desktop and web plugin for DeepSeek Harness (DSH). Manage models and accounts across providers, group projects, and install coding tools with VulcanSkills. Includes a signed model catalog, multimodal tools, context compaction, scoped environment variables, and Vulcan themes.",
+      "desc_prev": "DeepSeek Harness (DSH) 插件 • 多供应商与多账号管理、签名模型目录、多模态工具、上下文压缩、环境变量和 Vulcan 主题"
     }
   ]
 }
