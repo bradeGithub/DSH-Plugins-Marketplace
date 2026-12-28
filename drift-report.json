@@ -1,55 +1,20 @@
 {
-  "generated_at": "2026-12-27T19:42:25.884Z",
-  "count": 7,
+  "generated_at": "2026-12-28T00:31:27.914Z",
+  "count": 2,
   "items": [
     {
-      "full_name": "PerryLink/dsh-lsp-actions",
-      "previous": "tool",
-      "current": "coding",
-      "desc_now": "LSP action surface for DeepSeek Harness: diagnostics, formatting, completion, code actions, symbols, signature help, inlay hints, and rename tools over language servers",
-      "desc_prev": "LSP action surface for DeepSeek Harness: diagnostics, formatting, completion, code actions, symbols, signature help, inlay hints, and rename tools over language servers"
-    },
-    {
-      "full_name": "thePlannerIvan/planners-form",
-      "previous": "coding",
-      "current": "tool",
-      "desc_now": "在 DeepSeek Harness 设置中勾选 Skill，安装并更新所需的配套工具。",
-      "desc_prev": "在 DeepSeek Harness 设置中勾选 Skill，安装并更新所需的配套工具。"
-    },
-    {
-      "full_name": "Snow-ea/dsh-token-optimizer",
+      "full_name": "BEIR-Lab/dsh-claude-style-workspace",
       "previous": "web-ui",
-      "current": "tool",
-      "desc_now": "Deterministic, recoverable tool-result compression and cache-aware compaction for DeepSeek Harness.",
-      "desc_prev": "Deterministic, recoverable tool-result compression and cache-aware compaction for DeepSeek Harness."
+      "current": "other",
+      "desc_now": "DeepSeek Harness 的右侧栏，也可以顺手又好看的Claude 风格工作台。",
+      "desc_prev": "DeepSeek Harness 的右侧栏，也可以顺手又好看。Claude 风格工作台，由 BEIR-Lab 自己设计维护。"
     },
     {
-      "full_name": "mycodesite/dsh-rules",
+      "full_name": "erkanguven/dsh-session-wipe",
       "previous": "other",
-      "current": "tool",
-      "desc_now": "DeepSeek Harness (dsh) 插件：全局+项目两级 Markdown 规则注入（RuleBase）",
-      "desc_prev": "DeepSeek Harness (dsh) 插件：全局+项目两级 Markdown 规则注入（RuleBase）"
-    },
-    {
-      "full_name": "bamboosir1109/dsh-lanya",
-      "previous": "memory",
-      "current": "vision",
-      "desc_now": "可扩展的 DeepSeek Harness QQ 角色集成包 · NapCatQQ / SnowLuma 双后端 · B 站互动 · GPT-SoVITS 语音 · 可塑记忆与日记 · 自主活动 · Android 与 Office · Persona 只读报告 · Windows 开发预览",
-      "desc_prev": "可扩展的 DeepSeek Harness QQ 角色集成包 · NapCatQQ / SnowLuma 双后端 · B 站互动 · GPT-SoVITS 语音 · 可塑记忆与日记 · 自主活动 · Android 与 Office · Persona 只读报告 · Windows 开发预览"
-    },
-    {
-      "full_name": "GnaneshKunal/dsh-openrouter-plus",
-      "previous": "other",
-      "current": "model",
-      "desc_now": "OpenRouter routing presets for DeepSeek Harness: a loopback relay applies a per-Session preset (service_tier, provider.sort or the :floor variant) at request time, with a status API and a Settings page.",
-      "desc_prev": "OpenRouter routing presets for DeepSeek Harness: a loopback relay applies a per-Session preset (service_tier, provider.sort or the :floor variant) at request time, with a status API and a Settings page."
-    },
-    {
-      "full_name": "GnaneshKunal/dsh-duet",
-      "previous": "other",
-      "current": "conversation",
-      "desc_now": "A messaging-style app for DeepSeek Harness: channels, tasks, routines, dictation and voice, served at /duet by the dsh web host.",
-      "desc_prev": "A messaging-style app for DeepSeek Harness: channels, tasks, routines, dictation and voice, served at /duet by the dsh web host."
+      "current": "memory",
+      "desc_now": "DSH 0.4 session manager & permanent delete plugin: daily view, pins, tags, notes, native search, Markdown export & batch wipe",
+      "desc_prev": "DSH plugin: permanently delete sessions with preview, crash-safe quarantine and path-fenced cleanup"
     }
   ]
 }
