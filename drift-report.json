@@ -1,69 +1,132 @@
 {
-  "generated_at": "2026-12-29T01:51:43.098Z",
-  "count": 9,
+  "generated_at": "2026-12-29T10:21:55.066Z",
+  "count": 18,
   "items": [
     {
-      "full_name": "morluto/smokinggun",
-      "previous": "tool",
-      "current": "coding",
-      "desc_now": "Help your agents find the smoking gun they're looking for. Optimization evidence for agents: find complexity hotspots - written in Blood.",
-      "desc_prev": "Help your agents find the smoking gun they're looking for. Optimization evidence for agents: find complexity hotspots - written in Blood."
-    },
-    {
-      "full_name": "yxy050208/multisim-mcp",
-      "previous": "other",
-      "current": "tool",
-      "desc_now": "Unofficial MCP server for AI-driven NI Multisim circuit generation, simulation, data export, and reports",
-      "desc_prev": "Unofficial MCP server for AI-driven NI Multisim circuit generation, simulation, data export, and reports"
-    },
-    {
-      "full_name": "KaFuuChino2006/dsh-continuous-mode",
-      "previous": "agent",
-      "current": "web-ui",
-      "desc_now": "Persistent refinement mode for DeepSeek Harness: integrated effort slider, starfield switch, AI-authored goals, independent review, and Agent Teams.",
-      "desc_prev": "Persistent refinement mode for DeepSeek Harness: integrated effort slider, starfield switch, AI-authored goals, independent review, and Agent Teams."
-    },
-    {
-      "full_name": "sinogate-hq/dsh-plugin-shenkongdu",
-      "previous": "tool",
-      "current": "vision",
-      "desc_now": "深空渡官方 DeepSeek Harness 插件 — 把 DeepSeek Harness 升级为多模态创作台，解锁对话生图、图生视频、尾帧续拍、跨模型看图与多模型自由切换。",
-      "desc_prev": "深空渡（Shenkongdu）DeepSeek Harness 插件：一键接入全系国产旗舰模型（DeepSeek V4.1 / Qwen4-Max / GLM-5.4 / Kimi-K3.1-Pro）+ Seedream 生图与多模型对比工具"
-    },
-    {
-      "full_name": "chenlaoer288/dsh-intent-tree",
-      "previous": "memory",
-      "current": "notify",
-      "desc_now": "Intent & Compaction Audit Workflow Tree for DeepSeek Harness (DSH 0.2–0.4): mainline/side-branch tree, pinned intent anchors, compaction fidelity audit, official timeline_tasks sync, read-back handshake handoff, screen-wide pop-out & mobile vertical view.",
-      "desc_prev": "Intent & Compaction Audit Workflow Tree for DeepSeek Harness (DSH 0.2–0.4): mainline/side-branch tree, pinned intent anchors, compaction fidelity audit, official timeline_tasks sync, read-back handshake handoff, screen-wide pop-out & mobile vertical view."
-    },
-    {
-      "full_name": "18477514055/dsh-isolated-workspaces",
-      "previous": "resource",
-      "current": "tool",
-      "desc_now": "DeepSeek Harness 多工作空间插件：按项目隔离会话、模型和工具，按需共享插件与 MCP 服务，跨空间委派任务。通过统一大厅监测运行状态，在实验室中验证桌面副本或自定义 Agent 运行环境。",
-      "desc_prev": "DeepSeek Harness 多工作空间插件：按项目隔离会话、模型和工具，按需共享插件与 MCP 服务，跨空间委派任务。通过统一大厅监测运行状态，在实验室中验证桌面副本或自定义 Agent 运行环境。"
-    },
-    {
-      "full_name": "jia-silence/dsh-pet-harness",
-      "previous": "tool",
-      "current": "web-ui",
-      "desc_now": "DSH plugin: connect the dsh-pet desktop pet through its HTTP API and extension points - nine tools, reverse wake-ups, journal, reminders, QQ check-ins, and a settings UI. No fork.",
-      "desc_prev": "DSH plugin: connect the dsh-pet desktop pet through its HTTP API and extension points - nine tools, reverse wake-ups, journal, reminders, QQ check-ins, and a settings UI. No fork."
-    },
-    {
-      "full_name": "AIKitLLC/dsh-plugin-rul-sqlite",
+      "full_name": "angel291592/dsh-submodel",
       "previous": "model",
-      "current": "coding",
-      "desc_now": "DeepSeek Harness Cordis plugin for RUL-SQLite code graphs, semantic search, dependency blast-radius analysis and coding-task context.",
-      "desc_prev": "DeepSeek Harness (dsh) Cordis plugin for rul-sqlite (rulite-mcp) persistent codegraph, blast-radius & task context (95-99% token reduction)"
+      "current": "tool",
+      "desc_now": "Multi-model routing for DeepSeek Harness (DSH) subagents: send routine work to cost-effective models, keep expert models for judgment, and configure fallback chains. 给 DSH 子代理自动选模型：日常任务交给性价比模型，关键判断留给专家模型，可配置降级链。",
+      "desc_prev": "DeepSeek Harness (DSH) plugin for subagent model routing, ordered provider failover, and task-specific specialists. 多套餐备选，按特长派活。"
     },
     {
-      "full_name": "Pondsi/renyu",
-      "previous": "other",
-      "current": "document",
-      "desc_now": "人语 (renyu): an output-contract gate that makes AI-delivered text read like a person wrote it — chat replies, code comments, and Markdown/Word/PPT/PDF/Excel prose. Zero config, bounded repair, safety rules never waived. WArmy core + dsh plugin.",
-      "desc_prev": null
+      "full_name": "kirkchinese/harness-forge",
+      "previous": "tool",
+      "current": "coding",
+      "desc_now": "A migration plugin made for DeepSeek Harness (DSH): use your plugins, skills, commands, agents, MCP servers and settings from Claude Code, Codex, OpenCode, Gemini CLI, Cursor, Copilot CLI and Kimi Code. 为 DSH 设计的迁移插件，把别的编程工具里的插件和设置搬进来直接用。",
+      "desc_prev": "Bring Claude Code, Codex and OpenCode plugins, skills, MCP servers and settings into DeepSeek Harness (DSH). Check compatibility, migrate selectively and undo changes."
+    },
+    {
+      "full_name": "KylinMountain/tradingagents-dsh",
+      "previous": "tool",
+      "current": "resource",
+      "desc_now": "TradingAgents-AShare 的 DeepSeek Harness 插件版 tradingagents-dsh，A 股多智能体投研，更多功能，开箱即用。重写底层多智能体架构，充分利用 DeepSeek Harness 的原生能力；新增每天的早报和晚报、板块热力图、大盘行情、盘中异动和个股行情。这些数据智能体也都会用上：研究个股时参考大盘、板块和新闻，对话里可以直接问。界面参考 OpenAI Intelligent UI 的思路重新设计，更美观，研究过程以瀑布流铺开，资料、多空辩论、独立复核一步步看得见。  已收录进 DeepSeek Harness 插件列表，无需任何配置",
+      "desc_prev": "A 股多智能体投研插件（TradingAgents for DeepSeek Harness）：分析师团队研究一只股票，给出引用证据的报告"
+    },
+    {
+      "full_name": "wanrenhuifu/NovelNovel",
+      "previous": "tool",
+      "current": "memory",
+      "desc_now": "DeepSeek Harness 小说写作插件：独立写作工作台，支持酒馆式对话创作、章节精修与大纲自动写书，兼容 SillyTavern 角色卡、世界书与预设，自带记忆表防吃书，所有内容存为本地文件。",
+      "desc_prev": "DeepSeek Harness 插件：让 agent 用 novel_* 工具写小说（章节 / SillyTavern 角色卡 / 世界观词条 / 写作预设 / 上下文组装 / 导出），数据落工作区文件"
+    },
+    {
+      "full_name": "big-head-pigeon/dsh-session-menu",
+      "previous": "web-ui",
+      "current": "resource",
+      "desc_now": "给 DSH 侧边栏补上永久删除会话、复制工作目录、在文件管理器中显示、其他应用打开、悬浮卡，以及多文件夹项目管理和会话归类。",
+      "desc_prev": "给 DSH 侧边栏的会话右键菜单补上永久删除、在文件管理器中显示、其他应用打开、悬浮卡，以及项目行管理与未分组会话重链（置顶沿用 DSH 自带）。"
+    },
+    {
+      "full_name": "zdkcomeon/dsh-mcp-link",
+      "previous": "tool",
+      "current": "coding",
+      "desc_now": "DeepSeek Harness (DSH) 0.4 插件：把 Cursor、Claude Code、Codex CLI、Gemini CLI、VS Code 等 13 种客户端的 MCP 配置一键接入 DSH，支持连接测试、断线重连和项目级 .mcp.json 导入。",
+      "desc_prev": "DeepSeek Harness (DSH) 插件：扫描 Cursor、Claude Code、Codex CLI、Gemini CLI、VS Code 等 13 种客户端的 MCP 配置，一键接入 DSH profile，支持连接测试、断线重连和项目级 .mcp.json 导入。"
+    },
+    {
+      "full_name": "gifts1912/software-copyright-ruanzhu-copyreg",
+      "previous": "document",
+      "current": "resource",
+      "desc_now": "Software Copyright & Source Code · CopyReg for DeepSeek Harness, Cursor & Claude Code. 软著申请材料与软著源代码整理：软著登记前生成软著源代码60页源程序鉴别材料（每页50行导Word/PDF），排版软著说明书与操作手册，核查申请表字数与软著补正项；本机处理。",
+      "desc_prev": "DeepSeek Harness 软著申请材料插件 / software copyright (软件著作权) application documents from your repository: 60-page source code Word & PDF, 50 lines per page, manual outline, form checks. For DeepSeek Harness, VS Code, Cursor & Claude Code. Runs locally."
+    },
+    {
+      "full_name": "caticat/dsh-session-finder",
+      "previous": "tool",
+      "current": "other",
+      "desc_now": "[Deprecated] Merged into https://github.com/caticat/dsh-session-manager",
+      "desc_prev": "Quick session search overlay for DeepSeek Harness with persistent include-archived toggle, multi-term space search, updated-time display, and optional Ctrl+K takeover."
+    },
+    {
+      "full_name": "Bai-yuanZzz/dsh-concerto",
+      "previous": "memory",
+      "current": "coding",
+      "desc_now": "让编码 Agent 通宵干活，你只管放心睡觉。Concerto 给多仓库自主开发焊上确定性护栏：独立 git worktree、写域防越界、只读审校与 CI 合并硬闸——判不了就拦下，绝不把半成品悄悄合进 main。支持 DeepSeek Harness 与 Codex / MCP 协同。",
+      "desc_prev": "多 Agent / 多仓库编排层：一个仓库一个项目主管（Agent 或 Bot）——台账、worktree 副本、机器门与独立审校、合并闸、主管记忆锚点、现场看板、跨会话投递。"
+    },
+    {
+      "full_name": "gifts1912/shenlun-essay-grading-scorelens",
+      "previous": "document",
+      "current": "resource",
+      "desc_now": "Shenlun Essay Grading & Feedback · ScoreLens for DeepSeek Harness, Cursor & Claude Code. 申论批改与采分点分析：辅助考公与公务员考试归纳概括练习，从材料抽采分点核对申论答案命中与申论失分，检查字数结构并将批注写回Word存本机档案；结果为参考评分。",
+      "desc_prev": "Shenlun essay grading plugin for DeepSeek Harness, VS Code, Cursor & Claude Code. DeepSeek Harness 申论批改与采分点分析插件：extract scoring points from the materials, mark hits, partial hits and misses, comment in Word. Reference scoring for China's civil service exam."
+    },
+    {
+      "full_name": "gifts1912/token-cost-budget-limit-tokenlid",
+      "previous": "tool",
+      "current": "notify",
+      "desc_now": "Token Cost Estimate & Budget Limit · TokenLid for DeepSeek Harness, Cursor & Claude Code. Token费用预估与预算止损：开跑前按本机历史预估token花费与用量，按DeepSeek峰谷和缓存价累计子代理开销，80%提醒、超预算到100%自动超预算停止工具调用；本机读取日志。",
+      "desc_prev": "Token cost estimate & budget limit plugin for DeepSeek Harness, VS Code, Cursor & Claude Code. DeepSeek Harness Token费用预估与预算止损插件：estimate a task's cost from past sessions, track DeepSeek peak, off-peak and cache prices, subagents included; stop tool calls at 100% in DeepSeek Harness and Claude Code."
+    },
+    {
+      "full_name": "gifts1912/thesis-format-word-template-thesisfit",
+      "previous": "document",
+      "current": "resource",
+      "desc_now": "Thesis Format & Word Template · ThesisFit for DeepSeek Harness, Cursor & Claude Code. 毕业论文排版与论文格式调整：本科硕博毕业设计与学位论文自动排版，套入学校论文模板调整毕业论文格式，目录生成、分节页码、页眉和图表编号自动到位，参考文献按GB/T 7714统一；本机处理。",
+      "desc_prev": "Thesis format & Word template plugin for DeepSeek Harness, VS Code, Cursor & Claude Code. DeepSeek Harness 毕业论文排版与论文格式调整插件：apply your school's template, build the table of contents, headers and captions, format references to GB/T 7714. Runs locally."
+    },
+    {
+      "full_name": "MapleAllen/Aura-Translation",
+      "previous": "tool",
+      "current": "coding",
+      "desc_now": "An ultra-lightweight, plug-in-based translation tool for selected text. 极致轻量的插件式划词翻译",
+      "desc_prev": "Local-first desktop translation with selection, app rules and optional signed Windows updates. 本地优先的桌面划词翻译工具。"
+    },
+    {
+      "full_name": "robo7/dsh-livepage",
+      "previous": "tool",
+      "current": "conversation",
+      "desc_now": "活页 LivePage · 在 DeepSeek Harness（DSH）对话中生成交互式 HTML 页面。做项目看板、业绩日报和数据可视化，按项目整理工作周报。随时从侧栏打开、修改或通过局域网分享。",
+      "desc_prev": "把你的想法变成随时可用的工具。在对话中描述需求，即可创建专属活页。无论是项目看板、业绩日报、交互式图表，还是日常小工具，都能随时打开、按需调整、持续更新，还可以一键分享给同事。"
+    },
+    {
+      "full_name": "Vikrant-Aleph/DSH-FortisLoop",
+      "previous": "tool",
+      "current": "agent",
+      "desc_now": "为 DeepSeek Harness 加入自适应的独立验收环节，打造更强大、更可靠的 Agent Loop。 | FortisLoop adds adaptive, independent verification to DeepSeek Harness for a more powerful, more reliable Agent Loop.",
+      "desc_prev": "DSH-FortisLoop：为 DeepSeek Harness 提供独立验收、缺口反馈与复验的更强健 Agent Loop。 | Independent completion checks for DeepSeek Harness with gap feedback and rechecks."
+    },
+    {
+      "full_name": "gugewang76-ops/dsh-phaselens",
+      "previous": "tool",
+      "current": "other",
+      "desc_now": "相分离实验室 · PhaseLab | 蛋白质无序区与生物分子相分离分析平台",
+      "desc_prev": "凝聚镜 PhaseLens | DeepSeek Harness 蛋白质无序区、相分离与凝聚体研究插件"
+    },
+    {
+      "full_name": "Ratrme/dsh-session-manager",
+      "previous": "web-ui",
+      "current": "tool",
+      "desc_now": "DeepSeek Harness 会话管理插件：按工作区分组管理会话，支持归档与取消归档；删除的会话先移入回收站，可还原或按保留期自动清理；永久删除时可清理会话数据、独占附件、请求图片缓存及该会话新建的工作区文件。",
+      "desc_prev": "DeepSeek Harness session manager: archive/unarchive sessions by workspace and delete archived sessions from Settings, the sidebar, or search."
+    },
+    {
+      "full_name": "zhangyukum/dsh-taskbar-reminder",
+      "previous": "notify",
+      "current": "memory",
+      "desc_now": "任务栏挂账 · 任务持续提醒（DSH）：每个对话常驻任务条，AI 自动挂账未完成命令/要求/主线；红点任务可一键「● 标红 N · 让系统解决」按逐个/依次/轮番模式投递队列指令；状态可见(待解决/推进中/待复验销项/等您意见)；done 带证据(note 存 doneNote)；可选自动续推(30min冷却，可开关)；会话隔离。",
+      "desc_prev": "任务栏挂账 · 任务持续提醒：坚决杜绝AI跑偏、忘记任务和指令，每个对话底部常驻任务条，AI 自动挂账未完成的命令/要求/主线，完成打钩隐藏、没做完一直挂着；红点任务逐个攻坚，连续 3 次无进展自动暂停等您意见；点击任务切回主线，跨会话同步同一任务、完成全局隐藏，新旧对话绝不重复干活。"
     }
   ]
 }
