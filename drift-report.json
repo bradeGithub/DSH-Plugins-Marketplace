@@ -1,132 +1,90 @@
 {
-  "generated_at": "2026-12-29T10:21:55.066Z",
-  "count": 18,
+  "generated_at": "2026-12-29T19:01:43.880Z",
+  "count": 12,
   "items": [
     {
-      "full_name": "angel291592/dsh-submodel",
-      "previous": "model",
+      "full_name": "log-li/dsh-automode",
+      "previous": "other",
       "current": "tool",
-      "desc_now": "Multi-model routing for DeepSeek Harness (DSH) subagents: send routine work to cost-effective models, keep expert models for judgment, and configure fallback chains. 给 DSH 子代理自动选模型：日常任务交给性价比模型，关键判断留给专家模型，可配置降级链。",
-      "desc_prev": "DeepSeek Harness (DSH) plugin for subagent model routing, ordered provider failover, and task-specific specialists. 多套餐备选，按特长派活。"
+      "desc_now": "Claude Code-style auto mode for DeepSeek Harness: deterministic guardrails, two-stage classifier, circuit breaker, and fail-to-human fallback.",
+      "desc_prev": "Claude Code-style auto approval layer for DeepSeek Harness: deterministic rules + two-stage classifier, circuit breaker, fail-to-human. Shadow mode day one."
     },
     {
-      "full_name": "kirkchinese/harness-forge",
-      "previous": "tool",
-      "current": "coding",
-      "desc_now": "A migration plugin made for DeepSeek Harness (DSH): use your plugins, skills, commands, agents, MCP servers and settings from Claude Code, Codex, OpenCode, Gemini CLI, Cursor, Copilot CLI and Kimi Code. 为 DSH 设计的迁移插件，把别的编程工具里的插件和设置搬进来直接用。",
-      "desc_prev": "Bring Claude Code, Codex and OpenCode plugins, skills, MCP servers and settings into DeepSeek Harness (DSH). Check compatibility, migrate selectively and undo changes."
+      "full_name": "yancanny/dsh-plugin-melete",
+      "previous": "agent",
+      "current": "memory",
+      "desc_now": "Melete for DSH — A DeepSeek Harness plugin to review your AI collaboration with Memory Space, parallel AI Letter, Self-portrait, kaleidoscope Free Review & New World library. ｜ DSH 插件：复盘你与 AI 的协作，含记忆空间、并行 AI 的信、自画像、万花筒自由复盘与新世界方法库。",
+      "desc_prev": "Melete for DSH — A DeepSeek Harness plugin to debrief and reflect on your AI collaboration literacy. ｜ DSH 插件：复盘你与 AI 的协作习惯与协作素养。"
     },
     {
-      "full_name": "KylinMountain/tradingagents-dsh",
-      "previous": "tool",
-      "current": "resource",
-      "desc_now": "TradingAgents-AShare 的 DeepSeek Harness 插件版 tradingagents-dsh，A 股多智能体投研，更多功能，开箱即用。重写底层多智能体架构，充分利用 DeepSeek Harness 的原生能力；新增每天的早报和晚报、板块热力图、大盘行情、盘中异动和个股行情。这些数据智能体也都会用上：研究个股时参考大盘、板块和新闻，对话里可以直接问。界面参考 OpenAI Intelligent UI 的思路重新设计，更美观，研究过程以瀑布流铺开，资料、多空辩论、独立复核一步步看得见。  已收录进 DeepSeek Harness 插件列表，无需任何配置",
-      "desc_prev": "A 股多智能体投研插件（TradingAgents for DeepSeek Harness）：分析师团队研究一只股票，给出引用证据的报告"
-    },
-    {
-      "full_name": "wanrenhuifu/NovelNovel",
+      "full_name": "hnaymyh123-henry/still-stands",
       "previous": "tool",
       "current": "memory",
-      "desc_now": "DeepSeek Harness 小说写作插件：独立写作工作台，支持酒馆式对话创作、章节精修与大纲自动写书，兼容 SillyTavern 角色卡、世界书与预设，自带记忆表防吃书，所有内容存为本地文件。",
-      "desc_prev": "DeepSeek Harness 插件：让 agent 用 novel_* 工具写小说（章节 / SillyTavern 角色卡 / 世界观词条 / 写作预设 / 上下文组装 / 导出），数据落工作区文件"
+      "desc_now": "Keep your exact instructions and corrections across context compactions in Claude Code, Pi and DeepSeek Harness. No extra model call for the checkpoint.",
+      "desc_prev": "Keep your exact instructions and corrections across context compactions in Claude Code, Pi and DeepSeek Harness. No extra model call for the checkpoint."
     },
     {
-      "full_name": "big-head-pigeon/dsh-session-menu",
+      "full_name": "duma520/dsh-run2skill",
       "previous": "web-ui",
-      "current": "resource",
-      "desc_now": "给 DSH 侧边栏补上永久删除会话、复制工作目录、在文件管理器中显示、其他应用打开、悬浮卡，以及多文件夹项目管理和会话归类。",
-      "desc_prev": "给 DSH 侧边栏的会话右键菜单补上永久删除、在文件管理器中显示、其他应用打开、悬浮卡，以及项目行管理与未分组会话重链（置顶沿用 DSH 自带）。"
-    },
-    {
-      "full_name": "zdkcomeon/dsh-mcp-link",
-      "previous": "tool",
-      "current": "coding",
-      "desc_now": "DeepSeek Harness (DSH) 0.4 插件：把 Cursor、Claude Code、Codex CLI、Gemini CLI、VS Code 等 13 种客户端的 MCP 配置一键接入 DSH，支持连接测试、断线重连和项目级 .mcp.json 导入。",
-      "desc_prev": "DeepSeek Harness (DSH) 插件：扫描 Cursor、Claude Code、Codex CLI、Gemini CLI、VS Code 等 13 种客户端的 MCP 配置，一键接入 DSH profile，支持连接测试、断线重连和项目级 .mcp.json 导入。"
-    },
-    {
-      "full_name": "gifts1912/software-copyright-ruanzhu-copyreg",
-      "previous": "document",
-      "current": "resource",
-      "desc_now": "Software Copyright & Source Code · CopyReg for DeepSeek Harness, Cursor & Claude Code. 软著申请材料与软著源代码整理：软著登记前生成软著源代码60页源程序鉴别材料（每页50行导Word/PDF），排版软著说明书与操作手册，核查申请表字数与软著补正项；本机处理。",
-      "desc_prev": "DeepSeek Harness 软著申请材料插件 / software copyright (软件著作权) application documents from your repository: 60-page source code Word & PDF, 50 lines per page, manual outline, form checks. For DeepSeek Harness, VS Code, Cursor & Claude Code. Runs locally."
-    },
-    {
-      "full_name": "caticat/dsh-session-finder",
-      "previous": "tool",
-      "current": "other",
-      "desc_now": "[Deprecated] Merged into https://github.com/caticat/dsh-session-manager",
-      "desc_prev": "Quick session search overlay for DeepSeek Harness with persistent include-archived toggle, multi-term space search, updated-time display, and optional Ctrl+K takeover."
-    },
-    {
-      "full_name": "Bai-yuanZzz/dsh-concerto",
-      "previous": "memory",
-      "current": "coding",
-      "desc_now": "让编码 Agent 通宵干活，你只管放心睡觉。Concerto 给多仓库自主开发焊上确定性护栏：独立 git worktree、写域防越界、只读审校与 CI 合并硬闸——判不了就拦下，绝不把半成品悄悄合进 main。支持 DeepSeek Harness 与 Codex / MCP 协同。",
-      "desc_prev": "多 Agent / 多仓库编排层：一个仓库一个项目主管（Agent 或 Bot）——台账、worktree 副本、机器门与独立审校、合并闸、主管记忆锚点、现场看板、跨会话投递。"
-    },
-    {
-      "full_name": "gifts1912/shenlun-essay-grading-scorelens",
-      "previous": "document",
-      "current": "resource",
-      "desc_now": "Shenlun Essay Grading & Feedback · ScoreLens for DeepSeek Harness, Cursor & Claude Code. 申论批改与采分点分析：辅助考公与公务员考试归纳概括练习，从材料抽采分点核对申论答案命中与申论失分，检查字数结构并将批注写回Word存本机档案；结果为参考评分。",
-      "desc_prev": "Shenlun essay grading plugin for DeepSeek Harness, VS Code, Cursor & Claude Code. DeepSeek Harness 申论批改与采分点分析插件：extract scoring points from the materials, mark hits, partial hits and misses, comment in Word. Reference scoring for China's civil service exam."
-    },
-    {
-      "full_name": "gifts1912/token-cost-budget-limit-tokenlid",
-      "previous": "tool",
-      "current": "notify",
-      "desc_now": "Token Cost Estimate & Budget Limit · TokenLid for DeepSeek Harness, Cursor & Claude Code. Token费用预估与预算止损：开跑前按本机历史预估token花费与用量，按DeepSeek峰谷和缓存价累计子代理开销，80%提醒、超预算到100%自动超预算停止工具调用；本机读取日志。",
-      "desc_prev": "Token cost estimate & budget limit plugin for DeepSeek Harness, VS Code, Cursor & Claude Code. DeepSeek Harness Token费用预估与预算止损插件：estimate a task's cost from past sessions, track DeepSeek peak, off-peak and cache prices, subagents included; stop tool calls at 100% in DeepSeek Harness and Claude Code."
-    },
-    {
-      "full_name": "gifts1912/thesis-format-word-template-thesisfit",
-      "previous": "document",
-      "current": "resource",
-      "desc_now": "Thesis Format & Word Template · ThesisFit for DeepSeek Harness, Cursor & Claude Code. 毕业论文排版与论文格式调整：本科硕博毕业设计与学位论文自动排版，套入学校论文模板调整毕业论文格式，目录生成、分节页码、页眉和图表编号自动到位，参考文献按GB/T 7714统一；本机处理。",
-      "desc_prev": "Thesis format & Word template plugin for DeepSeek Harness, VS Code, Cursor & Claude Code. DeepSeek Harness 毕业论文排版与论文格式调整插件：apply your school's template, build the table of contents, headers and captions, format references to GB/T 7714. Runs locally."
-    },
-    {
-      "full_name": "MapleAllen/Aura-Translation",
-      "previous": "tool",
-      "current": "coding",
-      "desc_now": "An ultra-lightweight, plug-in-based translation tool for selected text. 极致轻量的插件式划词翻译",
-      "desc_prev": "Local-first desktop translation with selection, app rules and optional signed Windows updates. 本地优先的桌面划词翻译工具。"
-    },
-    {
-      "full_name": "robo7/dsh-livepage",
-      "previous": "tool",
       "current": "conversation",
-      "desc_now": "活页 LivePage · 在 DeepSeek Harness（DSH）对话中生成交互式 HTML 页面。做项目看板、业绩日报和数据可视化，按项目整理工作周报。随时从侧栏打开、修改或通过局域网分享。",
-      "desc_prev": "把你的想法变成随时可用的工具。在对话中描述需求，即可创建专属活页。无论是项目看板、业绩日报、交互式图表，还是日常小工具，都能随时打开、按需调整、持续更新，还可以一键分享给同事。"
+      "desc_now": "dsh-run2skill：把 DSH 会话里你明确表达的做事方式，沉淀成可审核、可回滚的原生 Skill。",
+      "desc_prev": "dsh-run2skill：把 DSH 会话里你明确表达的做事方式，沉淀成可审核、可回滚的原生 Skill。带自有 JSONL 日志、运行代际自检（改了没重启会提示）、技能召回遥测（近 30 天谁被喂给过模型）、发布历史快照（每个 Skill 留 3 版可回滚），左侧栏有「技能沉淀」面板。适合长期用 DSH 干活、反复交代同一套做法的人。"
     },
     {
-      "full_name": "Vikrant-Aleph/DSH-FortisLoop",
+      "full_name": "fufu10103/dsh-mcloud-lingxi",
       "previous": "tool",
-      "current": "agent",
-      "desc_now": "为 DeepSeek Harness 加入自适应的独立验收环节，打造更强大、更可靠的 Agent Loop。 | FortisLoop adds adaptive, independent verification to DeepSeek Harness for a more powerful, more reliable Agent Loop.",
-      "desc_prev": "DSH-FortisLoop：为 DeepSeek Harness 提供独立验收、缺口反馈与复验的更强健 Agent Loop。 | Independent completion checks for DeepSeek Harness with gap feedback and rechecks."
+      "current": "web-ui",
+      "desc_now": "移动云盘「灵犀」AI 与个人云盘接入 DeepSeek Harness：手机号登录或令牌接入灵犀模型（流式对话、思考档位、工具调用、图片与文档、额度条），并内置 5 个云盘读写/分享/回收站工具、侧栏可视化面板与 /mcloud-ls 命令。",
+      "desc_prev": "中国移动云盘「灵犀」AI 的 DeepSeek Harness 模型提供商插件：手机号登录、流式对话、五档思考、工具调用、图片与文档。"
     },
     {
-      "full_name": "gugewang76-ops/dsh-phaselens",
-      "previous": "tool",
-      "current": "other",
-      "desc_now": "相分离实验室 · PhaseLab | 蛋白质无序区与生物分子相分离分析平台",
-      "desc_prev": "凝聚镜 PhaseLens | DeepSeek Harness 蛋白质无序区、相分离与凝聚体研究插件"
+      "full_name": "dsh-foundry/dsh-nextcue",
+      "previous": "other",
+      "current": "model",
+      "desc_now": "Next-message suggestions for DeepSeek Harness. Set custom rules, compare candidate scores, trace each draft to its sources, and track latency, token usage and adoption.",
+      "desc_prev": "dsh-nextcue plugin for DeepSeek Harness"
     },
     {
-      "full_name": "Ratrme/dsh-session-manager",
-      "previous": "web-ui",
+      "full_name": "XiaoleC05/dsh-harness-engines",
+      "previous": "other",
       "current": "tool",
-      "desc_now": "DeepSeek Harness 会话管理插件：按工作区分组管理会话，支持归档与取消归档；删除的会话先移入回收站，可还原或按保留期自动清理；永久删除时可清理会话数据、独占附件、请求图片缓存及该会话新建的工作区文件。",
-      "desc_prev": "DeepSeek Harness session manager: archive/unarchive sessions by workspace and delete archived sessions from Settings, the sidebar, or search."
+      "desc_now": "DeepSeek Harness plugins that bind each Session to one engine: Kimi Code, Claude Code, Codex, ZCode, MiniMax Code, Antigravity, Grok Build, OpenCode, Oh My Pi, and native DeepSeek.",
+      "desc_prev": "DeepSeek Harness plugins that bind each Session to one engine: native DeepSeek, Claude Code, Codex, Antigravity, or Grok Build."
     },
     {
-      "full_name": "zhangyukum/dsh-taskbar-reminder",
-      "previous": "notify",
-      "current": "memory",
-      "desc_now": "任务栏挂账 · 任务持续提醒（DSH）：每个对话常驻任务条，AI 自动挂账未完成命令/要求/主线；红点任务可一键「● 标红 N · 让系统解决」按逐个/依次/轮番模式投递队列指令；状态可见(待解决/推进中/待复验销项/等您意见)；done 带证据(note 存 doneNote)；可选自动续推(30min冷却，可开关)；会话隔离。",
-      "desc_prev": "任务栏挂账 · 任务持续提醒：坚决杜绝AI跑偏、忘记任务和指令，每个对话底部常驻任务条，AI 自动挂账未完成的命令/要求/主线，完成打钩隐藏、没做完一直挂着；红点任务逐个攻坚，连续 3 次无进展自动暂停等您意见；点击任务切回主线，跨会话同步同一任务、完成全局隐藏，新旧对话绝不重复干活。"
+      "full_name": "SangonomiyaSomi/dsh-session-manager-enhanced",
+      "previous": "conversation",
+      "current": "other",
+      "desc_now": "Enhanced session management plugin for DeepSeek Harness",
+      "desc_prev": "用于 DeepSeek Harness 的增强版会话管理插件"
+    },
+    {
+      "full_name": "gainflow-ai/gainflow-plugin",
+      "previous": "tool",
+      "current": "coding",
+      "desc_now": "Gainflow plugin for Gemini CLI, Claude Code, Cursor and other coding agents: web data API for AI agents over MCP. Scrape pages, monitor changes, get brand kits and DESIGN.md.",
+      "desc_prev": "Gainflow extension for Gemini CLI and plugin for Grok Build: live web pages as Markdown, search, crawls, brand kits, KYB and page monitors over MCP."
+    },
+    {
+      "full_name": "flatkey-ai/dsh-flatkey",
+      "previous": "other",
+      "current": "conversation",
+      "desc_now": "Flatkey's chat models in DeepSeek Harness (dsh). AI infrastructure platform: one API key for image (Nano Banana 3, GPT Image), video (Seedance, Kling, Wan) and text models.",
+      "desc_prev": "Flatkey model provider plugin for DeepSeek Harness (dsh): DeepSeek, GLM, Kimi, Qwen, MiniMax and Gemini models with one API key"
+    },
+    {
+      "full_name": "nikTOvios/dsh-modern-web-guidance-upstream",
+      "previous": "tool",
+      "current": "coding",
+      "desc_now": "把 Google Chrome 的 Modern Web Guidance 接进 DeepSeek Harness（DSH）：内置 214 篇现代 Web 指南，让 AI 写网页时优先使用原生 HTML/CSS/JS 能力，并遵循兼容性、无障碍与性能最佳实践；提供 4 个离线工具（搜索、读取、列表、旧代码扫描）和 2 个技能。非官方适配，Apache-2.0。",
+      "desc_prev": "Unofficial DeepSeek Harness (DSH) port of GoogleChrome Modern Web Guidance: official npm package unmodified under upstream/ plus a thin DSH adapter exposing four offline tools and two skills. Apache-2.0."
+    },
+    {
+      "full_name": "xhqm597/dsh-cad-drafting",
+      "previous": "other",
+      "current": "tool",
+      "desc_now": "GB-standard CAD drafting MCP tools and skill for DSH",
+      "desc_prev": "关于dsh上CAD自动制图"
     }
   ]
 }
