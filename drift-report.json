@@ -1,27 +1,118 @@
 {
-  "generated_at": "2026-12-30T06:49:14.671Z",
-  "count": 3,
+  "generated_at": "2026-12-30T18:33:15.931Z",
+  "count": 16,
   "items": [
     {
-      "full_name": "wind-wh/AGIDSH",
+      "full_name": "icyaaaww/dsh-soul",
       "previous": "other",
-      "current": "resource",
-      "desc_now": "中文 DeepSeek Harness 上手指南站：教程、装上、跑通、排错、选插件、读评测、写插件。Astro 7 + EmDash CMS + SQLite，含 TRACE-DSH 实机评测与站内 AI 助手。",
-      "desc_prev": "中文 DeepSeek Harness 上手与决策站：装上、跑通、排错、选插件、读评测、写插件。Astro 7 + EmDash CMS + SQLite，含 TRACE-DSH 实机评测与站内 AI 助手。"
+      "current": "memory",
+      "desc_now": "DSH Soul v4.0 (CONVERGENCE) — Zero-dependency local cognitive shared-memory kernel (MESI, MemTX, Byzantine consensus, hypergraph, CRDT, Hook CLI & MCP) for DSH and all coding agents.",
+      "desc_prev": "DSH experience compilation and evolution across eight harness components, with paired validation, trial activation, rollback and budget auditing."
     },
     {
-      "full_name": "outsmall/dsh-plugin-xc-compliance",
+      "full_name": "Gaudi-XIX/dsh-agy-cli",
+      "previous": "web-ui",
+      "current": "tool",
+      "desc_now": "封号风险对齐官方客户端：每轮请求由官方 agy.exe 自己发出、自己签名，插件碰不到你的账号。Gemini 只提供大脑，Harness 工具层还是你的 DSH：工具、审批、沙箱全在 DSH 手里。不反代、不模拟协议、不改二进制、不账号池。",
+      "desc_prev": "在 DSH 里直接用你本机已登录的 Gemini 账号跑模型：每一轮请求由官方 Antigravity CLI 的 agy.exe 经官方 ACP 通道自己发出并签名，不反代、不模拟协议、不改二进制，凭据留在你本机的 Windows 凭据管理器；工具执行、权限审批和工作区沙箱仍归 DSH，每一步可见可拦；额度在面板里直接看，常用项在插件详情页里改；无输出默认 30 分钟自动收尾。走原来的套餐，不用另配 API Key。"
+    },
+    {
+      "full_name": "airainal/dsh-codex-mode",
+      "previous": "conversation",
+      "current": "tool",
+      "desc_now": "Codex mode: a durable, profile-wide Codex step driver with progress commentary, turn continuation, and a remembered permission-menu switch",
+      "desc_prev": "Codex mode for DeepSeek Harness: durable progress commentary, turn continuation, and a switch at the top of the permission menu."
+    },
+    {
+      "full_name": "baijinjinjin/dsh-gemini-image",
       "previous": "tool",
-      "current": "notify",
-      "desc_now": "Free EU Product Compliance Check by Xiaochu Compliance. DeepSeek/Kimi: search GPSR law and Safety Gate alerts. The hosted MCP adds listing and label prechecks, EU responsible person document checklists and fee estimates. Free web check, no login or uploads.",
-      "desc_prev": "GPSR Listing & Label Gap Check. Free EU Product Compliance Check by Xiaochu Compliance. Check GPSR, CE, RoHS, EMC, LVD and RED questions early. Seven read-only MCP tools cover product screening, EU law, Safety Gate, documents and fee estimates. Web checks need no login or uploads. DeepSeek and Kimi research plugins remain available."
+      "current": "web-ui",
+      "desc_now": "Displays generated and returned images inline in chat with a right-sidebar image composer (Gemini/Vertex/OpenAI/Anthropic + dynamic providers).",
+      "desc_prev": "Render inline images returned by Gemini, Vertex AI, OpenAI and Anthropic protocols directly in DeepSeek Harness chat."
     },
     {
-      "full_name": "xin96536129-art/dsh-media-video-downloader-pro",
-      "previous": "resource",
-      "current": "vision",
-      "desc_now": "侧边栏全能视频下载与 AI 多模态观察理解工具。支持 B站、抖音、小红书及 yt-dlp 等1000+站点解析，高清原画下载、图集提取、音视频分离、封面保存、下载记录与来源恢复。支持全片逐帧分析、镜头识别、运动追踪、局部放大、声画对照与精准回查，让 AI 深入理解视频内容。",
-      "desc_prev": "视频下载器pro：在 DSH 里选画质下载 B站、抖音和小红书视频，挑选图集原图和封面，或把 B站课程存成 MP3。看教程时，还能让 AI 对照带时间戳的画面，一步步讲清操作。 / Video Downloader Pro: Download Bilibili, Douyin and Xiaohongshu videos at your chosen quality, pick individual photos and covers, or save a Bilibili lecture as an MP3. Ask AI in DSH to walk you through a tutorial using timestamped frames."
+      "full_name": "gqy20/dsh-presentation-coach",
+      "previous": "document",
+      "current": "memory",
+      "desc_now": "PPT 演讲搭子 · 在 DeepSeek Harness 中制作可编辑的 PPTX，试讲时根据发言追问，回听后引用问题改稿。DSH plugin for editable PowerPoint decks, live captions and slide-aware rehearsal feedback.",
+      "desc_prev": "DeepSeek Harness (DSH) desktop plugin that builds slide decks from an outline or Markdown, writes per-slide scripts, runs rehearsals with live captions and Q&A, checks citations, and exports PPTX/PDF · DSH PPT 演讲搭子"
+    },
+    {
+      "full_name": "Jarcem/SEAN",
+      "previous": "tool",
+      "current": "memory",
+      "desc_now": "SEAN: Shared memory for AI coding agents over MCP — evidence-backed, ACL-scoped, versioned, auditable, self-hosted. Claude Code / Codex / DSH.",
+      "desc_prev": "Spiking Emergence Associative Network. "
+    },
+    {
+      "full_name": "fufu10103/dsh-mcloud-lingxi",
+      "previous": "web-ui",
+      "current": "resource",
+      "desc_now": "移动云盘「灵犀」AI 与个人云盘接入 DeepSeek Harness：多账号池与自动故障转移、令牌到期预警、可开关联网搜索、云盘文件直引与临时附件清理；内置 5 个带目录白名单隔离的云盘工具、在线预览/批量操作/512 MB 分片上传面板与 /mcloud-ls 命令。",
+      "desc_prev": "移动云盘「灵犀」AI 与个人云盘接入 DeepSeek Harness：手机号登录或令牌接入灵犀模型（流式对话、思考档位、工具调用、图片与文档、额度条），并内置 5 个云盘读写/分享/回收站工具、侧栏可视化面板与 /mcloud-ls 命令。"
+    },
+    {
+      "full_name": "junmaing/dsh-ui-tweaks",
+      "previous": "web-ui",
+      "current": "notify",
+      "desc_now": "DeepSeek Harness（DSH）界面微调：侧栏标题、状态底纹、状态点、框线、紧凑行距、精简布局、工作区置顶；@ 文件名、模型供应商标签与别名；缓存命中率、上下文占用分级、余额胶囊；完成/等待交互提示音。13 项开关，仅改界面，兼容 DSH 0.4.x。 | Switchable DSH UI tweaks: 13 toggles for sidebar styling/layout/pinning, composer labels/aliases, cache/context/balance readouts and alert chimes; UI only; compatible with DSH 0.4.x.",
+      "desc_prev": "这个插件用于DeepSeek Harness的界面显示增强。不影响与与服务器的交互以及输出的结果。Presentation-only UI polish for the DeepSeek Harness Web GUI — no change to server interaction, tool calls, or model output. "
+    },
+    {
+      "full_name": "julianbarthel6246-ux/dsh-gih-plugins",
+      "previous": "model",
+      "current": "tool",
+      "desc_now": "GIH-DSH lets models discover tools in DeepSeek Harness, learn from examples and combine tools as a task unfolds. An optional mode starts with a single search tool.",
+      "desc_prev": "Independent, toggleable, workflow-free runtime plugins for DeepSeek Harness (dsh / Cordis): side-effect idempotency guard, semantic stagnation & budget brake, zero-idle-token watch() perception, and zero-token A/B telemetry."
+    },
+    {
+      "full_name": "Gaudi-XIX/dsh-pocket-glide",
+      "previous": "notify",
+      "current": "tool",
+      "desc_now": "从点开链接到看见消息，现在只需要 1 秒。顺滑、迅速、极简、跟手。DSH 手机插件，做中转层，最要紧的就是快。它最大的功能是满足查看、对话。针对 DSBOT 专项优化。",
+      "desc_prev": "已配对手机重开常用路径：扣掉公网隧道、本机回环直送真实桥，从点开链接到看见对话列表与第一条消息，1 秒。DSH 的手机接入插件：宿主按窄屏直接产页面，不搬桌面像素。微信提醒点开进工作区，同步只报真实取回的进度、条数只增不减，聊过的对话把最新消息带回列表、再点开即进；发送乐观上屏、流式不拽滚动，PIN 输入贴合手机键盘，审批与排队都在手机上完成，换模型、传图片、管 DS Bot 团队也都有。纯 Web 链接免安装，局域网扫码或出站隧道直连；零构建，壳字节预算写进测试。"
+    },
+    {
+      "full_name": "afnath-ahamed/dsh-session-delete-trash",
+      "previous": "other",
+      "current": "tool",
+      "desc_now": "DeepSeek Harness plugin: move sessions to recoverable trash, undo the move, or restore later — search, subagent sessions, EN/中文.",
+      "desc_prev": "Delete DeepSeek Harness sessions safely — recoverable trash, undo, and verified permanent delete."
+    },
+    {
+      "full_name": "syfTOH/dsh-androidapp-workflow",
+      "previous": "coding",
+      "current": "web-ui",
+      "desc_now": "DeepSeek Harness workflow skill for Tauri 2 Windows and Android apps on Windows: requirement planning, browser previews, build troubleshooting, local sync design, UX checks and verification.",
+      "desc_prev": "Windows 上 Tauri 2 Android 的 DeepSeek Harness 工作流 skill，旨在让用户可以放开手脚给dsh开完全权限进行Android端应用的许愿式开发。"
+    },
+    {
+      "full_name": "youhuen/dsh-companion-suite",
+      "previous": "conversation",
+      "current": "memory",
+      "desc_now": "桌边陪伴套件：为 DeepSeek Harness 整合对话面板、网易云音乐陪听、语音桥接与自动朗读、四层记忆宿主桥、鲸镇观景台和共享进度卡的开源套件。",
+      "desc_prev": "桌边陪伴套件：为 DeepSeek Harness 整合桌宠、聊天与音乐陪听的开源套件"
+    },
+    {
+      "full_name": "SulerPociato/dsh-interaction-delights",
+      "previous": "web-ui",
+      "current": "notify",
+      "desc_now": "🐋 给 DeepSeek Harness（DSH）养一只小星鲸。它会举牌提醒你哪个会话在等你批准或回答，点击即可跳转。右键查看任务进度和本轮代码变更，输入「回滚」看它滚一圈。 | A DSH companion with cross-session alerts, file change summaries and coding skits.",
+      "desc_prev": "Local-first interaction delights for DeepSeek Harness: composer triggers, reply-aware stamps, session fortune, runtime receipts, confetti, and a settings panel."
+    },
+    {
+      "full_name": "nikTOvios/dsh-modern-web-guidance-upstream",
+      "previous": "coding",
+      "current": "tool",
+      "desc_now": "把 Google Chrome 的 Modern Web Guidance 接进 DeepSeek Harness（DSH）：内置 214 篇现代 Web 指南，提供离线工具、/modern-web 命令和可视化设置页，让 AI 写网页时优先使用原生 HTML/CSS/JS 能力，并遵循兼容性、无障碍与性能最佳实践；非官方适配，Apache-2.0。",
+      "desc_prev": "把 Google Chrome 的 Modern Web Guidance 接进 DeepSeek Harness（DSH）：内置 214 篇现代 Web 指南，让 AI 写网页时优先使用原生 HTML/CSS/JS 能力，并遵循兼容性、无障碍与性能最佳实践；提供 4 个离线工具（搜索、读取、列表、旧代码扫描）和 2 个技能。非官方适配，Apache-2.0。"
+    },
+    {
+      "full_name": "KhalilJar/DSH-TermsTree",
+      "previous": "tool",
+      "current": "memory",
+      "desc_now": "把 AI 回复里看不懂的新名词，收成按工作区保存的知识树。DSH 插件，支持四种收词入口、来源回溯与 Markdown 导出。",
+      "desc_prev": "一个dsh插件，用于帮助你用AI学习。"
     }
   ]
 }
