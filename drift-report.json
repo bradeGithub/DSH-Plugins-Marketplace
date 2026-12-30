@@ -1,90 +1,27 @@
 {
-  "generated_at": "2026-12-29T19:01:43.880Z",
-  "count": 12,
+  "generated_at": "2026-12-30T00:23:12.212Z",
+  "count": 3,
   "items": [
     {
-      "full_name": "log-li/dsh-automode",
-      "previous": "other",
-      "current": "tool",
-      "desc_now": "Claude Code-style auto mode for DeepSeek Harness: deterministic guardrails, two-stage classifier, circuit breaker, and fail-to-human fallback.",
-      "desc_prev": "Claude Code-style auto approval layer for DeepSeek Harness: deterministic rules + two-stage classifier, circuit breaker, fail-to-human. Shadow mode day one."
+      "full_name": "deemo0666/pallas-phone-control",
+      "previous": "vision",
+      "current": "agent",
+      "desc_now": "手机操控 · Optional on-device phone control plugin for Pallas Agent (TestFlight) — operate signed-in iPhone & iPad apps with accessibility tree, pre-tap pixel verification.",
+      "desc_prev": "手机操控 · Optional on-device phone control plugin for Pallas Agent (TestFlight) — operate signed-in iPhone & iPad apps with accessibility tree, OCR, and pre-tap pixel verification."
     },
     {
-      "full_name": "yancanny/dsh-plugin-melete",
-      "previous": "agent",
-      "current": "memory",
-      "desc_now": "Melete for DSH — A DeepSeek Harness plugin to review your AI collaboration with Memory Space, parallel AI Letter, Self-portrait, kaleidoscope Free Review & New World library. ｜ DSH 插件：复盘你与 AI 的协作，含记忆空间、并行 AI 的信、自画像、万花筒自由复盘与新世界方法库。",
-      "desc_prev": "Melete for DSH — A DeepSeek Harness plugin to debrief and reflect on your AI collaboration literacy. ｜ DSH 插件：复盘你与 AI 的协作习惯与协作素养。"
-    },
-    {
-      "full_name": "hnaymyh123-henry/still-stands",
+      "full_name": "dengzhiheng666/dsh-data-studio",
       "previous": "tool",
       "current": "memory",
-      "desc_now": "Keep your exact instructions and corrections across context compactions in Claude Code, Pi and DeepSeek Harness. No extra model call for the checkpoint.",
-      "desc_prev": "Keep your exact instructions and corrections across context compactions in Claude Code, Pi and DeepSeek Harness. No extra model call for the checkpoint."
+      "desc_now": "DeepSeek Harness 的原生数据工作室。 连接 Oracle、DuckDB、PostgreSQL、MySQL/MariaDB、SQL Server、Trino、SQLite、Access、Parquet 与 CSV/Excel/JSON 文件；用带 schema 感知补全的 SQL 编辑器写查询，默认只读、逐项审阅 AI 修改，再把结果做成透视表、20 种图表、仪表板、可导出报告，并用带引用的知识库沉淀依据——全程不离开对话。",
+      "desc_prev": "Native Data Studio for DeepSeek Harness — SQL, pivots, 20 chart types, dashboards, reports, automation, agent tools and a bilingual guided tour."
     },
     {
-      "full_name": "duma520/dsh-run2skill",
+      "full_name": "Ck-epsilon/aura-folio",
       "previous": "web-ui",
-      "current": "conversation",
-      "desc_now": "dsh-run2skill：把 DSH 会话里你明确表达的做事方式，沉淀成可审核、可回滚的原生 Skill。",
-      "desc_prev": "dsh-run2skill：把 DSH 会话里你明确表达的做事方式，沉淀成可审核、可回滚的原生 Skill。带自有 JSONL 日志、运行代际自检（改了没重启会提示）、技能召回遥测（近 30 天谁被喂给过模型）、发布历史快照（每个 Skill 留 3 版可回滚），左侧栏有「技能沉淀」面板。适合长期用 DSH 干活、反复交代同一套做法的人。"
-    },
-    {
-      "full_name": "fufu10103/dsh-mcloud-lingxi",
-      "previous": "tool",
-      "current": "web-ui",
-      "desc_now": "移动云盘「灵犀」AI 与个人云盘接入 DeepSeek Harness：手机号登录或令牌接入灵犀模型（流式对话、思考档位、工具调用、图片与文档、额度条），并内置 5 个云盘读写/分享/回收站工具、侧栏可视化面板与 /mcloud-ls 命令。",
-      "desc_prev": "中国移动云盘「灵犀」AI 的 DeepSeek Harness 模型提供商插件：手机号登录、流式对话、五档思考、工具调用、图片与文档。"
-    },
-    {
-      "full_name": "dsh-foundry/dsh-nextcue",
-      "previous": "other",
-      "current": "model",
-      "desc_now": "Next-message suggestions for DeepSeek Harness. Set custom rules, compare candidate scores, trace each draft to its sources, and track latency, token usage and adoption.",
-      "desc_prev": "dsh-nextcue plugin for DeepSeek Harness"
-    },
-    {
-      "full_name": "XiaoleC05/dsh-harness-engines",
-      "previous": "other",
-      "current": "tool",
-      "desc_now": "DeepSeek Harness plugins that bind each Session to one engine: Kimi Code, Claude Code, Codex, ZCode, MiniMax Code, Antigravity, Grok Build, OpenCode, Oh My Pi, and native DeepSeek.",
-      "desc_prev": "DeepSeek Harness plugins that bind each Session to one engine: native DeepSeek, Claude Code, Codex, Antigravity, or Grok Build."
-    },
-    {
-      "full_name": "SangonomiyaSomi/dsh-session-manager-enhanced",
-      "previous": "conversation",
       "current": "other",
-      "desc_now": "Enhanced session management plugin for DeepSeek Harness",
-      "desc_prev": "用于 DeepSeek Harness 的增强版会话管理插件"
-    },
-    {
-      "full_name": "gainflow-ai/gainflow-plugin",
-      "previous": "tool",
-      "current": "coding",
-      "desc_now": "Gainflow plugin for Gemini CLI, Claude Code, Cursor and other coding agents: web data API for AI agents over MCP. Scrape pages, monitor changes, get brand kits and DESIGN.md.",
-      "desc_prev": "Gainflow extension for Gemini CLI and plugin for Grok Build: live web pages as Markdown, search, crawls, brand kits, KYB and page monitors over MCP."
-    },
-    {
-      "full_name": "flatkey-ai/dsh-flatkey",
-      "previous": "other",
-      "current": "conversation",
-      "desc_now": "Flatkey's chat models in DeepSeek Harness (dsh). AI infrastructure platform: one API key for image (Nano Banana 3, GPT Image), video (Seedance, Kling, Wan) and text models.",
-      "desc_prev": "Flatkey model provider plugin for DeepSeek Harness (dsh): DeepSeek, GLM, Kimi, Qwen, MiniMax and Gemini models with one API key"
-    },
-    {
-      "full_name": "nikTOvios/dsh-modern-web-guidance-upstream",
-      "previous": "tool",
-      "current": "coding",
-      "desc_now": "把 Google Chrome 的 Modern Web Guidance 接进 DeepSeek Harness（DSH）：内置 214 篇现代 Web 指南，让 AI 写网页时优先使用原生 HTML/CSS/JS 能力，并遵循兼容性、无障碍与性能最佳实践；提供 4 个离线工具（搜索、读取、列表、旧代码扫描）和 2 个技能。非官方适配，Apache-2.0。",
-      "desc_prev": "Unofficial DeepSeek Harness (DSH) port of GoogleChrome Modern Web Guidance: official npm package unmodified under upstream/ plus a thin DSH adapter exposing four offline tools and two skills. Apache-2.0."
-    },
-    {
-      "full_name": "xhqm597/dsh-cad-drafting",
-      "previous": "other",
-      "current": "tool",
-      "desc_now": "GB-standard CAD drafting MCP tools and skill for DSH",
-      "desc_prev": "关于dsh上CAD自动制图"
+      "desc_now": "Folio Desktop — 官方 DeepSeek Harness（DSH）的 Windows 桌面入口与官方插件增强",
+      "desc_prev": "AuraFolio — DSH (DeepSeek Harness) 的 Windows 桌面外壳：项目栈 / 回合折叠 / 工具卡 / 主题 + Electron 启动器（MIT，非官方）"
     }
   ]
 }
