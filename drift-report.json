@@ -1,13 +1,20 @@
 {
-  "generated_at": "2026-12-30T21:41:56.284Z",
-  "count": 1,
+  "generated_at": "2026-12-31T03:12:48.830Z",
+  "count": 2,
   "items": [
     {
-      "full_name": "Stason1985/st-skills",
+      "full_name": "FaustDream/dsh-local-plugins",
       "previous": "other",
-      "current": "coding",
-      "desc_now": "83 offline agent skills + seo-audit-4 recipe: Python 3.12 stdlib only, no API keys, no network. Install: npx -y skills add Stason1985/st-skills",
-      "desc_prev": "21 русскоязычных AI-скиллов для агентов — установка одной командой: npx -y @szhmi/st-skills"
+      "current": "tool",
+      "desc_now": "DSH 自用插件仓库（monorepo）：集中维护本地工具合集 dsh-local-suite 等 DeepSeek Harness 插件",
+      "desc_prev": null
+    },
+    {
+      "full_name": "jia-silence/dsh-bots-chart",
+      "previous": "conversation",
+      "current": "memory",
+      "desc_now": "DSH plugin: multi-bot QQ bridge for desktop pets and isolated guest bots — real @ mentions in both directions, group context, 4h autonomous heartbeat, per-guest memory diary, proactive delivery receipts, and optional dsh-im mention compatibility.",
+      "desc_prev": "DSH plugin: QQ bot bridge for multi-bot chats, pet relay, proactive group messages with structured targets and real @ mentions, receipts, and mention safety."
     }
   ]
 }
