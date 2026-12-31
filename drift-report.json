@@ -1,20 +1,160 @@
 {
-  "generated_at": "2026-12-31T03:12:48.830Z",
-  "count": 2,
+  "generated_at": "2026-12-31T18:52:04.018Z",
+  "count": 22,
   "items": [
     {
-      "full_name": "FaustDream/dsh-local-plugins",
+      "full_name": "binkljinokef/dsh-purge",
+      "previous": "tool",
+      "current": "conversation",
+      "desc_now": "dsh purge — DeepSeek​​ Harness 提示词与配置管理插件：73 条宿主补丁、逐层状态自检、左侧栏整页设置、一键回滚。",
+      "desc_prev": "dsh-purge · DeepSeek Harness 破甲 — 提示词管理、状态诊断、一键回滚的 DSH 插件；dsh purge CLI 检查并清除六类提示词策略（refusal_preamble / disclaimer_tail / hedging_phrases / safety_boilerplate / moralizing_closer），支持 Windows / macOS / Linux。dsh purge jailbreak for DeepSeek Harness."
+    },
+    {
+      "full_name": "q253595422/dsh-imagegen-video",
+      "previous": "other",
+      "current": "vision",
+      "desc_now": "DeepSeek Harness plugin: image + video generation studio with an infinite canvas. Fork of dickpy/dsh-imagegen with a complete video pipeline and clip stitching.",
+      "desc_prev": "DeepSeek Harness plugin: image + video generation studio with an infinite canvas. Fork of dickpy/dsh-imagegen with a complete video pipeline and clip stitching."
+    },
+    {
+      "full_name": "JERRY-hub26/dsh-claude-pet",
+      "previous": "other",
+      "current": "model",
+      "desc_now": "一只住在 DeepSeek Harness 里的 Claude 桌宠。她陪你工作，偶尔也骗你一下：打开默认关闭的「账号暂停彩蛋」，双击右键菜单里的「查看余额」，她会忽然被停用——苹果风暂停页完全在本地虚构，不碰真实账户，Sign out 或 Esc 就能回来；单击仍是真正的余额查询。三种形象、三套动作、可调液体玻璃、弹簧拖拽，最小化后仍留在桌面。",
+      "desc_prev": "DeepSeek Harness 桌宠：Q 版/青年版/成年版三种形象，各带眨眼、举放大镜思考、握羽毛笔书写；设置页和碎碎念气泡有可调玻璃质感，最小化后仍留在桌面；拖动带弹簧跟随和惯性。"
+    },
+    {
+      "full_name": "LinXueyuanStdio/dsh-invest",
       "previous": "other",
       "current": "tool",
-      "desc_now": "DSH 自用插件仓库（monorepo）：集中维护本地工具合集 dsh-local-suite 等 DeepSeek Harness 插件",
+      "desc_now": "一句话，让 DeepSeek Harness 创造财富。开源 AI 投资工作台，覆盖 A 股、港股、美股、期货、加密货币、预测市场、日股、韩股、基金等。集全球行情、智能选股、K 线图表、自动盯盘、量化回测与策略交易于一体。数据本地存储，模型自由选择，插件自由扩展。｜An open-source AI investment workbench for DeepSeek Harness (DSH). Screen stocks, chart global markets, track your portfolio, backtest strategies, and automate trades.",
+      "desc_prev": "让 DeepSeek Harness 创造财富"
+    },
+    {
+      "full_name": "jackxiao17/dsh-session-cleaner",
+      "previous": "conversation",
+      "current": "web-ui",
+      "desc_now": "DSH 会话清理：可恢复回收站、官方删除锁、确认后强制删除、定时任务恢复与彻底删除。界面包含垃圾桶入口、可见的“你 / 助手”标签和稳定的回收站工具栏。验证基线 0.4.0-rc.2；engines.dsh 仅声明下限 >=0.4.0-rc.2，不设上限 | DSH session cleaner; official deletion reservations, verified at 0.4.0-rc.2, loads on DSH >=0.4.0-rc.2 with no upper bound",
+      "desc_prev": "DSH 会话清理：可恢复回收站、确认后强制删除、定时任务恢复与彻底删除。验证基线 0.4.0-rc.1；engines.dsh 仅声明下限 >=0.2.2-rc.5，不设上限 | DSH session cleaner; verified at 0.4.0-rc.1; DSH range lower bound >=0.2.2-rc.5, no upper bound"
+    },
+    {
+      "full_name": "VMWHW/dsh-exv-theme",
+      "previous": "coding",
+      "current": "web-ui",
+      "desc_now": "为Windows端DSH官方版本设计的win10科幻风HUD主题包,包含大量高度可自定义化功能",
+      "desc_prev": "为DSH x64设计的win10科幻风HUD主题包,包含差分背景,代码雨,自定义内部组件接口,内置live2D,和大量高度可自定义化的功能"
+    },
+    {
+      "full_name": "jack-001-a/deepseek-harness-session-delete",
+      "previous": "web-ui",
+      "current": "other",
+      "desc_now": "DSH Delete Session Plugin",
+      "desc_prev": "在侧边栏会话菜单中新增「删除对话」，永久清除该对话的本地记录。"
+    },
+    {
+      "full_name": "GZ-AI-Native-Dev/dsh-commerce-plugin",
+      "previous": "other",
+      "current": "web-ui",
+      "desc_now": "Xdesign（dsh-xdesign-commerce）：DeepSeek Harness 原生电商口播、时尚广告、爆款复刻、网页推广与 UI 设计模式插件",
+      "desc_prev": "电商视频插件"
+    },
+    {
+      "full_name": "me9rez/dsh-workbuddy-experts",
+      "previous": "conversation",
+      "current": "web-ui",
+      "desc_now": "在 DeepSeek Harness（dsh）中使用本机 WorkBuddy 已下载的专家与专家团：按会话选择并注入人设与 subagent 团队调度桥接，技能按会话隔离；侧边栏只读本地专家库可查看详情、预览技能/附件与成员人设，选择跨重启持久化。",
+      "desc_prev": "在 DeepSeek Harness（dsh）中复用 WorkBuddy 专家市场：Web 输入框内嵌按会话的「专家选择器」，选中专家后将其人设注入该会话的系统提示词、并把该专家捆绑的技能开放给该会话使用（按会话隔离、无需为每个专家维护预设），选择状态跨刷新/重启持久化。"
+    },
+    {
+      "full_name": "bbbbbigbox/dsh-simple-answer",
+      "previous": "conversation",
+      "current": "tool",
+      "desc_now": "DeepSeek Harness 插件，支持精简回复、阶段进度汇报和空白回复补答。中途插话后，正常答完会按设置收起思考与工具步骤。",
+      "desc_prev": "A concise response style prompt plugin for DeepSeek Harness"
+    },
+    {
+      "full_name": "zhangyukum/dsh-opening-brief",
+      "previous": "conversation",
+      "current": "tool",
+      "desc_now": "开篇必读（dsh-opening-brief 1.2.0）：L0 全局底座 + 分对话 L1 专属卡 + 全对话常驻注入源 extra-sources.json；每轮实时读取唯一真源、支持起止标记与独立字符预算，缺失明示“未注入”；纯本地、无网络、无账号、无密钥。",
+      "desc_prev": "AI对话开篇必读·分对话专属：每个对话只看到「全局底座 + 本对话专属卡」（主线/挂机任务/专属要求/必读回执），互不串话；输入框上方一键编辑、保存下一轮即生效。"
+    },
+    {
+      "full_name": "holomon-s/dsh-rowu",
+      "previous": "other",
+      "current": "tool",
+      "desc_now": "随时随地通过手机或浏览器远程访问电脑上的 DSH，接续会话、下发任务、查看执行结果。",
+      "desc_prev": "DSH手机端访问插件"
+    },
+    {
+      "full_name": "buyaofangqi/dsh-opendesign-hub",
+      "previous": "model",
+      "current": "web-ui",
+      "desc_now": "为 DeepSeek Harness 打造的 OpenDesign 模型接入与订阅额度面板：多账号管理、自动切换、5 小时 / 7 日额度，以及更省请求的错峰刷新。",
+      "desc_prev": "DeepSeek Harness 插件：接入 OpenDesign 模型，管理多个订阅账号与 5 小时 / 7 日额度。"
+    },
+    {
+      "full_name": "zeusxx/dsh-prompt-reader",
+      "previous": "coding",
+      "current": "document",
+      "desc_now": "Navigate sent prompts in DeepSeek Harness, copy exact Markdown and export tables for Excel. Edit and compare selected blocks with Composer Live. DSH 已发消息阅读器，按块复制、折叠、带回编辑和对比草稿。",
+      "desc_prev": "Prompt Reader · DSH Markdown reader for sent messages. Read tables and lists, check one prompt’s source and align a schedule in monospace. 已发消息排版，按条核对源码。"
+    },
+    {
+      "full_name": "LaaaaHaaaa/dsh-t3-effort-picker",
+      "previous": "tool",
+      "current": "conversation",
+      "desc_now": "DeepSeek Harness plugin: T3-style model picker with a text-only provider rail (liquid-glass selection), per-level colored reasoning-effort tag on the composer trigger, and a Codex-style effort slider. DSH 0.3 & 0.4, zero runtime deps.",
+      "desc_prev": "DeepSeek Harness model picker: T3-style provider rail + searchable/favoritable model list + Codex-style reasoning-effort slider (DSH plugin, zero runtime deps)"
+    },
+    {
+      "full_name": "wxsimon2022/dsh-metaontic-cgi",
+      "previous": "conversation",
+      "current": "web-ui",
+      "desc_now": "MetaOntic CGI 是 DeepSeek Harness（DSH）的 AI 商品广告创作插件，支持脚本分镜、关键帧预演和 Seedance 文生视频、图生视频。Create CGI product ads with Seedance in DeepSeek Harness.",
+      "desc_prev": "MetaOntic Film｜面向 DeepSeek Harness（DSH）的 Seedance AI 影视导演插件。一个 Agent 完成专业镜头语言、创意剧本、分镜、文生视频、图生视频及审核式制作流程。Single-agent cinematic video creation for DSH."
+    },
+    {
+      "full_name": "zhangyukum/dsh-system-sweeper",
+      "previous": "web-ui",
+      "current": "coding",
+      "desc_now": "体系医生（dsh-system-sweeper 2.0.0）：按用户目标与标准（rules.json + goals 评分 + 五类规则）每 30 分钟体检并修复目标体系；显式授权自动修复须先备份、在信任根内、无 shell、超时、复扫销项；可逆项只改名归档绝不删除；不改生产阈值、不自动下单、不抢前台。",
+      "desc_prev": "清道夫插件（DSH）：给 AI 体系请个家庭医生——按用户要求/规矩/设计/目的（rules.json 规则引擎）查错并修复目标项目，30 分钟巡检（跨会话串话/无归属重复受阻/过期临时件/过期结论/心跳非实时/疑似凭据/产物缺失）；每条发现带根因/规则依据/最小动作/权限/复验读数；可逆项改名归档不删除并复扫写台账。"
+    },
+    {
+      "full_name": "xubbllanan-lab/dsh-context-gear",
+      "previous": "model",
+      "current": "web-ui",
+      "desc_now": "DSH Context Gear: manual-only context window gear plugin (300K / 600K / 1M) with native OS hand cursor via CSS cursor:pointer (no custom cursor images), fast magnetic glide (55-105ms), precise pointer-targeted detent following, dot-matrix strip and impact sparks.",
+      "desc_prev": "Session-scoped context window switch (300K/600K/1M) with Auto pressure tuning and overflow step-down for DeepSeek Harness, compatible with dsh-claude-style."
+    },
+    {
+      "full_name": "huazhaoyishiba/dsh-audio-cinema",
+      "previous": "other",
+      "current": "tool",
+      "desc_now": "音影院是 DeepSeek Harness 的原生音乐与影视插件，支持歌曲搜索、分类歌单、同步歌词、影视多站搜索和在线播放，兼容 LX 自定义音源与 zyfun 站点配置。",
       "desc_prev": null
     },
     {
-      "full_name": "jia-silence/dsh-bots-chart",
-      "previous": "conversation",
-      "current": "memory",
-      "desc_now": "DSH plugin: multi-bot QQ bridge for desktop pets and isolated guest bots — real @ mentions in both directions, group context, 4h autonomous heartbeat, per-guest memory diary, proactive delivery receipts, and optional dsh-im mention compatibility.",
-      "desc_prev": "DSH plugin: QQ bot bridge for multi-bot chats, pet relay, proactive group messages with structured targets and real @ mentions, receipts, and mention safety."
+      "full_name": "xubbllanan-lab/dsh-effort-gear",
+      "previous": "other",
+      "current": "web-ui",
+      "desc_now": "Manual-only Effort Gear dot-matrix slider plugin for dsh-claude-style: native OS hand cursor via CSS cursor:pointer (no custom cursor images), fast magnetic glide (55-105ms), precise pointer-targeted detent following, smooth label-click glide, self-healing patch guard and impact sparks.",
+      "desc_prev": "Context Gear-style thinking effort slider for dsh-claude-style on DeepSeek Harness: round-dot strip left of the lever, magnetic glide, 300K/600K/1M impact sparks, and optional Auto effort mode."
+    },
+    {
+      "full_name": "Stason1985/st-skills",
+      "previous": "coding",
+      "current": "resource",
+      "desc_now": "84 offline agent skills + seo-audit-4 recipe: Python 3.12 stdlib only, no API keys, no network. Install: npx -y skills add Stason1985/st-skills",
+      "desc_prev": "83 offline agent skills + seo-audit-4 recipe: Python 3.12 stdlib only, no API keys, no network. Install: npx -y skills add Stason1985/st-skills"
+    },
+    {
+      "full_name": "ivy-lyy/dsh-unfinished-inbox",
+      "previous": "tool",
+      "current": "conversation",
+      "desc_now": "给 DeepSeek Harness 的待办收件箱。从历史对话中找回遗漏的决定和行动，查看优先依据，一键回到原对话接着做。首次整理范围由你确认。",
+      "desc_prev": "给 DSH 的本地待办收件箱：用你配置的模型回看历史对话，把还没拍板、还没落实或没有下文的事整理成可搜索、可筛选的清单。"
     }
   ]
 }
