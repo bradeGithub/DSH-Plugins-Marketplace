@@ -1,13 +1,48 @@
 {
-  "generated_at": "2027-01-01T01:45:13.104Z",
-  "count": 1,
+  "generated_at": "2027-01-01T10:26:59.691Z",
+  "count": 6,
   "items": [
     {
-      "full_name": "B3DDD/dsh-continue-doings",
-      "previous": "conversation",
-      "current": "other",
-      "desc_now": "Continue-doings: keep what you still need to continue doing visible in DeepSeek Harness with manual pending items, a manual in-progress lamp, and automatic next-step hints.",
-      "desc_prev": "Remember unfinished conversations in DeepSeek Harness: manual open items, a manual in-progress lamp, and automatic next-step hints from the latest answer."
+      "full_name": "Moowningstar/gitnexus-plus",
+      "previous": "tool",
+      "current": "web-ui",
+      "desc_now": "DeepSeek Harness (DSH) plugin: GitNexus code graph tools for agents, index coverage and freshness in the sidebar, dependency-risk tracking, self-diagnosis, and GitNexus's own 3D view.",
+      "desc_prev": "DSH plugin: report what a GitNexus index left out — skipped large files, index coverage, and git activity crossed with the index."
+    },
+    {
+      "full_name": "RayW999/dsh-my-prompt",
+      "previous": "resource",
+      "current": "web-ui",
+      "desc_now": "Local-first prompt workspace for DeepSeek Harness: search history, merge duplicates, keep one saved collection, pick from 12 scenario-based prompt packs, optimize prompts in the composer, and manage user/project AGENTS instructions with safe confirmed edits in a redesigned light/dark interface.",
+      "desc_prev": "Local-first prompt workspace for DeepSeek Harness: search history, merge duplicates, keep one saved collection, pick from 12 scenario-based curated prompt packs (design, planning, code review and more), and optimize prompts in the composer."
+    },
+    {
+      "full_name": "Lutra23/dsh-forge-context",
+      "previous": "tool",
+      "current": "memory",
+      "desc_now": "DSH context compaction plugin (T1/T2): agent-authored stage notes, cross-stage ledger, live fold and compaction panel for the forge preset.",
+      "desc_prev": "Agent-authored context compaction for the DSH forge preset: the agent writes the summary, this plugin checks version/scope/protection, then commits through the official compaction path."
+    },
+    {
+      "full_name": "Turroise/dsh-agent-factory",
+      "previous": "tool",
+      "current": "notify",
+      "desc_now": "[FG-002: D-Mail Bridge (name subject to change)] Session identity (Main/Sub, Lead/Member), dsh-bridge tool/CLI, and a policy.json-driven cost gate for DeepSeek Harness",
+      "desc_prev": "Session identity (Main/Sub, Lead/Member), dsh-bridge tool/CLI, and a policy.json-driven cost gate for DeepSeek Harness"
+    },
+    {
+      "full_name": "Yukikaze10086/dsh-buildwordbook",
+      "previous": "tool",
+      "current": "web-ui",
+      "desc_now": "dsh-buildwordbook：DSH 世界观设定书插件（2.2.1 主线 · 2.2.2 分支保留声明/增强页与补完专家；20 个 wb_* 工具、可溯源台账、面板工作流与专家裁决）。",
+      "desc_prev": "dsh-buildwordbook：DSH 世界观设定书插件（组优先工作区、19 个 wb_* 工具、可溯源台账）/ English: group-first workspace, 19 wb_* tools, traceable ledger."
+    },
+    {
+      "full_name": "Ia0503/dsh-advisor-seat",
+      "previous": "other",
+      "current": "tool",
+      "desc_now": "On-demand advisor for DeepSeek Harness: consult_advisor sends the session to a user-selected model for a second opinion, with /advisor, a model-menu row, usage stats, and Agent Teams sync.",
+      "desc_prev": null
     }
   ]
 }
