@@ -1,48 +1,76 @@
 {
-  "generated_at": "2027-01-01T10:26:59.691Z",
-  "count": 6,
+  "generated_at": "2027-01-01T15:05:19.090Z",
+  "count": 10,
   "items": [
     {
-      "full_name": "Moowningstar/gitnexus-plus",
-      "previous": "tool",
-      "current": "web-ui",
-      "desc_now": "DeepSeek Harness (DSH) plugin: GitNexus code graph tools for agents, index coverage and freshness in the sidebar, dependency-risk tracking, self-diagnosis, and GitNexus's own 3D view.",
-      "desc_prev": "DSH plugin: report what a GitNexus index left out — skipped large files, index coverage, and git activity crossed with the index."
+      "full_name": "KaFuuChino2006/dsh-continuous-mode",
+      "previous": "web-ui",
+      "current": "agent",
+      "desc_now": "Persistent refinement mode for DeepSeek Harness: integrated effort slider, starfield switch, AI-authored goals, independent review, and Agent Teams.",
+      "desc_prev": "Persistent refinement mode for DeepSeek Harness: integrated effort slider, starfield switch, AI-authored goals, independent review, and Agent Teams."
     },
     {
-      "full_name": "RayW999/dsh-my-prompt",
-      "previous": "resource",
-      "current": "web-ui",
-      "desc_now": "Local-first prompt workspace for DeepSeek Harness: search history, merge duplicates, keep one saved collection, pick from 12 scenario-based prompt packs, optimize prompts in the composer, and manage user/project AGENTS instructions with safe confirmed edits in a redesigned light/dark interface.",
-      "desc_prev": "Local-first prompt workspace for DeepSeek Harness: search history, merge duplicates, keep one saved collection, pick from 12 scenario-based curated prompt packs (design, planning, code review and more), and optimize prompts in the composer."
+      "full_name": "IIN-EC-Lab-of-BUPT/lab-study",
+      "previous": "conversation",
+      "current": "coding",
+      "desc_now": "读懂 AI 写的代码：用 PageRank 找核心代码，用费曼学习法检验是否学懂，边开发边学习、准备项目面试。A codebase-learning plugin (skill + MCP server) for Claude Code, Codex, Antigravity and DeepSeek Harness.",
+      "desc_prev": "装进 Claude Code / Codex 的学习插件：先说、再讲、再检验，三档难度，跨会话掌握账本"
     },
     {
-      "full_name": "Lutra23/dsh-forge-context",
+      "full_name": "SuRanHF/dsh-gui-turn",
       "previous": "tool",
+      "current": "conversation",
+      "desc_now": "DSH plugin: run one full DeepSeek Harness desktop agent turn from any local process over a loopback HTTP route.",
+      "desc_prev": "DSH plugin: run one full DeepSeek Harness desktop agent turn from any local process over a loopback HTTP route - per-turn persona, per-turn MCP servers, fail-closed tool allow-list. Reuse the desktop model and tools from a QQ bot, cron job or CLI."
+    },
+    {
+      "full_name": "spinetFJ/dsh-qq-supervisor",
+      "previous": "other",
+      "current": "conversation",
+      "desc_now": "面向 DeepSeek Harness（DSH）的 OneBot 11 QQ 总控插件：一个长期存在的总控会话，从 QQ 管理你的 DSH 会话。",
+      "desc_prev": "OneBot 11 QQ supervisor for DeepSeek Harness: one persistent control session that manages DSH sessions from QQ."
+    },
+    {
+      "full_name": "exoticknight/dsh-system1",
+      "previous": "agent",
+      "current": "other",
+      "desc_now": "Unified System One for DeepSeek Harness. One API for fast decisions, multimodal evidence localization, and structured data extraction across local and hosted models. | 为 DeepSeek Harness 打造的统一 System One 快速判断引擎。通过一套接口调用本地或云端模型，快速筛选内容，定位文本、图片和视频中的关键证据，从原文提取结构化数据。",
+      "desc_prev": "Unifies Jev/TypeSafe, Clef/Cloudflare, Drex/Nace, Decider/meraGPT, self-hosted Laya, and custom decision providers. Agents and plugins get structured results for classification, filtering, scoring, and image localization. | 统一接口接入 Jev/TypeSafe、Clef/Cloudflare、Drex/Nace、Decider/meraGPT、本地 Laya 与自定义 provider，供 Agent 和插件分类、筛选、评分与图片定位，并返回结构化结果。"
+    },
+    {
+      "full_name": "sdmu-gaoqi/dsh-wa-git",
+      "previous": "other",
+      "current": "coding",
+      "desc_now": "deepseek harness插件,为dsh集成更方便的git图形化工具,并支持bash输入",
+      "desc_prev": "dsh的git插件,增强dsh上对git的查看"
+    },
+    {
+      "full_name": "sdmu-gaoqi/dsh-obsidian",
+      "previous": "other",
       "current": "memory",
-      "desc_now": "DSH context compaction plugin (T1/T2): agent-authored stage notes, cross-stage ledger, live fold and compaction panel for the forge preset.",
-      "desc_prev": "Agent-authored context compaction for the DSH forge preset: the agent writes the summary, this plugin checks version/scope/protection, then commits through the official compaction path."
+      "desc_now": "deepseek harness插件,在dsh上简单使用obsidian的插件,在dsh上ai/人工维护知识库更见直观方便",
+      "desc_prev": "在dsh上简单使用obsidian的插件"
     },
     {
-      "full_name": "Turroise/dsh-agent-factory",
-      "previous": "tool",
-      "current": "notify",
-      "desc_now": "[FG-002: D-Mail Bridge (name subject to change)] Session identity (Main/Sub, Lead/Member), dsh-bridge tool/CLI, and a policy.json-driven cost gate for DeepSeek Harness",
-      "desc_prev": "Session identity (Main/Sub, Lead/Member), dsh-bridge tool/CLI, and a policy.json-driven cost gate for DeepSeek Harness"
-    },
-    {
-      "full_name": "Yukikaze10086/dsh-buildwordbook",
-      "previous": "tool",
-      "current": "web-ui",
-      "desc_now": "dsh-buildwordbook：DSH 世界观设定书插件（2.2.1 主线 · 2.2.2 分支保留声明/增强页与补完专家；20 个 wb_* 工具、可溯源台账、面板工作流与专家裁决）。",
-      "desc_prev": "dsh-buildwordbook：DSH 世界观设定书插件（组优先工作区、19 个 wb_* 工具、可溯源台账）/ English: group-first workspace, 19 wb_* tools, traceable ledger."
-    },
-    {
-      "full_name": "Ia0503/dsh-advisor-seat",
+      "full_name": "sorbte/dsh-session-archive-delete",
       "previous": "other",
       "current": "tool",
-      "desc_now": "On-demand advisor for DeepSeek Harness: consult_advisor sends the session to a user-selected model for a second opinion, with /advisor, a model-menu row, usage stats, and Agent Teams sync.",
-      "desc_prev": null
+      "desc_now": "Permanently deletes archived DeepSeek Harness sessions: a row/menu single-delete action plus an archived-only picker grouped by workspace with tri-state checkboxes, live progress and failed-item retry.",
+      "desc_prev": "Delete archived DeepSeek Harness sessions from the session menu, with a recoverable trash folder and no restart."
+    },
+    {
+      "full_name": "aFuLi/dsh-quick-ask-fixed",
+      "previous": "conversation",
+      "current": "tool",
+      "desc_now": "Archived: merged into aFuLi/dsh-afuli-toolkit v0.4.34 (quick-ask/). Fork of dsh-quick-ask 0.1.1 with DSH app:// transport fix; historical releases remain available.",
+      "desc_prev": "Side chat for DSH desktop with transport-aware API and WebSocket connections; fork of Volta-ln/dsh-quick-ask."
+    },
+    {
+      "full_name": "moving-hawk/dsh-pi-ai-oauth",
+      "previous": "other",
+      "current": "conversation",
+      "desc_now": "面向DSH的轻量 OAuth 登录入口插件",
+      "desc_prev": "面向DSH的轻量 OAuth 登录入口插件"
     }
   ]
 }
