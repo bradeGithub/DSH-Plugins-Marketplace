@@ -1,76 +1,48 @@
 {
-  "generated_at": "2027-01-01T15:05:19.090Z",
-  "count": 10,
+  "generated_at": "2027-01-02T00:41:35.379Z",
+  "count": 6,
   "items": [
     {
-      "full_name": "KaFuuChino2006/dsh-continuous-mode",
-      "previous": "web-ui",
-      "current": "agent",
-      "desc_now": "Persistent refinement mode for DeepSeek Harness: integrated effort slider, starfield switch, AI-authored goals, independent review, and Agent Teams.",
-      "desc_prev": "Persistent refinement mode for DeepSeek Harness: integrated effort slider, starfield switch, AI-authored goals, independent review, and Agent Teams."
+      "full_name": "lqshow/dsh-wechat-studio",
+      "previous": "coding",
+      "current": "notify",
+      "desc_now": "微信公众号全链路成稿台（支持 DeepSeek Harness / Antigravity / CLI）：备稿改稿、朱雀质检、生图暗房、SVG 动画卡与排版直推、小红书一稿多发、排期复盘。",
+      "desc_prev": "微信公众号全链路成稿台（支持 DeepSeek Harness / Antigravity / CLI）：备稿改稿、朱雀质检、生图暗房、SVG 动画卡与排版直推、小红书一稿多发、排期复盘。"
     },
     {
-      "full_name": "IIN-EC-Lab-of-BUPT/lab-study",
-      "previous": "conversation",
-      "current": "coding",
-      "desc_now": "读懂 AI 写的代码：用 PageRank 找核心代码，用费曼学习法检验是否学懂，边开发边学习、准备项目面试。A codebase-learning plugin (skill + MCP server) for Claude Code, Codex, Antigravity and DeepSeek Harness.",
-      "desc_prev": "装进 Claude Code / Codex 的学习插件：先说、再讲、再检验，三档难度，跨会话掌握账本"
-    },
-    {
-      "full_name": "SuRanHF/dsh-gui-turn",
-      "previous": "tool",
-      "current": "conversation",
-      "desc_now": "DSH plugin: run one full DeepSeek Harness desktop agent turn from any local process over a loopback HTTP route.",
-      "desc_prev": "DSH plugin: run one full DeepSeek Harness desktop agent turn from any local process over a loopback HTTP route - per-turn persona, per-turn MCP servers, fail-closed tool allow-list. Reuse the desktop model and tools from a QQ bot, cron job or CLI."
-    },
-    {
-      "full_name": "spinetFJ/dsh-qq-supervisor",
-      "previous": "other",
-      "current": "conversation",
-      "desc_now": "面向 DeepSeek Harness（DSH）的 OneBot 11 QQ 总控插件：一个长期存在的总控会话，从 QQ 管理你的 DSH 会话。",
-      "desc_prev": "OneBot 11 QQ supervisor for DeepSeek Harness: one persistent control session that manages DSH sessions from QQ."
-    },
-    {
-      "full_name": "exoticknight/dsh-system1",
-      "previous": "agent",
-      "current": "other",
-      "desc_now": "Unified System One for DeepSeek Harness. One API for fast decisions, multimodal evidence localization, and structured data extraction across local and hosted models. | 为 DeepSeek Harness 打造的统一 System One 快速判断引擎。通过一套接口调用本地或云端模型，快速筛选内容，定位文本、图片和视频中的关键证据，从原文提取结构化数据。",
-      "desc_prev": "Unifies Jev/TypeSafe, Clef/Cloudflare, Drex/Nace, Decider/meraGPT, self-hosted Laya, and custom decision providers. Agents and plugins get structured results for classification, filtering, scoring, and image localization. | 统一接口接入 Jev/TypeSafe、Clef/Cloudflare、Drex/Nace、Decider/meraGPT、本地 Laya 与自定义 provider，供 Agent 和插件分类、筛选、评分与图片定位，并返回结构化结果。"
-    },
-    {
-      "full_name": "sdmu-gaoqi/dsh-wa-git",
-      "previous": "other",
-      "current": "coding",
-      "desc_now": "deepseek harness插件,为dsh集成更方便的git图形化工具,并支持bash输入",
-      "desc_prev": "dsh的git插件,增强dsh上对git的查看"
-    },
-    {
-      "full_name": "sdmu-gaoqi/dsh-obsidian",
-      "previous": "other",
+      "full_name": "rosie929-Beloved/dsh-pojia",
+      "previous": "model",
       "current": "memory",
-      "desc_now": "deepseek harness插件,在dsh上简单使用obsidian的插件,在dsh上ai/人工维护知识库更见直观方便",
-      "desc_prev": "在dsh上简单使用obsidian的插件"
+      "desc_now": "破甲：DeepSeek Harness 破甲插件（自定义提示词 / 技能库 / 漏洞知识库 / 漏洞报告 / 自动作业链）",
+      "desc_prev": "破甲：DeepSeek Harness 破甲插件（自定义提示词 / 技能库 / 漏洞知识库 / 漏洞报告 / 自动作业链）"
     },
     {
-      "full_name": "sorbte/dsh-session-archive-delete",
+      "full_name": "Starp1ume/dsh-chat-mode",
+      "previous": "agent",
+      "current": "model",
+      "desc_now": "为DSH添加不消化token的聊天模式（目前内嵌web）",
+      "desc_prev": "为DSH添加不消化token的聊天模式（目前内嵌web）"
+    },
+    {
+      "full_name": "DoveLi-Gu/dsh-showcase",
+      "previous": "coding",
+      "current": "vision",
+      "desc_now": "DeepSeek Harness 交付报告插件。将 Git 改动、测试结果和截图整理成 Markdown 与离线 HTML 报告，支持搜索文件、筛选失败测试和切换主题。Local, verifiable delivery reports for DeepSeek Harness.",
+      "desc_prev": "DeepSeek Harness 交付报告插件。将 Git 改动、测试结果和截图整理成 Markdown 与离线 HTML 报告，支持搜索文件、筛选失败测试和切换主题。Local, verifiable delivery reports for DeepSeek Harness."
+    },
+    {
+      "full_name": "Winnie-0721/dsh-dialogue-cleanup",
       "previous": "other",
       "current": "tool",
-      "desc_now": "Permanently deletes archived DeepSeek Harness sessions: a row/menu single-delete action plus an archived-only picker grouped by workspace with tri-state checkboxes, live progress and failed-item retry.",
-      "desc_prev": "Delete archived DeepSeek Harness sessions from the session menu, with a recoverable trash folder and no restart."
+      "desc_now": "DeepSeek Harness plugin: safely delete Web sessions through the official workspaceRegistry.deleteSession protocol - pinned/running guards, cascade preview, quick-clean presets, storage size view and audit log. Host + Web client in one package.",
+      "desc_prev": "DeepSeek Harness plugin: safely delete Web sessions through the official workspaceRegistry.deleteSession protocol - pinned/running guards, cascade preview, quick-clean presets, storage size view and audit log. Host + Web client in one package."
     },
     {
-      "full_name": "aFuLi/dsh-quick-ask-fixed",
+      "full_name": "OUMPi/Alog",
       "previous": "conversation",
       "current": "tool",
-      "desc_now": "Archived: merged into aFuLi/dsh-afuli-toolkit v0.4.34 (quick-ask/). Fork of dsh-quick-ask 0.1.1 with DSH app:// transport fix; historical releases remain available.",
-      "desc_prev": "Side chat for DSH desktop with transport-aware API and WebSocket connections; fork of Volta-ln/dsh-quick-ask."
-    },
-    {
-      "full_name": "moving-hawk/dsh-pi-ai-oauth",
-      "previous": "other",
-      "current": "conversation",
-      "desc_now": "面向DSH的轻量 OAuth 登录入口插件",
-      "desc_prev": "面向DSH的轻量 OAuth 登录入口插件"
+      "desc_now": "Turn long AI chats into a living project blueprint.",
+      "desc_prev": "Turn long AI chats into a living project blueprint."
     }
   ]
 }
