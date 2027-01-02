@@ -1,48 +1,20 @@
 {
-  "generated_at": "2027-01-02T00:41:35.379Z",
-  "count": 6,
+  "generated_at": "2027-01-02T05:55:47.114Z",
+  "count": 2,
   "items": [
     {
-      "full_name": "lqshow/dsh-wechat-studio",
+      "full_name": "mohammadatiq472-source/dsh-tripo-connector",
+      "previous": "tool",
+      "current": "coding",
+      "desc_now": "DSH Tripo Connector / Avatar Studio v2.0 — Trilingual (EN/中文/日本語) pure-Rust toolchain: Tripo Studio OAuth 2.1 & MCP stdio, H3.5 50k-80k pipeline, VRM 1.0 millisecond 4-gate QA, Blender 5.2 workers & Rust WASM WebGL2 3D IDE.",
+      "desc_prev": "Connect Tripo Studio's remote MCP server to DSH (MCP, not the Tripo API): on-demand mcp__tripo__* tools, proxy & 401 retry, and lazy AI sign-in on your Studio subscription."
+    },
+    {
+      "full_name": "JIANKE467/dsh-mcp-approval-manager",
       "previous": "coding",
-      "current": "notify",
-      "desc_now": "微信公众号全链路成稿台（支持 DeepSeek Harness / Antigravity / CLI）：备稿改稿、朱雀质检、生图暗房、SVG 动画卡与排版直推、小红书一稿多发、排期复盘。",
-      "desc_prev": "微信公众号全链路成稿台（支持 DeepSeek Harness / Antigravity / CLI）：备稿改稿、朱雀质检、生图暗房、SVG 动画卡与排版直推、小红书一稿多发、排期复盘。"
-    },
-    {
-      "full_name": "rosie929-Beloved/dsh-pojia",
-      "previous": "model",
-      "current": "memory",
-      "desc_now": "破甲：DeepSeek Harness 破甲插件（自定义提示词 / 技能库 / 漏洞知识库 / 漏洞报告 / 自动作业链）",
-      "desc_prev": "破甲：DeepSeek Harness 破甲插件（自定义提示词 / 技能库 / 漏洞知识库 / 漏洞报告 / 自动作业链）"
-    },
-    {
-      "full_name": "Starp1ume/dsh-chat-mode",
-      "previous": "agent",
-      "current": "model",
-      "desc_now": "为DSH添加不消化token的聊天模式（目前内嵌web）",
-      "desc_prev": "为DSH添加不消化token的聊天模式（目前内嵌web）"
-    },
-    {
-      "full_name": "DoveLi-Gu/dsh-showcase",
-      "previous": "coding",
-      "current": "vision",
-      "desc_now": "DeepSeek Harness 交付报告插件。将 Git 改动、测试结果和截图整理成 Markdown 与离线 HTML 报告，支持搜索文件、筛选失败测试和切换主题。Local, verifiable delivery reports for DeepSeek Harness.",
-      "desc_prev": "DeepSeek Harness 交付报告插件。将 Git 改动、测试结果和截图整理成 Markdown 与离线 HTML 报告，支持搜索文件、筛选失败测试和切换主题。Local, verifiable delivery reports for DeepSeek Harness."
-    },
-    {
-      "full_name": "Winnie-0721/dsh-dialogue-cleanup",
-      "previous": "other",
       "current": "tool",
-      "desc_now": "DeepSeek Harness plugin: safely delete Web sessions through the official workspaceRegistry.deleteSession protocol - pinned/running guards, cascade preview, quick-clean presets, storage size view and audit log. Host + Web client in one package.",
-      "desc_prev": "DeepSeek Harness plugin: safely delete Web sessions through the official workspaceRegistry.deleteSession protocol - pinned/running guards, cascade preview, quick-clean presets, storage size view and audit log. Host + Web client in one package."
-    },
-    {
-      "full_name": "OUMPi/Alog",
-      "previous": "conversation",
-      "current": "tool",
-      "desc_now": "Turn long AI chats into a living project blueprint.",
-      "desc_prev": "Turn long AI chats into a living project blueprint."
+      "desc_now": "DeepSeek Harness 的 MCP 管理器，支持 MCP权限管理与逐工具审批。按工具选择直接使用或每次询问，批量设置权限，为新工具指定默认规则。支持 OAuth 登录和本地调用记录。",
+      "desc_prev": "针对DeepSeek Harness开发的带权限管理的MCP管理器插件"
     }
   ]
 }
